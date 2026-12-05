@@ -27,15 +27,33 @@ remain in [Anomaly Modern txt/](Anomaly%20Modern%20txt/).
 ## Designation codes
 
 Files are named by code family, and the code tells you how the anomaly is filed.
+The full grammar is in the
+[designation and class reference](../A.C.T%20.md%20Document/ACT_Complete_Designation_and_Class_Reference.md).
 
-| Prefix | Meaning |
-|---|---|
-| `AFD` | Anomaly, filed |
-| `UFD` | Unfiled |
-| `ANM` | Anomaly, modern |
+| Prefix | Meaning | Shape |
+|---|---|---|
+| `AFD` | Anomaly Field Designation — verified record | `AFD-XX-###` |
+| `UFD` | Unknown Field Designation — provisional record | `UFD-XX-###` |
+| `ANM` | Fracture-state record | `ANM-XX-XX-####` |
 
-The segment after the prefix is the type code: `OB`, `SU`, `CH`, `NB`, `ME`, `IH`, `PL`,
-`SP`, `TI`, and `.H`.
+Two grammars sit behind those prefixes, and they are not the same one.
+
+In a `UFD` or `AFD` designation, the segment after the prefix is the **field type
+code**: `OB`, `SU`, `CH`, `NB`, `ME`, `IH`, `PL`, `SP`, `TI`, and `?.H`. The number
+after it is the numerical registry code, written with three digits.
+
+In an `ANM` designation, the two letter segments are **fracture index** codes and
+not field types: the first is the Fracture Containment Index and the second is the
+Fracture Sub-Threat Index. The number after them is written with four digits,
+because a fracture record shares the registry with the older numbered series and
+needs room for its own enumeration.
+
+`?.H` — Shifting Hazard — is reserved for anomalies that resist stable
+categorization. One live record carries it as a primary segment:
+`AFD-?.H-404`, The Refracted One. The designation reference records that filing as
+a conflict with its own statement that no live designation carries a primary
+`?.H` segment, and it leaves the conflict open. This page does not resolve it
+either.
 
 ## Legacy versus modern
 

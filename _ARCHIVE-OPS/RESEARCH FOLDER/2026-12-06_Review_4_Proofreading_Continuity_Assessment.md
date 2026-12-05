@@ -9,9 +9,10 @@ defect than it describes, and it missed two real defects that the same files con
 questions are left for the owner, because each of them would change canon hierarchy, archive drift, title authority or
 in-world voice.
 
-**The measurement:** **63 findings** across all four reviews — **42 fixed, 16 open, 2 partial, 2 false, 1 stale**. The
+**The measurement:** **68 findings** across all five reviews — **47 fixed, 16 open, 2 partial, 2 false, 1 stale**. The
 first 48 are Reviews 1, 2 and 3 and they did not move: 31 fixed, 13 open, 2 partial, 2 false. Review 4 adds 15
-findings: 11 fixed, 3 open, 1 stale.
+findings: 11 fixed, 3 open, 1 stale. The fresh review of `42a8054` adds 5: 5 fixed, 0 open. Its assessment is
+`2026-12-06_Fresh_Review_42a8054_Assessment.md`.
 
 **Two of the five questions this memo originally put to the owner were not questions.** The corpus answered both, and
 the answers were sitting in files the preview never opened. That is recorded in section 2.7 rather than quietly
@@ -58,8 +59,14 @@ plain-text twins:
 | `ACT_Universe_Part_6_Facility_Divisions_Personnel_Roles_and_Operational_Life` | `ACT_Divisions_Personnel_and_Operational_Life.md` |
 
 The correspondence is not a guess. Each old Part file's body was measured for containment in the file that now carries
-its subject: **100%, 77%, 96%, 86%, 94%, 98% and 99%** of the paragraphs, respectively. The series was consolidated
+its subject: **100%, 77%, 98%, 99%, 94%, 98% and 99%** of the paragraphs, respectively. The series was consolidated
 into the root doctrine files during the move to the current layout, and the policy was never updated to say so.
+
+*Corrected 2026-12-06.* These figures were first measured before this pass's own repairs to the two doctrine files
+they depend on, and they were quoted rather than computed. The measurement is now live — the instrument resolves the
+last commit that still held the Part directory and measures each file against its successor — so the two figures that
+moved, the Anomaly Classification Manual and the GOI Registry doctrine, moved because those files were edited, not
+because the measure was wrong. See `2026-12-06_Fresh_Review_42a8054_Assessment.md`, section 8.
 
 **Fixed.** Section 2.2 of the policy, in both editions, now states that no Part folder is filed, names the six files
 the material now lives in, gives the one-to-one correspondence in prose, and says where a Part document written in
@@ -273,14 +280,14 @@ read the README. Section 2.7 records the correction.
 
 ### 5.1 The shape of it
 
-| Status | Reviews 1–3 | Review 4 | Total |
-|---|---|---|---|
-| Fixed | 31 | 11 | **42** |
-| Open | 13 | 3 | **16** |
-| Partial | 2 | 0 | **2** |
-| False | 2 | 0 | **2** |
-| Stale | 0 | 1 | **1** |
-| **Total** | **48** | **15** | **63** |
+| Status | Reviews 1–3 | Review 4 | Fresh review | Total |
+|---|---|---|---|---|
+| Fixed | 31 | 11 | 5 | **47** |
+| Open | 13 | 3 | 0 | **16** |
+| Partial | 2 | 0 | 0 | **2** |
+| False | 2 | 0 | 0 | **2** |
+| Stale | 0 | 1 | 0 | **1** |
+| **Total** | **48** | **15** | **5** | **68** |
 
 ### 5.2 Every open finding, and what each one would take
 
@@ -302,7 +309,9 @@ detection and verification dates are restricted, so it is one question with one 
 at 6.29% and the manuscript at 6.04%, and the gate only fires above 10% of word count. F-12 and F-10 want folder
 renames. F-14's two profile files and R3-07's three MEW ephemera want `Personnel Records/` and a log dossier. R3-06
 wants one of the two Working Files folders renamed. F-15 needs the clearance rule stated in the log-categories
-doctrine and then one of the two disagreeing dossiers aligned to it.
+doctrine and then one of the two disagreeing dossiers aligned to it. **R5-05** was the fresh review's: a list in the
+History BOOK had lost the marker on four of its six entries. It was confirmed by hand and left open while the class it
+belongs to could not be counted. It is now closed — see section 5.5.
 
 **Partial.** R2-06 needs the Fracture table extended with `BL` or the demonstration file re-coded, and the notes are
 explicit that this is a question for the owner. R2-09's two unused containment classes would be closed by filing one
@@ -349,15 +358,74 @@ agree with that memo's own header and verification table.
 
 ---
 
+### 5.5 The marker sweep, and the false positives the history found in it
+
+The list-marker sweep repaired **223 mixed list blocks over 531 marker lines in 116 files**: every list that opened
+with a hyphen bullet and continued with an em dash, which Markdown renders as one real item followed by a paragraph.
+The corpus now reads zero mixed blocks across 1,193 files.
+
+A sweep that rewrites 531 lines by pattern needs to be checked against something stronger than a pattern. The
+repository keeps its own history, and the history records what the author wrote before a later pass introduced the em
+dashes. So every converted line was looked up by its text in the tree of the session base commit, the last commit
+before this branch's own work began. `adjudicate_markers.py` does exactly that and reproduces the verdict:
+
+| Verdict | Lines | Meaning |
+|---|---|---|
+| RESTORED | 502 | The same text was a hyphen bullet at the base, so the sweep put back the marker the author had written. |
+| BASE-EM-DASH | 0 | The base itself carried the em dash. There were none. |
+| NOT-AT-BASE | 29 | The text was not a bullet line at the base, so the base cannot settle it and the line is read by hand. |
+
+Twenty-seven of the twenty-nine hand-read lines were genuine list items — the carriage list in the Infinity Train
+record, the correction events in the Goat Man record, the special-skills list in the Aris Thorne biography, the
+sub-site network in the anomaly-generation guide, the compound reference list in the History BOOK, and the lifecycle
+and hazard-tag lists in the anomaly-classification archive and its plain-text twin. Two were false positives, and both
+were repaired:
+
+- **The Designation and Class Reference, plain-text edition.** The em dash there was a separator inside a single
+  bullet — `Sealed — closed by authority and not to be opened without higher clearance` — and the sweep had turned it
+  into a second bullet, which broke the sentence. The bullet is now wrapped so the separator never opens a line.
+- **The GOI folder README.** The em dash separated a link from its description. It is now an indented continuation of
+  the link bullet, which is the form the same list already used two items below it, and the two entries that had lost
+  their bullets entirely during the rewrite were given them back.
+
+Four further repairs came out of the same reading:
+
+1. **R5-05** — the History BOOK's opening list of signs is a list of six marked entries again, not three bullets
+   followed by a run-on paragraph.
+2. **The anomaly-classification archive, Markdown edition** — the Registry Band block is six bullets. Five of its six
+   entries had lost their markers and the sixth had been left as an em dash, so the block rendered as one paragraph.
+3. **The anomaly-classification archive, plain-text edition** — the lifecycle list is seven bullets, with `EXPLAINED`
+   split out of the end of the `NEUTRALIZED` line where the wrap had run it together.
+4. **The story archive, Markdown edition** — the third central mystery question is an explicit bullet, so the Markdown
+   edition and its plain-text twin now both carry seven questions.
+
+Two parity items were settled as well. The live GOI doctrine's "this prevents A.C.T from confusing" list was a single
+bullet with an em dash in the middle of it — an artefact of the archive's em dash before the sweep restored the
+archive's own two-item form. The live edition now reads as the archive reads, and its plain-text twin was rebuilt from
+it. The Abyssal Archive Dossier's plain-text edition had no word-count header where the Markdown edition carries one;
+it now carries the same note, naming the same two measured figures.
+
+**The class R5-05 belongs to is still not counted, and no figure is claimed for it.** A line whose marker was dropped
+is indistinguishable from a wrapped continuation, so a pattern scan over the base tree finds 522 candidates across 134
+files — and most of them are not defects at all: headings that were once bullets, and field-header tables. The three
+instances named here were read by hand and repaired by hand. The wider class is recorded, not measured.
+
+**It is not confined to other files, and this pass did not pretend to close it.** The History BOOK and the
+anomaly-classification archive each hold further lists whose markers were dropped by the same later wrap, in the same
+chapters as the lists repaired above, and they are left as they are. A precise scan against the base commit finds
+them, but it also finds headings that were once bullets, so the count is not a defect count and the repair is not a
+finishing touch to this one: it is a separate pass with its own evidence, and the instances that were named here are
+the instances that were read.
+
 ## 6. The verification run
 
 Every figure in this memo was measured on 2026-12-06 against the working tree.
 
 | Instrument | Result | Exit |
 |---|---|---|
-| `measure_review_findings.py` | 63 findings measured: 42 fixed, 16 open, 2 partial, 2 false, 1 stale | 0 |
-| `ci_check.py` | 46 defect keys checked, all read 0 | 0 |
-| `gate_audit.py` | 47 gates tested, 47 fired, 0 blind | 0 |
+| `measure_review_findings.py` | 68 findings measured: 47 fixed, 16 open, 2 partial, 2 false, 1 stale | 0 |
+| `ci_check.py` | 49 defect keys checked, all read 0 | 0 |
+| `gate_audit.py` | 50 gates tested, 50 fired, 0 blind | 0 |
 | `validate_goi_register.py` | 30 register rows, 30 dossiers, 44 reserved numbers, 330 field comparisons, 0 problems | 0 |
 | `build_tech_crosswalk.py` | 242/242 technology blocks carry both editions; byte-stable rerun | 0 |
 | `build_master_index_crosswalk.py` | 50/50 Master Index entries carry both editions; byte-stable rerun | 0 |
@@ -370,6 +438,11 @@ file from `git` and measures how much of its body the file that now carries its 
 "the Part series was consolidated" from a guess into a measurement. It returns *unprovable* rather than *failed* if
 the history ever stops holding those files.
 
+*Extended 2026-12-06.* The instrument now carries **19** measurements added by the two reviews, and
+`part_consolidation_proved()` resolves the last commit that still held the Part directory rather than reading `HEAD`,
+because the Part files are no longer in the tree and the proof had gone unmeasurable. It quotes the containment range
+it measures instead of a remembered one.
+
 **One scope rule was learned the hard way again.** The first version of the policy-path check treated every fenced
 block as a list of paths, and so reported the policy's prose fences — "Site Dossier collection, Central Archive" — as
 dead pointers. A fenced entry is a path only when it opens with a real root of the tree. The corrected check resolves
@@ -379,7 +452,7 @@ dead pointers. A fenced entry is a path only when it opens with a real root of t
 
 ## 7. Scope note — what this memo does not claim
 
-- It does **not** claim the corpus is now clean. Sixteen findings are open across the four reviews, three of them from
+- It does **not** claim the corpus is now clean. Sixteen findings are open across the five reviews, three of them from
   this preview.
 - It does **not** claim every question it put to the owner was a real question. Two of the five were answered by the
   corpus itself, in section 2.7, and the correction is recorded rather than dropped.

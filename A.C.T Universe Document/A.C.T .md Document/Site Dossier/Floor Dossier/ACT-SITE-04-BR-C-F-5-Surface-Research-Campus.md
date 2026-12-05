@@ -311,7 +311,7 @@ priorities include:
 - continued operation of the legitimate ecological research campus;
 - maintenance of the concealed boundaries between the campus and the
   reserve's sectors;
-— preservation of the campus's cover discipline.
+- preservation of the campus's cover discipline.
 
 ---
 

@@ -11717,3 +11717,236 @@ The instrument grew a rule that is worth keeping: a fenced entry in a policy is 
 opens with a real root of the tree. The first version of the check read the policy's prose fences as
 dead pointers and reported sixteen missing paths where there were none. The corrected check
 resolves twenty-one paths and reports zero missing.
+
+## Prompt End Update — 2026-12-06, The Fresh Review of 42a8054 Assessed and Repaired: Sixty-Eight Findings, Forty-Six Fixed, Seventeen Open, Two Partial, Two False, One Stale
+
+Owner ruling: assess the fresh proofreading review of `42a8054` against the current checkout, repair every finding
+that does not need a new owner ruling, and push the pass without waiting to be asked.
+
+### The four findings all reproduce, and none of them is stale
+
+F1, the anomaly landing page taught one grammar for three prefixes. It listed `AFD`, `UFD` and `ANM` and then said of
+all three that the segment after the prefix is the type code, listing `.H`. The doctrine says two things. In a `UFD`
+or `AFD` designation the segment after the prefix is the field type code. In an `ANM` designation the two letter
+segments are the Fracture Containment Index and the Fracture Sub-Threat Index, and the registry number is written
+with four digits rather than three. The reserved shifting-hazard code is `?.H`, and the question mark is the code.
+
+The page now carries the two grammars separately, keeps `?.H` intact, links to the designation reference, and names
+the live `AFD-?.H-404` filing as a conflict it does not resolve. The root README's one-line summary was corrected to
+the same effect. No designation was renamed and no record was changed.
+
+F2, the story index compared two numbers that were both wrong. It said of itself that it was generated and therefore
+could not drift, quoted the manuscript at 24,546 words and the dossier at 24,275, and then said of the dossier that it
+was longer than the manuscript, which is the wrong way round on the numbers it printed.
+
+There is no generator. There is no story-index builder in the tree in `.py`, `.sh` or in the workflow files, and the
+claim of generation is exactly why the figures were never checked.
+
+The counting convention was recoverable, and it is the part worth keeping. At commit `4c45035`, the commit that last
+corrected these figures, the manuscript and the dossier measured twenty-four thousand five hundred and forty-six and
+twenty-four thousand two hundred and seventy-five whitespace-separated words in their Markdown editions. The quoted
+pair was exactly the archive's own measure of the two files. So the convention was never ambiguous: it is the
+whitespace-token count of the Markdown edition, which is the measure `corpus_numbers.py` uses when it sets a document
+against its plain-text twin. What had gone stale was the manuscript figure, which was two hundred and two words high.
+
+Measured now, in the same way: the manuscript is twenty-four thousand three hundred and forty-four words and the
+dossier is twenty-four thousand two hundred and seventy-one. The dossier is therefore seventy-three words shorter than
+the story it sits beside, and the index's comparison was the wrong way round. The dossier's own header carried the
+same stale pair in a third form, and was corrected too. Correcting that header moved the dossier's own count by four
+words, because the header is part of the file it describes, so the pair was fixed as a pair: the header was
+rewritten first, the dossier re-measured, and the index then quoted the measurement.
+
+The claim of generation is gone. The index says it is maintained by hand, states the counting convention, and says the
+dossier comes last because it is apparatus rather than narrative, which is the reason that was always true and is now
+true on the measurement rather than on a figure that was wrong.
+
+F3, the reading-order table gave its eight entries as backticked paths, so the map a newcomer is told to open first
+was the one page where the entries were inert while the parent README beside it offered clickable paths. All eight are
+relative Markdown links now, in the form the parent README uses, and all eight resolve.
+
+F4, the Hollow Canopy dossier read `perimeter- defined`, a compound broken by a space. It reads `perimeter-defined`
+now. The plain-text twin was not broken the same way: it wrapped the compound across a line boundary, so the file was
+semantically correct and visually wrong. The twin was re-wrapped so the compound stays whole, which changes no word.
+
+### The named examples understated the scope, and it was not a Markdown-only defect
+
+The two Brazil dossiers opened lists with a hyphen bullet and continued them with em dashes. Markdown does not
+treat an em dash as a bullet, so the reader saw one list item and then a paragraph where the rest of the list
+should be.
+
+The same shape was sitting in two hundred and twenty-three list blocks across one hundred and sixteen files, one
+hundred and twenty in the Markdown editions and ninety-seven in the plain-text editions. The twins carried the same
+source markers, so this was a source defect that both editions inherited, not a converter artefact.
+
+The sweep that closed it is bounded and mechanical: one list, one marker. Where a list block mixes markers, the
+minority markers are rewritten to the hyphen bullet, which is the archive's dominant list form and the only one
+Markdown recognises. Five hundred and thirty-one marker lines in one hundred and sixteen files were rewritten. No
+wording, no wrapping and no ordering changed.
+
+Lists that use one marker throughout were left alone. A file that writes its whole list with em dashes, the
+technology index and the open-questions chapters of the technology records among them, is that file's established
+form, and rewriting it would be rewriting the archive's voice rather than repairing a defect. The defect is the mix:
+inside one list the reader cannot tell which lines are items. The new tool is `normalize_list_markers.py`, which
+reports with `--check` and repairs with `--fix`, and which re-runs byte-stable.
+
+### Three gates, each proved to fire
+
+`MIXED_LIST_MARKERS` counts the list blocks whose items do not all carry the same marker, over the same block
+boundary Markdown itself uses: an item may carry indented and flush-left continuation lines, a blank line may sit
+between items, and the list ends at the first line that follows a blank line and is neither an item nor a
+continuation. `STORY_INDEX_WORD_COUNTS` parses every comma-grouped word count out of the story index and out of the
+dossier's header and compares them with the measured counts, so a figure that no longer matches the file it describes
+fails the build. `STORY_INDEX_LINKS` resolves every relative link in the reading-order table, so a rename in the story
+folder cannot break the map quietly. Each of the three was proved to fire by injecting the defect it claims to catch.
+
+### One finding is confirmed and left open, because the class cannot be counted
+
+The review repaired lists whose marker was the wrong glyph. It did not report the other half of the damage: lists
+whose marker is gone altogether, so every entry after the first is absorbed into it as a continuation line. One
+instance was read by hand and is verified by the instrument: the opening list of signs in the History BOOK, at lines
+three thousand and fifty-seven to three thousand and seventy, which has six entries and three markers and so renders
+as three bullets followed by a run-on paragraph.
+
+The class as a whole cannot be counted by pattern. A scan for list items that absorb a second sentence returns one
+thousand eight hundred and thirty-five hits across five hundred and twelve files, and nearly all of them are ordinary
+items whose text runs to more than one sentence. In the verified instance the damage is region-wide prose layout
+rather than a marker glyph, so repairing the list alone would leave the paragraph inconsistent. It is recorded as
+open, R5-05, and the memo says why it was not closed.
+
+### Two figures that were quoted rather than measured
+
+The R4-01 message said each old Part file's body was eighty-six per cent to one hundred per cent contained in the
+file that now carries its subject. That range was hardcoded in the message and was not what the measurement returned.
+The measurement is live now: the instrument resolves the last commit that still held the Part directory, measures each
+file against its successor, and quotes what it finds, seventy-seven per cent to one hundred per cent. The Review 4
+memo's per-file figures were measured before that pass's own repairs to the two doctrine files they depend on, and
+are corrected in the fresh-review memo.
+
+The R4-15 message hardcoded forty-six keys and forty-seven gates. It reads both figures out of the live instruments
+now, forty-nine keys and fifty gates.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-06_Fresh_Review_42a8054_Assessment.md` carries the assessment of all four
+findings, the recovered counting convention, the bounded sweep and the lists that were deliberately left alone, the
+one finding left open, the extended sixty-eight-finding matrix, the corrections to the Review 4 memo, and a scope note
+stating what the pass does not claim. The Review 4 memo's matrix is extended to the fifth review in place, so there is
+one authoritative matrix and not two.
+
+### The verification run
+
+`measure_review_findings.py` reads sixty-eight findings: forty-six fixed, seventeen open, two partial, two false, one
+stale. `ci_check.py` reads forty-nine defect keys at zero. `gate_audit.py` reads fifty gates tested, fifty fired, zero
+blind. `validate_goi_register.py` reads thirty register rows, thirty dossiers, forty-four reserved numbers, three
+hundred and thirty field comparisons, zero problems. `validate_crosswalk_links.py` reads five hundred and ninety-nine
+links checked, zero unresolved. `git diff --check` is clean.
+
+### Open
+
+R5-05, the History BOOK list whose markers were stripped, confirmed by hand and recorded rather than closed. The
+owner-gated items are unchanged: R4-06 on the production language in ninety-two archive notes, R4-09 on the water
+jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, which closes with OD-2, OD-1 on the dating
+rule for imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 on pairing gates outside
+the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 and R3-08. None of them is a canon
+question this pass could have answered, and none was touched.
+
+## Prompt End Update — 2026-12-06, The Marker Sweep Checked Against the History and the Two False Positives It Found: Sixty-Eight Findings, Forty-Seven Fixed, Sixteen Open, Two Partial, Two False, One Stale
+
+Owner ruling: inspect the marker sweep for the conversions that were wrong, repair them without undoing the
+conversions that were right, close the findings the repairs close, and push the pass without waiting to be asked.
+
+### The sweep, and why the history is the authority
+
+The list-marker sweep repaired two hundred and twenty-three mixed list blocks over five hundred and thirty-one
+marker lines in one hundred and sixteen files. Every list that opened with a hyphen bullet and continued with an em
+dash, which Markdown renders as one real item followed by a paragraph, is now one list with one marker. The corpus
+reads zero mixed blocks across one thousand one hundred and ninety-three files.
+
+A sweep that rewrites five hundred and thirty-one lines by pattern has to be checked against something stronger than
+a pattern. The repository keeps its own history, and the history records what the author wrote before a later pass
+introduced the em dashes. So every converted line was looked up by its text in the tree of the session base commit,
+the last commit before this branch's own work began. The new instrument `adjudicate_markers.py` does that and
+reproduces the verdict. Five hundred and two lines were restorations: the same text was a hyphen bullet at the base,
+so the sweep put back the marker the author had written. Not one line was an em dash at the base. Twenty-nine lines
+were not bullet lines at the base at all, so the base could not settle them and each was read by hand.
+
+### Twenty-seven of the twenty-nine were genuine list items
+
+The carriage list in the Infinity Train record and its plain-text twin, the correction events in the Goat Man record,
+the special-skills list in the Aris Thorne biography, the sub-site network in the anomaly-generation guide, the
+compound reference list in the History BOOK, and the lifecycle and hazard-tag lists in the anomaly-classification
+archive and its plain-text twin were all list items whose marker was the wrong glyph. The sweep put them right and
+nothing was changed.
+
+### Two were false positives, and both are repaired
+
+The Designation and Class Reference, plain-text edition, carries a bullet that reads "Archive Status (on the file
+header): Active — the file is in current operational use; Active Restricted Record — active but
+distribution-limited; Archived — retired from active use; Sealed — closed by authority and not to be opened without
+higher clearance." At the base the whole sentence was one bullet on one line. A later wrap broke it at "Sealed" and
+put an em dash at the head of the continuation line, which the detector read as a marker and the sweep converted
+into a second bullet. The separator is now mid-line, so the bullet reads as the author wrote it.
+
+The GOI folder README's planning-material list had the same shape. The em dash separated a link from its
+description, and the conversion made the description its own bullet. It is now an indented continuation of the link
+bullet, which is the form the same list already used two entries below it. Two entries in that list had lost their
+bullets altogether during the rewrite and were given them back, so the list has its five entries again.
+
+### Four further repairs, and two parity decisions
+
+The History BOOK's opening list of signs is a list of six marked entries again, not three bullets followed by a
+run-on paragraph. R5-05 is closed on the base commit, which carries all six entries as hyphen bullets, so the six
+markers the list now has are the ones the author wrote. The chapter around it was not re-laid-out and no sentence was
+changed.
+
+The anomaly-classification archive's Markdown Registry Band block is six bullets. Five of its six entries had lost
+their markers and the sixth had been left as an em dash, so the block rendered as one paragraph. Its plain-text twin
+already carried six clean bullets, and the two editions now agree. The same file's plain-text lifecycle list is seven
+bullets, with EXPLAINED split out of the end of the NEUTRALIZED line where the wrap had run it together, and the
+Markdown edition already read that way.
+
+The story archive's Markdown edition carries seven central mystery questions and its plain-text twin carries seven.
+The third question had been absorbed into the second as a continuation line. It is an explicit bullet now.
+
+The live GOI doctrine's "this prevents A.C.T from confusing" list was a single bullet with an em dash in the middle
+of it, which was an artefact of the archive's em dash before the sweep restored the archive's own two-item form. The
+live edition now reads as the archive reads, and its plain-text twin was rebuilt from it. The archive keeps its own
+rendering convention; nothing was rewritten to make the two editions look alike.
+
+The Abyssal Archive Dossier's plain-text edition had no word-count header where the Markdown edition carries one. It
+now carries the same note, naming the same two measured figures, twenty-four thousand three hundred and forty-four
+for the story and twenty-four thousand two hundred and seventy-one for the dossier.
+
+### The class is still not counted, and no figure is claimed for it
+
+A line whose marker was dropped altogether is indistinguishable from a wrapped continuation, so a pattern scan over
+the base tree finds five hundred and twenty-two candidates across one hundred and thirty-four files, and most of them
+are not defects: a heading that was once a bullet and a field-header table both read the same way. The three
+instances named here were read by hand and repaired by hand. The wider class is recorded, not measured.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-06_Review_4_Proofreading_Continuity_Assessment.md` carries section 5.5, the
+marker sweep, the adjudication, the two false positives and the parity decisions, and its matrix is extended to
+forty-seven fixed and sixteen open in place, so there is one authoritative matrix and not two.
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-06_Fresh_Review_42a8054_Assessment.md` carries R5-05 closed, with the reason it
+was closable and the reason the wider class is still not counted. `_ARCHIVE-OPS/tools/README.md` documents the new
+instrument.
+
+### The verification run
+
+`measure_review_findings.py` reads sixty-eight findings: forty-seven fixed, sixteen open, two partial, two false, one
+stale. `ci_check.py` reads forty-nine defect keys at zero. `gate_audit.py` reads fifty gates tested, fifty fired, zero
+blind. `validate_goi_register.py` reads thirty register rows, thirty dossiers, forty-four reserved numbers, three
+hundred and thirty field comparisons, zero problems. `validate_crosswalk_links.py` reads five hundred and ninety-nine
+links checked, zero unresolved. The engine self-test passes. `normalize_list_markers.py --check` reads zero mixed
+blocks and zero lines to fix. `restore_live_doctrines.py --check` exits zero and writes nothing, and all four restored
+live editions still equal `build_live` of their archived editions. `git diff --check` is clean.
+
+### Open
+
+The owner-gated items are unchanged: R4-06 on the production language in ninety-two archive notes, R4-09 on the water
+jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, which closes with OD-2, OD-1 on the dating
+rule for imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 on pairing gates outside
+the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 and R3-08. None of them is a canon
+question this pass could have answered, and none was touched.

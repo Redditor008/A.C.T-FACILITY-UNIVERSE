@@ -34,7 +34,7 @@ The narrative revolves around the following questions:
 
 - Why was **ERE** really digging beneath the Earth?
 - Did ERE discover **ITHYOS** by accident, or were they drawn to it?
-  Is ITHYOS naturally asleep, or was its sleep made into a condition of
+- Is ITHYOS naturally asleep, or was its sleep made into a condition of
   survival?
 - Is **NEMNOLIA / AFD-NB-004** connected to the dream-state of ITHYOS?
 - Did the founders erase their own memories?

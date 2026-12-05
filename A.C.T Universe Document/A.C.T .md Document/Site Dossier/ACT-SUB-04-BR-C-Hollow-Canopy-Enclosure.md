@@ -90,7 +90,7 @@ containment failure.
 
 ### 4.2 Development of Native Containment Fields
 
-The reserve responded by developing native containment fields: perimeter- defined
+The reserve responded by developing native containment fields: perimeter-defined
 sectors where flora anomalies were managed in the environment they required. The
 earliest fields were simple; over time they grew into a coordinated enclosure network.
 
@@ -106,8 +106,8 @@ doctrine, with transport denial built into its containment design.
 Today the enclosure functions as:
 - the in-place observation and management body for the reserve's non-movable
   flora anomalies
-— the demonstration of the Facility's in-place containment doctrine
-— a research site for the study of place-bound anomalous biology
+- the demonstration of the Facility's in-place containment doctrine
+- a research site for the study of place-bound anomalous biology
 
 ---
 

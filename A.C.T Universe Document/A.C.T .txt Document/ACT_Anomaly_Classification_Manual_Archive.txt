@@ -475,18 +475,19 @@ Recognized lifecycle states are:
 - INTEGRATED — the anomaly or a derivative has become part of A.C.T infrastructure,
 procedure, equipment, medicine,
 archive function, or operational capacity.
-— RETIRED — no longer active as an operational problem but retained as controlled
+- RETIRED — no longer active as an operational problem but retained as controlled
 historical record.
-— ARCHIVED — active handling has closed and the file is retained for reference,
+- ARCHIVED — active handling has closed and the file is retained for reference,
 training, law, or possible
 reactivation.
-— NEUTRALIZED — the anomalous effect has ceased, been exhausted, or been rendered nonfunctional. — EXPLAINED
-— resolved as non-anomalous cause, misclassification, hoax, ordinary science, or known non-A.C.T phenomenon.
-— LOST — A.C.T no longer possesses the anomaly, route, source, evidence, or file
+- NEUTRALIZED — the anomalous effect has ceased, been exhausted, or been rendered nonfunctional.
+- EXPLAINED — resolved as non-anomalous cause, misclassification, hoax, ordinary science, or known non-A.C.T
+phenomenon.
+- LOST — A.C.T no longer possesses the anomaly, route, source, evidence, or file
 body needed to claim control.
-— MEMORIALIZED — retained primarily for remembrance of attached
+- MEMORIALIZED — retained primarily for remembrance of attached
 personnel, civilians, sites, or historical consequences.
-— PROHIBITED-FROM-TRANSFORMATION — transformation is formally
+- PROHIBITED-FROM-TRANSFORMATION — transformation is formally
 forbidden while other containment or archive handling may continue.
 
 ============================================================
@@ -503,15 +504,14 @@ Recognized tag families are:
 - PHYS — physical danger such as impact, cutting, pressure, temperature, or weaponization.
 - BIO — anomalous life, infection, growth, mutation, parasitism, or ecological disruption.
 - COG — memory, compulsion, perception, identity, dream, or cognition hazards.
-- MEM / INFO — memetic, language, symbol, audio, visual, reading, naming, or information
-hazards.
-— TEMP — loops, time loss, pre-echoes, delay, chronology damage, or predictive contamination. — SPAT — nonlocal
-space, thresholds, transit, impossible interiors, distance errors, or spatial instability. — STR — Structural
-Reality fracture, classification failure, containment-logic failure, observation instability, or archive drift.
-— COS — abyssal, divine, world-scale, foundational, cosmic, or origin-level hazards.
-— SOC / OPR — recruitment, markets, cover risk, GOI interference, handler risk, asset
-dependency, or institutional
-exposure.
+- MEM / INFO — memetic, language, symbol, audio, visual, reading, naming, or information hazards.
+- TEMP — loops, time loss, pre-echoes, delay, chronology damage, or predictive contamination.
+- SPAT — nonlocal space, thresholds, transit, impossible interiors, distance errors, or spatial instability.
+- STR — Structural Reality fracture, classification failure, containment-logic failure, observation instability, or
+  archive drift.
+- COS — abyssal, divine, world-scale, foundational, cosmic, or origin-level hazards.
+- SOC / OPR — recruitment, markets, cover risk, GOI interference, handler risk, asset dependency, or institutional
+  exposure.
 
 Hazard tags should be few, evidenced, and operationally useful. The first tag family should name the most urgent
 containment problem, not the most dramatic aesthetic.

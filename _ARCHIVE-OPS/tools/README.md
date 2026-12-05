@@ -8,7 +8,9 @@ Working tools for the A.C.T archive. Not fiction, not canon.
 | [build_tech_crosswalk.py](build_tech_crosswalk.py) | Builds the technology index crosswalk: every record block in both technology READMEs carries a link to both editions |
 | [build_master_index_crosswalk.py](build_master_index_crosswalk.py) | Builds the Master Index 50 crosswalk: every entry carries a link to both editions in both files |
 | [validate_crosswalk_links.py](validate_crosswalk_links.py) | Resolves every link in the five crosswalked index files against the working tree |
-| [measure_review_findings.py](measure_review_findings.py) | Measures all 63 findings of Review 1, Review 2, Review 3 and the 2026-12-06 proofreading preview against the working tree, one line per finding, with a fixed set of statuses |
+| [measure_review_findings.py](measure_review_findings.py) | Measures all 68 findings of Review 1, Review 2, Review 3, the 2026-12-06 proofreading preview and the 2026-12-06 fresh review of `42a8054` against the working tree, one line per finding, with a fixed set of statuses |
+| [normalize_list_markers.py](normalize_list_markers.py) | Gives every list one marker, so a list that opened with a hyphen bullet and continued with em dashes renders as a list. Reports with `--check`, repairs with `--fix` |
+| [adjudicate_markers.py](adjudicate_markers.py) | Checks the marker sweep against the repository's own history: every converted line is looked up by its text in the tree of the session base commit, and the verdict says whether the sweep restored the author's marker or whether the line has to be read by hand |
 
 ## The finding instrument
 
@@ -54,6 +56,56 @@ measures how much of its body the file that now carries its subject contains, wh
 turned "the Part series was consolidated" from a guess into a measurement. It returns
 *unprovable* rather than *failed* if the history ever stops holding those files, because an
 unprovable claim is not a failed one.
+
+**The Part measurement was quoting a remembered figure until 2026-12-06.** The message said
+each old Part file's body was "86% to 100%" contained in its successor, and that range was
+hardcoded in the text rather than measured. The instrument now resolves the last commit that
+still held the Part directory — the files are no longer in the tree, so reading `HEAD` made
+the proof unmeasurable — measures each file against its successor, and quotes what it finds:
+**77% to 100%**. The same pass stopped R4-15 from quoting remembered tool counts and made it
+read the live figures instead.
+
+## The list-marker rule
+
+Markdown treats `-` as a bullet. It does not treat an em dash or an en dash as one, so a
+list that opens with a hyphen bullet and continues with em dashes renders as one list item
+followed by a paragraph. The corpus carried that shape in 223 list blocks across 116 files,
+in both editions, and nothing gated it.
+
+`normalize_list_markers.py` gives every list one marker, and `MIXED_LIST_MARKERS` in
+`corpus_numbers.py` holds the result at zero. The rule is deliberately narrow: a list that
+uses **one** marker throughout is that file's established form and is not touched — the
+technology index, the open-questions chapters of the technology records and the definition
+lists in the designation reference all write their lists with em dashes on purpose. The
+defect is the *mix*, because inside one list the reader cannot tell which lines are items.
+
+```
+python3 _ARCHIVE-OPS/tools/normalize_list_markers.py --check
+python3 _ARCHIVE-OPS/tools/normalize_list_markers.py --fix
+```
+
+### Checking the sweep against the history
+
+A sweep that rewrites hundreds of lines by pattern has to be checked against something
+stronger than a pattern. The repository keeps its own history, and the history records what
+the author wrote before a later pass introduced the em dashes. `adjudicate_markers.py` looks
+every converted line up by its text in the tree of the session base commit and reports what
+the base carried there:
+
+| Verdict | Lines | Meaning |
+|---|---|---|
+| RESTORED | 502 | The same text was a hyphen bullet at the base, so the sweep put back the marker the author had written. |
+| BASE-EM-DASH | 0 | The base itself carried the em dash. There were none. |
+| NOT-AT-BASE | 29 | The text was not a bullet line at the base, so the base cannot settle it and the line is read by hand. |
+
+Twenty-seven of the twenty-nine hand-read lines were genuine list items. Two were false
+positives — an em dash that separated a definition inside a single bullet, and an em dash
+that separated a link from its description — and both were repaired. The instrument is the
+record of how that was decided, and it can be re-run at any time:
+
+```
+python3 _ARCHIVE-OPS/tools/adjudicate_markers.py
+```
 
 Run it with:
 

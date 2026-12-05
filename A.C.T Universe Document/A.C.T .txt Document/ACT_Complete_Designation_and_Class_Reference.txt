@@ -1342,9 +1342,9 @@ I-14 Record and File State Vocabulary
 Anomaly files and their supporting records carry state fields whose vocabulary is consistent across the archive:
 
 - Archive Status (on the file header): Active — the file is in current
-operational use; Active Restricted Record —
-active but distribution-limited; Archived — retired from active use; Sealed
-— closed by authority and not to be opened without higher clearance.
+operational use; Active Restricted Record — active but distribution-limited;
+Archived — retired from active use; Sealed — closed by authority and not to be
+opened without higher clearance.
 - FILE STATUS (in metadata): Active / Restricted / Sealed follow the same meaning
 as above; other file-status values
 appear in context (Under Review, Dormant).

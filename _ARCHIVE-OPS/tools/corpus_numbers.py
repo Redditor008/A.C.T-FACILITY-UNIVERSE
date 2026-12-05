@@ -100,6 +100,69 @@ def read(p: pathlib.Path) -> str:
     return p.read_text(encoding="utf-8", errors="replace")
 
 
+# The three markers a list item may carry. A hyphen is the only one Markdown
+# treats as a bullet; an em dash and an en dash are ordinary prose characters,
+# so a line that opens with one renders as a paragraph line and not as an item.
+LIST_MARKERS = ("- ", "— ", "– ")
+
+
+def list_blocks(text: str):
+    """Yield the top-level list blocks of a document.
+
+    A block is the run of list items that belong to one list. The block is read
+    the way Markdown reads it: an item may carry indented continuation lines and
+    flush-left lazy continuation lines, a blank line may sit between items, and
+    the list ends at the first line that follows a blank line and is neither an
+    item nor a continuation.
+
+    The block is the unit a marker rule can be applied to, because a rule that
+    looked at the file instead would drag in lists that merely share a page.
+    """
+    fence = False
+    block: list[tuple[int, str, str]] = []
+    after_blank = True
+    for i, line in enumerate(text.split("\n")):
+        s = line.strip()
+        if s.startswith("```"):
+            fence = not fence
+            continue
+        if fence:
+            continue
+        if not s:
+            after_blank = True
+            continue
+        if line.startswith((" ", "\t")):
+            after_blank = False
+            continue
+        if s.startswith(LIST_MARKERS):
+            block.append((i, s[:2], s[2:]))
+            after_blank = False
+            continue
+        if block and not after_blank:
+            after_blank = False
+            continue
+        if block:
+            yield block
+            block = []
+        after_blank = False
+    if block:
+        yield block
+
+
+def mixed_list_blocks(text: str) -> list[list[tuple[int, str, str]]]:
+    """The list blocks whose items do not all carry the same marker.
+
+    A block that mixes a hyphen bullet with an em dash renders as a list with
+    one real item followed by a paragraph, which is the defect the fresh
+    proofreading review found in the Brazil dossiers and which was never a gate.
+    """
+    out = []
+    for block in list_blocks(text):
+        if len({m for _, m, _ in block}) > 1:
+            out.append(block)
+    return out
+
+
 def main() -> int:
     files = texts()
     md = [p for p in files if p.suffix == ".md"]
@@ -538,6 +601,60 @@ def main() -> int:
                 wide_prose += 1
     r["MD_WIDE_LINK_LINES"] = wide_link
     r["MD_WIDE_PROSE_LINES"] = wide_prose
+
+    # Owner finding 2026-12-06: a list that opens with a hyphen bullet and
+    # continues with em dashes renders as one list item followed by a paragraph,
+    # because Markdown does not treat an em dash as a bullet. The Brazil site
+    # dossiers were found this way, and the same shape was sitting in 120
+    # Markdown blocks and 97 plain-text blocks across the corpus with no gate
+    # over it. Blocks that use one marker throughout are left alone: a file that
+    # writes its whole list with em dashes is that file's established form, and
+    # a rule that rewrote it would be rewriting the archive's voice.
+    r["MIXED_LIST_MARKERS"] = sum(
+        len(mixed_list_blocks(read(p))) for p in files
+    )
+
+    # Owner finding 2026-12-06: the story index said of itself that it was
+    # generated and therefore could not drift, quoted the manuscript at 24,546
+    # words and the dossier at 24,275, and then said of the dossier that it was
+    # longer than the manuscript. No generator exists; the manuscript figure was
+    # 202 words stale; and the comparison was the wrong way round, because on
+    # the archive's own measure the dossier is 69 words SHORTER than the story.
+    # The convention is recoverable from history - at the commit that corrected
+    # these figures the quoted pair was exactly the whitespace-token count of
+    # the two Markdown files - so the figures are now measured against the
+    # files and the claim is gated instead of asserted.
+    r["STORY_INDEX_WORD_COUNTS"] = 0
+    _story_index = STORY / "00-Story-Index.md"
+    _story_dossier = STORY / "08-The_Complete_Abyssal_Archive_Dossier.md"
+    _story_ms = STORY / "01-The-Facility-That-Forgot-Its-First-Lie-Full-Manuscript.md"
+    if _story_index.is_file() and _story_dossier.is_file() and _story_ms.is_file():
+        _measured = {len(read(_story_ms).split()), len(read(_story_dossier).split())}
+        _quoted_all: set[int] = set()
+        _quoted_index: set[int] = set()
+        for _f in (_story_index, _story_dossier):
+            for m in re.finditer(r"(\d{1,3}(?:,\d{3})+)(?:\s+words|-word)", read(_f)):
+                _quoted_all.add(int(m.group(1).replace(",", "")))
+                if _f == _story_index:
+                    _quoted_index.add(int(m.group(1).replace(",", "")))
+        r["STORY_INDEX_WORD_COUNTS"] = (
+            len(_quoted_all - _measured) + len(_measured - _quoted_index)
+        )
+
+    # Owner finding 2026-12-06: the story index gave its reading order as
+    # backticked paths, so the eight entries a newcomer is told to open first
+    # were not clickable. They are relative links now, and a rename in the
+    # story folder would break them silently unless something checks.
+    r["STORY_INDEX_LINKS"] = 0
+    _story_index_links = STORY / "00-Story-Index.md"
+    if _story_index_links.is_file():
+        for _m in re.finditer(r"\[([^\]]+)\]\(([^)]+)\)", read(_story_index_links)):
+            _t = _m.group(2)
+            if _t.startswith("http"):
+                continue
+            if not (_story_index_links.parent
+                    / urllib.parse.unquote(_t.split("#")[0])).resolve().exists():
+                r["STORY_INDEX_LINKS"] += 1
 
     tmd = sorted(p for p in TECH_MD.iterdir() if p.is_file() and p.suffix == ".md")
     ttx = sorted(p for p in TECH_TXT.iterdir() if p.is_file() and p.suffix == ".txt")

@@ -84,9 +84,9 @@ LOGGED ATTEMPTS:
 - ATTEMPT 1: Subject walks 20m. He reports "the fog is clearing."
   Subject blinks. He is standing back at the center, facing a dead oak
   tree.
-— ATTEMPT 4: Subject runs. He reaches a fence line. He steps over it.
+- ATTEMPT 4: Subject runs. He reaches a fence line. He steps over it.
   Subject is instantly back at the tree.
-— ATTEMPT 19: Subject is exhausted. He has attempted exit 19 times in
+- ATTEMPT 19: Subject is exhausted. He has attempted exit 19 times in
   one hour. He reports: "The tree is getting closer every time I
   leave it."
 

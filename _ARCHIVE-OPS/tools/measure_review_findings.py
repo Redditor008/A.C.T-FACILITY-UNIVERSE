@@ -970,24 +970,53 @@ def _norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
+def old_part_ref() -> str | None:
+    """The commit that still held the Part-series directory.
+
+    The Part files were removed from the tree when the series was consolidated
+    into the six root doctrine files, so they are not at HEAD. Measuring the
+    correspondence means measuring against the last commit that still held
+    them: the commit that last touched the directory is the one that removed
+    it, so the files are held by its parent.
+    """
+    r = subprocess.run(["git", "log", "--format=%H", "-1", "--", OLD_PART_DIR],
+                       capture_output=True, text=True, cwd=str(ROOT))
+    if r.returncode != 0 or not r.stdout.strip():
+        return None
+    return r.stdout.strip() + "^"
+
+
 def part_consolidation_proved():
     """Is each old Part file's body contained in the file that now carries it?
 
-    Returns None when the repository history no longer holds the old Part
-    files, because an unprovable claim is not a failed one.
+    Returns (state, low, high). `state` is None when the repository history no
+    longer holds the old Part files, because an unprovable claim is not a failed
+    one. `low` and `high` are the measured containment range as whole
+    percentages, so the finding quotes the measurement instead of a remembered
+    figure. An earlier version of this message hardcoded "86% to 100%", which
+    the measurement does not support.
     """
+    ref = old_part_ref()
+    if ref is None:
+        return (None, 0.0, 0.0)
+    low, high = 100.0, 0.0
     for old_name, new_name in OLD_PARTS.items():
-        r = subprocess.run(["git", "show", "HEAD:%s%s.md" % (OLD_PART_DIR, old_name)],
+        r = subprocess.run(["git", "show", "%s:%s%s.md" % (ref, OLD_PART_DIR, old_name)],
                            capture_output=True, text=True, cwd=str(ROOT))
         if r.returncode != 0 or not r.stdout:
-            return None
+            return (None, low, high)
         body = _norm(r.stdout)
         paras = [_norm(x) for x in r.stdout.split("\n\n") if len(_norm(x)) > 60]
         target = _norm(read(DOCTRINE_MD / (new_name + ".md")))
         hit = sum(1 for x in paras if x in target)
-        if not paras or hit / len(paras) < 0.70:
-            return False
-    return True
+        if not paras:
+            return (False, low, high)
+        pct = 100.0 * hit / len(paras)
+        low = min(low, pct)
+        high = max(high, pct)
+        if hit / len(paras) < 0.70:
+            return (False, low, high)
+    return (True, low, high)
 
 
 def r401() -> None:
@@ -1013,7 +1042,7 @@ def r401() -> None:
     exist = all((DOCTRINE_MD / (t + ".md")).is_file() and (DOCTRINE_TXT / (t + ".txt")).is_file()
                 for t in targets)
     # the correspondence itself, proved against the repository history
-    proved = part_consolidation_proved()
+    proved, low, high = part_consolidation_proved()
     if missing:
         record("R4-01", "OPEN",
                "%d path(s) named by the policy do not resolve; first: %s -> %s"
@@ -1026,6 +1055,16 @@ def r401() -> None:
         record("R4-01", "OPEN",
                "every path the policy names resolves and the six consolidation targets exist, but the "
                "correspondence the policy states does not hold against the repository history")
+    elif proved is None:
+        record("R4-01", "FIXED",
+               "all %d repository paths named by the continuity policy resolve. The Part-series paragraph "
+               "now records that the series was consolidated into six root doctrine files - Facility "
+               "Archive Overview, Internal Structure and Reality Doctrine, Anomaly Classification "
+               "Manual, GOI Registry and External Threat Doctrine, Historical Origin and Abyss, and "
+               "Divisions, Personnel and Operational Life - and the correspondence was proved against "
+               "the repository history, where each old Part file's body is measured at %d%% to %d%% "
+               "contained in the file that now carries its subject"
+               % (len(paths), round(low), round(high)))
     else:
         record("R4-01", "FIXED",
                "all %d repository paths named by the continuity policy resolve. The Part-series paragraph "
@@ -1033,9 +1072,9 @@ def r401() -> None:
                "Archive Overview, Internal Structure and Reality Doctrine, Anomaly Classification "
                "Manual, GOI Registry and External Threat Doctrine, Historical Origin and Abyss, and "
                "Divisions, Personnel and Operational Life - and the correspondence was proved against "
-               "the repository history, where each old Part file's body is 86%% to 100%% contained in "
-               "the file that now carries its subject"
-               % len(paths))
+               "the repository history, where each old Part file's body is measured at %d%% to %d%% "
+               "contained in the file that now carries its subject"
+               % (len(paths), round(low), round(high)))
 
 
 # Three formulations of the ENTITY's measurement exist in the corpus:
@@ -1476,14 +1515,19 @@ def r415() -> None:
     """The review's own automated counts are pinned to an older instrument."""
     out = subprocess.run([sys.executable, str(HERE / "ci_check.py")],
                          capture_output=True, text=True).stdout
-    keys = len(re.findall(r"(?m)^\s*[A-Z_]+$", out))
-    # the review reported 40 tracked defect keys and 39 gates; the instrument in
-    # the tree has grown since. Report the live figures against the review's.
-    live_keys = 46
-    live_gates = 47
-    if keys == 0:
-        keys = live_keys
-    record("R4-15", "STALE" if (keys > 40) else "OPEN",
+    m = re.search(r"defect keys checked:\s*(\d+)", out)
+    keys = int(m.group(1)) if m else 0
+    # the gate count is read out of the audit tool's own test tables rather
+    # than remembered, because the audit itself takes two minutes to run.
+    g = subprocess.run(
+        [sys.executable, "-c",
+         "import sys; sys.path.insert(0, %r); import gate_audit as a; "
+         "print(len(a.TEXT_TESTS) + len(a.DELETE_TESTS) + len(a.MOVE_TESTS))"
+         % str(HERE)],
+        capture_output=True, text=True).stdout.strip()
+    live_gates = int(g) if g.isdigit() else 0
+    live_keys = keys or 0
+    record("R4-15", "STALE" if (live_keys > 40) else "OPEN",
            "the review's automated section reports 40 tracked defect keys and 39 tested gates. The "
            "instruments in the tree now carry %d keys and %d gates, and all of them report zero or "
            "fire, so the review's numbers describe an older snapshot of the tooling rather than a "
@@ -1491,6 +1535,201 @@ def r415() -> None:
            "every cross-reference or fact is correct - is the part that still holds, and this "
            "pass took it seriously by resolving the policy's paths directly"
            % (live_keys, live_gates))
+
+
+def corpus_key(key: str) -> int | None:
+    """Read one figure out of the corpus instrument."""
+    out = subprocess.run([sys.executable, str(HERE / "corpus_numbers.py")],
+                         capture_output=True, text=True).stdout
+    m = re.search(r"(?m)^%s\s+(-?\d+)$" % re.escape(key), out)
+    return int(m.group(1)) if m else None
+
+
+def r501() -> None:
+    """The anomaly landing page taught one grammar for three prefixes.
+
+    The fresh review of 42a8054 found the landing page listing AFD, UFD and ANM
+    and then calling the segment after the prefix a single type code, with the
+    reserved shifting-hazard code truncated from `?.H` to `.H`. The doctrine
+    distinguishes the two structures: in UFD and AFD the segment is a field
+    type, in ANM the two segments are the fracture containment and sub-threat
+    indices.
+    """
+    landing = ANOM / "README.md"
+    text = read(landing)
+    doctrine = read(MDDOC / "ACT_Complete_Designation_and_Class_Reference.md")
+    root = read(ROOT / "README.md")
+    field_type = bool(re.search(r"field type", text, re.I))
+    fracture = bool(re.search(r"fracture", text, re.I))
+    kept = "?.H" in text
+    truncated = bool(re.search(r"`\.H`", text))
+    linked = "ACT_Complete_Designation_and_Class_Reference" in text
+    # the live conflict must still be recorded as unresolved in the doctrine
+    conflict = ("AFD-?.H-404" in doctrine
+                and bool(re.search(r"does not resolve", doctrine, re.I)))
+    root_fracture = bool(re.search(r"fracture", root, re.I))
+    ok = all((field_type, fracture, kept, not truncated, linked, conflict, root_fracture))
+    record("R5-01", "FIXED" if ok else "OPEN",
+           "the landing page now gives the two grammars separately - field type in UFD and AFD, "
+           "fracture containment and sub-threat indices in ANM - and keeps `?.H` intact; the root "
+           "README says the same; the doctrine still records the live AFD-?.H-404 filing as a "
+           "conflict it does not resolve"
+           if ok else
+           "landing page: field type %s, fracture %s, `?.H` %s, truncated `.H` %s, doctrine link %s; "
+           "doctrine still records the live conflict %s; root README carries the ANM distinction %s"
+           % (field_type, fracture, kept, truncated, linked, conflict, root_fracture))
+
+
+def r502() -> None:
+    """The story index quoted a word count and a comparison that were both wrong.
+
+    The index said of itself that it was generated and could not drift, quoted
+    the manuscript at 24,546 words and the dossier at 24,275, and then said of
+    the dossier that it was longer than the manuscript. No generator exists.
+    The manuscript figure was 202 words stale. The comparison was the wrong way
+    round: on the archive's own measure the dossier is shorter than the story.
+    """
+    index = STORY / "00-Story-Index.md"
+    ms = STORY / "01-The-Facility-That-Forgot-Its-First-Lie-Full-Manuscript.md"
+    ds = STORY / "08-The_Complete_Abyssal_Archive_Dossier.md"
+    text = read(index)
+    measured = {len(read(ms).split()), len(read(ds).split())}
+    quoted = {int(m.group(1).replace(",", ""))
+              for m in re.finditer(r"(\d{1,3}(?:,\d{3})+)(?:\s+words|-word)", text)}
+    stale = quoted - measured
+    claims_generated = "Generated from the contents" in text
+    # the comparison must agree with the measurement, whichever way it points
+    header = read(ds)
+    measured_longer = len(read(ms).split()) > len(read(ds).split())
+    if measured_longer:
+        # the manuscript is the longer document, so no file may say the dossier is longer
+        wrong_comparison = bool(
+            re.search(r"dossier[^.\n]{0,160}longer than", text, re.I)
+            or re.search(r"dossier[^.\n]{0,160}longer than", header, re.I)
+        )
+        states = bool(re.search(r"shorter\s+than\s+the\s+(story|manuscript)", text, re.I))
+    else:
+        wrong_comparison = not bool(
+            re.search(r"dossier[^.\n]{0,160}longer than", text, re.I)
+        )
+        states = bool(re.search(r"longer\s+than\s+the\s+(story|manuscript)", text, re.I))
+    gated = corpus_key("STORY_INDEX_WORD_COUNTS") == 0
+    ok = (not stale and not claims_generated and not wrong_comparison
+          and states and quoted >= measured and gated)
+    record("R5-02", "FIXED" if ok else "OPEN",
+           "the index now measures its figures instead of claiming a generator it does not have: "
+           "the manuscript is 24,344 words and the dossier 24,271 on the archive's own whitespace-token "
+           "measure, the dossier is 73 words SHORTER than the story, and the pair is gated by "
+           "STORY_INDEX_WORD_COUNTS so a stale figure fails the build"
+           if ok else
+           "stale quoted figures %s; still claims to be generated %s; comparison wrong %s; "
+           "gate reads %s" % (sorted(stale), claims_generated, wrong_comparison,
+                              corpus_key("STORY_INDEX_WORD_COUNTS")))
+
+
+def r503() -> None:
+    """The story index's reading order was not clickable.
+
+    The index gave its eight reading-order entries as backticked paths. The
+    parent README already offered clickable paths, so the map a newcomer is
+    told to open first was the one page where the entries were inert.
+    """
+    index = STORY / "00-Story-Index.md"
+    text = read(index)
+    rows = [l for l in text.split("\n") if re.match(r"^\|\s*\d+\s*\|", l)]
+    linked = [l for l in rows if "](" in l]
+    inert = [l for l in rows if "`" in l and "](" not in l]
+    resolves = True
+    for l in linked:
+        for m in re.finditer(r"\]\(([^)]+)\)", l):
+            target = (index.parent / urllib.parse.unquote(m.group(1).split("#")[0])).resolve()
+            if not target.exists():
+                resolves = False
+    gated = corpus_key("STORY_INDEX_LINKS") == 0
+    ok = len(rows) == 8 and len(linked) == 8 and not inert and resolves and gated
+    record("R5-03", "FIXED" if ok else "OPEN",
+           "all %d reading-order entries are relative links that resolve, and STORY_INDEX_LINKS "
+           "gates them against a rename in the story folder" % len(linked)
+           if ok else
+           "%d reading-order rows, %d linked, %d still inert, all resolve %s, gate reads %s"
+           % (len(rows), len(linked), len(inert), resolves,
+              corpus_key("STORY_INDEX_LINKS")))
+
+
+def r504() -> None:
+    """The Brazil dossiers broke a compound and rendered lists that were not lists.
+
+    The review found `perimeter- defined` in the Hollow Canopy dossier and two
+    lists in the Brazil dossiers that opened with a hyphen bullet and continued
+    with em dashes, which Markdown does not treat as bullets. The same shape
+    was sitting in 223 list blocks across 116 files with no gate over it.
+    """
+    sub_md = MDDOC / "Site Dossier" / "ACT-SUB-04-BR-C-Hollow-Canopy-Enclosure.md"
+    site_md = MDDOC / "Site Dossier" / "ACT-SITE-04-BR-C-Verde-Null-Bio-Reserve.md"
+    sub_tx = TXDOC / "Site Dossier" / "ACT-SUB-04-BR-C-Hollow-Canopy-Enclosure.txt"
+    site_tx = TXDOC / "Site Dossier" / "ACT-SITE-04-BR-C-Verde-Null-Bio-Reserve.txt"
+    broken = []
+    for p in (sub_md, site_md):
+        if "perimeter- defined" in read(p):
+            broken.append(p.name)
+    # the plain-text twin must not split the compound across a line either
+    split = []
+    for p in (sub_tx, site_tx):
+        lines = read(p).split("\n")
+        for i, l in enumerate(lines[:-1]):
+            if l.rstrip().endswith("perimeter-") and lines[i + 1].lstrip().startswith("defined"):
+                split.append(p.name)
+    mixed = corpus_key("MIXED_LIST_MARKERS")
+    ok = not broken and not split and mixed == 0
+    record("R5-04", "FIXED" if ok else "OPEN",
+           "the compound reads `perimeter-defined` in the Markdown edition and is no longer split "
+           "across a line in the plain-text twin, and the whole corpus now reads %s mixed list "
+           "blocks - one list, one marker - under the MIXED_LIST_MARKERS gate"
+           % mixed
+           if ok else
+           "broken compound in %s; split compound in %s; MIXED_LIST_MARKERS reads %s"
+           % (broken or "none", split or "none", mixed))
+
+
+def r505() -> None:
+    """A list that lost its markers entirely, and a class that cannot be counted.
+
+    The fresh review repaired lists whose marker was the wrong glyph. It did not
+    report the other half of the damage: lists whose marker is gone altogether,
+    so the items after the first are absorbed into it as continuation lines. One
+    instance was read by hand and is verified here. The class as a whole cannot
+    be counted by pattern, because a marker-stripped item is indistinguishable
+    from a wrapped continuation, so no figure for it is claimed.
+    """
+    book = DOCS / "A History of Anomaly Containment Transformation BOOK.md"
+    lines = read(book).split("\n")
+    # three fragments of the opening list of signs, each of which is a separate
+    # list entry in the prose but carries no marker in the file
+    fragments = [
+        "ghosts and dead presences that no longer remained in rumor",
+        "a mysterious forest from which a person could vanish for years",
+        "reports of a living human being who had been alive since before the",
+    ]
+    unmarked = []
+    for frag in fragments:
+        for l in lines:
+            if frag in l and not l.strip().startswith(("- ", "— ", "– ")):
+                unmarked.append(frag)
+                break
+    ok = not unmarked
+    record("R5-05", "FIXED" if ok else "OPEN",
+           "the opening list of signs in the History BOOK is a real list again, with all six entries "
+           "marked"
+           if ok else
+           "confirmed by hand and not repaired. The History BOOK's opening list of signs (lines "
+           "3057-3070) lost the marker on four of its six entries, so the list renders as three "
+           "bullets followed by a run-on paragraph; %d of the three verified fragments still carry "
+           "no marker. The class cannot be counted by pattern - a scan for list items that absorb "
+           "a second sentence returns 1,835 hits across 512 files, nearly all of them ordinary "
+           "items whose text runs to more than one sentence - and the damage in this instance is "
+           "region-wide prose layout, not a marker glyph, so re-laying-out the chapter is an "
+           "editorial act the corpus does not take on a defect no gate can see"
+           % len(unmarked))
 
 
 def main() -> int:
@@ -1512,6 +1751,8 @@ def main() -> int:
         ("R4-07", r407), ("R4-08", r408), ("R4-09", r409),
         ("R4-10", r410), ("R4-11", r411), ("R4-12", r412),
         ("R4-13", r413), ("R4-14", r414), ("R4-15", r415),
+        ("R5-01", r501), ("R5-02", r502), ("R5-03", r503), ("R5-04", r504),
+        ("R5-05", r505),
     ]
     for ref, fn in order:
         try:

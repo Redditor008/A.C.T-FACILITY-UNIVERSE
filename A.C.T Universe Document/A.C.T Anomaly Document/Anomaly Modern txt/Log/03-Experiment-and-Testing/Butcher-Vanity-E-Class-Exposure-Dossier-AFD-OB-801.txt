@@ -98,10 +98,10 @@ LOGGED DATA:
 - T+12 min: Subject identifies a voice. "It wants me to use it. It
 says
             I'm holding it wrong."
-— T+30 min: Subject reports the first "Meat Count." The voice began
+- T+30 min: Subject reports the first "Meat Count." The voice began
             listing the weight of the subject's own internal organs in
             ounces.
-— T+45 min: Subject reports a "Chorus." Thousands of voices repeating:
+- T+45 min: Subject reports a "Chorus." Thousands of voices repeating:
             "tHerre soomUuch Meaat."
 
 RESULT:

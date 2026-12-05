@@ -249,15 +249,18 @@ designation of foundational or origin-level significance and is never assigned c
 Registry Band Doctrine explains what a number range means before a reader treats the
 number as a simple sequence mark.
 
-ENTITY Historical Band — ENTITY-###, closed historical series. Preserved for First Vault and pre-standard
-records. No new ordinary ENTITY files are opened. 000 Foundational Reserve — 000 marks
-origin-level or foundation-level significance. ITHYOS is the controlling example. LEGACY ACCEPTED Band — 001–120
-accepts legacy-era anomalies inside modern UFD/AFD handling. A legacy anomaly may preserve both UFD
-and AFD files when those files record different intake states. — Modern Registry Band
-— 121–999 is the ordinary modern UFD/AFD anomaly range. ANM Fracture-State Band — ANM-XX-XX-0001
-through ANM-XX-XX-9999, with XXXX used for unresolved or obscured numbers.
-Obscured / Reserved / Closed Numbers — numbers may be hidden, reserved, or retired
-when the number itself is classified, structurally important, or historically load-bearing.
+- ENTITY Historical Band — ENTITY-###, closed historical series. Preserved for First Vault and pre-standard
+  records. No new ordinary ENTITY files are opened.
+- 000 Foundational Reserve — 000 marks origin-level or foundation-level significance. ITHYOS is the controlling
+  example.
+- LEGACY ACCEPTED Band — 001–120 accepts legacy-era anomalies inside modern UFD/AFD handling. A legacy
+  anomaly may preserve both UFD and AFD files when those files record different intake
+  states.
+- Modern Registry Band — 121–999 is the ordinary modern UFD/AFD anomaly range.
+- ANM Fracture-State Band — ANM-XX-XX-0001 through ANM-XX-XX-9999, with XXXX used for unresolved or obscured
+  numbers.
+- Obscured / Reserved / Closed Numbers — numbers may be hidden, reserved, or retired
+  when the number itself is classified, structurally important, or historically load-bearing.
 
 A UFD and AFD sharing the same number are not duplicates when one preserves
 provisional intake and the other preserves verified archive status. They are distinct archive states
@@ -494,16 +497,21 @@ Recognized lifecycle states are:
 - ACTIVE-UNCONTAINED — active and not under reliable A.C.T control.
 - UNDER REVIEW — classification, containment, transformation, or record integrity is under formal review.
 - TRANSFORMATION-CANDIDATE — under consideration for controlled change, use, stabilization, or integration.
-  INTEGRATED — the anomaly or a derivative has become part of A.C.T infrastructure, procedure,
-  equipment, medicine, archive function, or operational capacity. RETIRED — no longer active as an
-  operational problem but retained as controlled historical record. ARCHIVED — active handling has closed
-  and the file is retained for reference, training, law, or possible reactivation. — NEUTRALIZED
-  — the anomalous effect has ceased, been exhausted, or been rendered nonfunctional. — EXPLAINED
-  — resolved as non-anomalous cause, misclassification, hoax, ordinary science, or known non-A.C.T phenomenon.
-  LOST — A.C.T no longer possesses the anomaly, route, source, evidence, or file body
-  needed to claim control. — MEMORIALIZED — retained primarily for remembrance of attached personnel,
-  civilians, sites, or historical consequences. PROHIBITED-FROM-TRANSFORMATION — transformation is formally
-  forbidden while other containment or archive handling may continue.
+- INTEGRATED — the anomaly or a derivative has become part of A.C.T infrastructure, procedure,
+  equipment, medicine, archive function, or operational capacity.
+- RETIRED — no longer active as an operational problem but retained as controlled historical
+  record.
+- ARCHIVED — active handling has closed and the file is retained for reference, training,
+  law, or possible reactivation.
+- NEUTRALIZED — the anomalous effect has ceased, been exhausted, or been rendered nonfunctional.
+- EXPLAINED — resolved as non-anomalous cause, misclassification, hoax, ordinary science, or known non-A.C.T
+  phenomenon.
+- LOST — A.C.T no longer possesses the anomaly, route, source, evidence, or file body
+  needed to claim control.
+- MEMORIALIZED — retained primarily for remembrance of attached personnel, civilians, sites, or historical
+  consequences.
+- PROHIBITED-FROM-TRANSFORMATION — transformation is formally forbidden while other containment or archive
+  handling may continue.
 
 3.10 Anomaly Hazard Tags
 
@@ -516,13 +524,15 @@ description, properties, containment procedure, incident history, logs, or resea
 Recognized tag families are:
 - PHYS — physical danger such as impact, cutting, pressure, temperature, or weaponization.
 - BIO — anomalous life, infection, growth, mutation, parasitism, or ecological disruption.
-- COG — memory, compulsion, perception, identity, dream, or cognition hazards. MEM / INFO —
-  memetic, language, symbol, audio, visual, reading, naming, or information hazards. — TEMP — loops,
-  time loss, pre-echoes, delay, chronology damage, or predictive contamination. — SPAT — nonlocal space,
-  thresholds, transit, impossible interiors, distance errors, or spatial instability. STR — Structural Reality
-  fracture, classification failure, containment-logic failure, observation instability, or archive drift. — COS —
-  abyssal, divine, world-scale, foundational, cosmic, or origin-level hazards. SOC / OPR — recruitment, markets,
-  cover risk, GOI interference, handler risk, asset dependency, or institutional exposure.
+- COG — memory, compulsion, perception, identity, dream, or cognition hazards.
+- MEM / INFO — memetic, language, symbol, audio, visual, reading, naming, or information hazards.
+- TEMP — loops, time loss, pre-echoes, delay, chronology damage, or predictive contamination.
+- SPAT — nonlocal space, thresholds, transit, impossible interiors, distance errors, or spatial instability.
+- STR — Structural Reality fracture, classification failure, containment-logic failure, observation instability,
+  or archive drift.
+- COS — abyssal, divine, world-scale, foundational, cosmic, or origin-level hazards.
+- SOC / OPR — recruitment, markets, cover risk, GOI interference, handler risk, asset dependency,
+  or institutional exposure.
 
 Hazard tags should be few, evidenced, and operationally useful. The first tag family should
 name the most urgent containment problem, not the most dramatic aesthetic.

@@ -80,7 +80,7 @@ ECO-LOG:
 - SPECIES 125-FL-01: "Light-Strands." Non-photosynthetic kelp that
 consumes the biological heat radiating from the subject's
 exoskeleton.
-— SPECIES 125-FA-03: "Abyssal Crabs." Miniature versions of
+- SPECIES 125-FA-03: "Abyssal Crabs." Miniature versions of
 Proto-Thal (approx. 30 cm) that serve as cleaner-parasites,
 removing dead tissue from the shell-crevices.
 

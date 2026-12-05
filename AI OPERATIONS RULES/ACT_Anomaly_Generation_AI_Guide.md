@@ -318,7 +318,7 @@ Use when the anomaly’s threat behaves strangely:
 
 - **HARMLESS** — the anomaly produces little or no direct damage despite classification concern
   **BENEFICIAL** — the anomaly improves, heals, repairs, or positively alters conditions instead of harming them
-— **REVERTED** — the anomaly’s damage reverses, undoes itself, or self-corrects after manifestation
+- **REVERTED** — the anomaly’s damage reverses, undoes itself, or self-corrects after manifestation
   **ABSENT** — the danger exists in record or theory, but is not meaningfully
   present
   in observable operation
@@ -373,14 +373,14 @@ Use one of these:
   function.
   **RETIRED** — no longer an active operational problem, but retained as a controlled
   record.
-— **ARCHIVED** — active handling closed; preserved for reference, training, law, or future reactivation.
-— **NEUTRALIZED** — anomalous effect has ceased or been rendered nonfunctional.
-— **EXPLAINED** — resolved as non-anomalous, misclassified, hoax, ordinary science, or known non-A.C.T phenomenon.
+- **ARCHIVED** — active handling closed; preserved for reference, training, law, or future reactivation.
+- **NEUTRALIZED** — anomalous effect has ceased or been rendered nonfunctional.
+- **EXPLAINED** — resolved as non-anomalous, misclassified, hoax, ordinary science, or known non-A.C.T phenomenon.
   **LOST** — A.C.T lacks the anomaly, route, source, evidence, or file body needed
   to
   claim control.
-— **MEMORIALIZED** — retained mainly because people, sites, or historical consequences require remembrance.
-— **PROHIBITED-FROM-TRANSFORMATION** — transformation is formally forbidden.
+- **MEMORIALIZED** — retained mainly because people, sites, or historical consequences require remembrance.
+- **PROHIBITED-FROM-TRANSFORMATION** — transformation is formally forbidden.
 
 ---
 
@@ -420,11 +420,11 @@ Current recognized sub-site network includes:
 - **ACT-SUB-01-US-W** — Glass Orchard Relay; jurisdiction type: witness processing, archive relay, overflow intake
 - **ACT-SUB-02-RU-N** — Frost Hollow Depot; jurisdiction type: cold quarantine, interim storage, biological transfer
   staging
-— **ACT-SUB-03-JP-E** — Silent Reed Annex; jurisdiction type: minor
+- **ACT-SUB-03-JP-E** — Silent Reed Annex; jurisdiction type: minor
 memetic quarantine, document buffering, low-to-mid infohazard handling
-— **ACT-SUB-04-BR-C** — Hollow Canopy Enclosure; jurisdiction
+- **ACT-SUB-04-BR-C** — Hollow Canopy Enclosure; jurisdiction
 type: fixed flora enclosure, in-place biological observation
-— **ACT-SUB-05-ID-C** — Ash Tide Watchpoint; jurisdiction type:
+- **ACT-SUB-05-ID-C** — Ash Tide Watchpoint; jurisdiction type:
 coastal watch, maritime relay, volcanic observation support
 
 ### 10.1 Site Type Examples
@@ -537,9 +537,9 @@ setting consistency across time, geography, and personnel.
 ### 14.1 Date Logic
 - dates on the document must make sense internally
   detection date, verification date, file creation date, and incident history should follow believable order
-— an anomaly should not be verified before it is detected
-— a file should not be updated before it exists
-— if the anomaly is historical, its date logic should reflect the era properly
+- an anomaly should not be verified before it is detected
+- a file should not be updated before it exists
+- if the anomaly is historical, its date logic should reflect the era properly
 
 ### 14.2 Date Spread Rule
 - anomaly dates must not all cluster in one specific decade
@@ -550,14 +550,14 @@ setting consistency across time, geography, and personnel.
   same
   narrow time window unless the batch
   is intentionally tied to one event
-— A.C.T history is long, so anomaly records should reflect that depth
+- A.C.T history is long, so anomaly records should reflect that depth
 
 ### 14.3 Personnel Name Diversity
 - employee names must come from a broader country pool
   do not overuse one naming style, one ethnicity, or one region for every
   researcher,
   operator, medic, or administrator
-— staff names should reflect that A.C.T is a multinational hidden institution
+- staff names should reflect that A.C.T is a multinational hidden institution
   names should fit role, rank, and tone, but still vary naturally across the
   archive
 

@@ -59,7 +59,7 @@ of the Spinosaurus aegyptiacus.
 1. LEGS AND LOCOMOTION:
 - FOSSIL RECORD (2025): Short hind-limbs, indicating a primarily
 aquatic or semi-aquatic existence.
-— AFD-SU-937: Long, powerful hind-limbs capable of sustained bipedal
+- AFD-SU-937: Long, powerful hind-limbs capable of sustained bipedal
 terrestrial pursuit at speeds of 40 km/h.
 
 2. TAIL STRUCTURE:

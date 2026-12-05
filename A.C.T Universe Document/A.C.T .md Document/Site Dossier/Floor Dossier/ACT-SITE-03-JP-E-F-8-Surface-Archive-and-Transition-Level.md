@@ -316,7 +316,7 @@ priorities include:
 - continued operation of the legitimate foundation complex;
 - maintenance of the absolute separation between the public floor and the
   operational archive;
-— preservation of the transition architecture's concealment and control.
+- preservation of the transition architecture's concealment and control.
 
 ---
 

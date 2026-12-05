@@ -73,7 +73,7 @@ DATA:
 - Intrusion detected at 4.8 meters.
 - RESULT: The entire swarm (26 units) exited the hive and performed a
 "Chromatic Flash" maneuver, attempting to blind the intruder.
-— SECONDARY ACTION: Workers began to shed "Crystal Dust" at an
+- SECONDARY ACTION: Workers began to shed "Crystal Dust" at an
 accelerated rate, creating a toxic 2m cloud around the hive.
 
 ADVISORY:

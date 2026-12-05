@@ -171,8 +171,10 @@ A.C.T-FACILITY-UNIVERSE/
   the full mid-level role ladder into it.
 - **Anomaly records** live in `Anomaly Modern txt/` and the two `Anomaly Legacy 01` folders.
   Available modern Markdown editions live separately in `Anomaly Modern md/`.
-  Code families are `AFD` (anomaly, filed), `UFD` (unfiled) and `ANM` (anomaly, modern),
-  with type codes `OB`, `SU`, `CH`, `NB`, `ME`, `IH`, `PL`, `SP`, `TI` and `?.H`.
+  Code families are `AFD` (anomaly, filed), `UFD` (unfiled) and `ANM` (anomaly, modern).
+  In `AFD` and `UFD` the segment after the prefix is a type code — `OB`, `SU`, `CH`, `NB`,
+  `ME`, `IH`, `PL`, `SP`, `TI` and `?.H`. In `ANM` the two letter segments are not type
+  codes: they are the fracture-containment and sub-threat indices.
 - **GOI designation** is `GOI-XX-X-XXX`. The two-letter segment is the **nature class** —
   `BS` business, `CP` corporate, `CU` cultic, `GV` government, `HY` hybrid, `ML` militant.
   The single letter is the **alignment class** — `P` positive, `N` neutral, `X` negative,

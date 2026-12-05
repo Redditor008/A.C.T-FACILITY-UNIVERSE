@@ -1,8 +1,8 @@
 # THE ABYSSAL ARCHIVE DOSSIER
 
 > **What this file is.** A companion dossier to *The Facility That Forgot Its First Lie*, not
-> part of the manuscript. At 24,219 words it is longer than the 24,062-word story it sits
-> beside, so a reader arriving here first should start with the manuscript instead. See
+> part of the manuscript. At 24,271 words it is reference material rather than narrative, and
+> the 24,344-word story it sits beside should be read first. See
 > `00-Story-Index.md` for the intended reading order.
 
 ### A.C.T. ORIGIN RECONSTRUCTION — THE FIRST LIE

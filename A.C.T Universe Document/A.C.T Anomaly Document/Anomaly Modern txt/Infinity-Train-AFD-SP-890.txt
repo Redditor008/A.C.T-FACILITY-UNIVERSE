@@ -89,12 +89,12 @@ The infinite carriages are generated via a probabilistic lottery:
 - Normal Seated Carriage (45%): Standard passenger seating.
 - Cafeteria Carriage (25%): Contains self-replenishing, non-
     anomalous food supplies.
-— Storage Carriage (15%): Contains industrial crates, salvage, and
+- Storage Carriage (15%): Contains industrial crates, salvage, and
     [ BLANK ] materials.
-— Sleeping Room Carriage (10%): Multi-berth cabins.
-— Glass Carriage (2.5%): Rare. Carriages composed entirely of
+- Sleeping Room Carriage (10%): Multi-berth cabins.
+- Glass Carriage (2.5%): Rare. Carriages composed entirely of
     transparent polymer; provides 360-degree view of the Void.
-— Open-Top "Any-Type" Carriage (2.5%): Rare. Carriages lacking a
+- Open-Top "Any-Type" Carriage (2.5%): Rare. Carriages lacking a
     roof; capable of manifesting randomized environments or objects.
 
 +========================================================================+

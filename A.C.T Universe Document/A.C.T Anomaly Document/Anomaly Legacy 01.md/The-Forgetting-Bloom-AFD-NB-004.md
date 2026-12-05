@@ -163,7 +163,7 @@ NOTABLE INCIDENTS:
 - early exposure subjects lost complete recent autobiographical continuity
 - multiple unsafe refinement attempts caused catastrophic biological side
 effects
-— one archive spill event required immediate witness suppression
+- one archive spill event required immediate witness suppression
 
 ## PERSONNEL RECORD
 

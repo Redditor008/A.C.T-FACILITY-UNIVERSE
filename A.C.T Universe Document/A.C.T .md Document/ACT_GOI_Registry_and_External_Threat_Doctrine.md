@@ -330,8 +330,8 @@ For this reason, A.C.T separates documentation into two layers:
 If the group itself is anomalous, it receives **dual filing**.
 
 This prevents A.C.T from confusing:
-- what the group **is as an organization** with — what the group
-  **is as an anomalous condition**
+- what the group **is as an organization** with
+- what the group **is as an anomalous condition**
 
 A cult may worship an anomaly without being anomalous itself. A collective intelligence may
 be both a GOI and an anomaly at once.

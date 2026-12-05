@@ -803,7 +803,7 @@ Daily life inside A.C.T varies by division, but several constants remain:
  every staff member knows less than they want to know and more than
  they
  should know
-— every shift assumes the impossible may become physical
+- every shift assumes the impossible may become physical
 
 A normal day may include:
 - containment review
@@ -1599,7 +1599,7 @@ The following must be demonstrated before any transformation attempt proceeds:
  improved control or Lower Projected Danger — the transformation would make the anomaly
  safer
  or more predictable
-— high-need operational justification — the benefit outweighs the risk
+- high-need operational justification — the benefit outweighs the risk
 
 #### Unstable Asset Conditions
 An anomaly is considered an **unstable asset** if:
@@ -3056,17 +3056,14 @@ age.
 
 These signs included:
 - folklore that should have remained only story, manifesting directly in front of witnesses
- ghosts and dead presences that no longer remained in rumor, but appeared openly
- to
- the living
-— the first known anomalous earthquake, whose origin was not natural in the slightest
- a mysterious forest from which a person could vanish for years and emerge
- physically
- healthy, but confused and
- temporally displaced
-— contradictory events in recorded history that neither scientists nor historians could fully reconcile
- reports of a living human being who had been alive since before the
- year
+- ghosts and dead presences that no longer remained in rumor, but appeared openly
+ to the living
+- the first known anomalous earthquake, whose origin was not natural in the slightest
+- a mysterious forest from which a person could vanish for years and emerge
+ physically healthy, but confused and temporally displaced
+- contradictory events in recorded history that neither scientists nor historians
+ could fully reconcile
+- reports of a living human being who had been alive since before the year
  **15xx** and had not meaningfully aged
 
 These incidents were isolated at first, but to the members of ERE they suggested
@@ -3297,7 +3294,7 @@ been completely observed, and all measurements remain partial, inferred, or unce
  humans approaching too close experience intrusive visions
  that the entity is looking directly at them despite physical
  dormancy
-— weak or unstable minds frequently suffer immediate mental collapse
+- weak or unstable minds frequently suffer immediate mental collapse
  exposed subjects often enter compulsive scribbling phases, transcribing
  unknown words, symbols, or script from an unidentified language
  approximately 24 hours after initial vision exposure, the
@@ -3366,9 +3363,9 @@ leaf system, and petal roots. During blooming cycles it emits a faint cold golde
 - golden sap is the anomaly’s most dangerous property
  when consumed, introduced into the bloodstream, or improperly inhaled in concentrated form, the sap causes immediate
  and often irreversible memory erasure
-— subjects may remain conscious while losing recent or long-term memory structure
-— overexposure causes severe biological damage in addition to memory loss
-— the organism appears to respond to nearby thought, agitation, and spoken memory
+- subjects may remain conscious while losing recent or long-term memory structure
+- overexposure causes severe biological damage in addition to memory loss
+- the organism appears to respond to nearby thought, agitation, and spoken memory
 
 #### Historical Importance
 The discovery team concluded that the organism was too valuable to destroy and too
@@ -3672,7 +3669,7 @@ groups that are themselves anomalous.
  RCT Format = containment / research / transformation live file (CO Block, RE
  Block,
  TR Block)
-— 004-Series = amnestic compound reference derived from AFD-NB-004
+- 004-Series = amnestic compound reference derived from AFD-NB-004
  12 Log Categories = Recovery & Discovery, Interview & Testimony, Experiment & Testing,
  Incident
  & Breach, Exploration
@@ -3730,36 +3727,36 @@ What this book now contains:
 - Complete fracture index (containment and sub-threat)
 - Complete transformation viability scale with authorization protocol, prohibition conditions, required proof, and
  unstable asset conditions
-— Full containment procedure writing standard with all structure categories explained
+- Full containment procedure writing standard with all structure categories explained
  Full breach logic, breach response priority, Broken Masquerade Protocol, REGRESSION Protocol, and termination rule
-— Observation restrictions and breach states
-— Information suppression and redaction format
-— Complete twelve-category anomaly log system with selection rules and naming standard
-— Complete site doctrine (SITE, SUB-SITE, categories, naming, criteria)
-— Complete site registry doctrine and writing standard
-— Complete jurisdiction doctrine (types, priority rules, routing logic, map security)
-— Full global site registry (5 major sites with complete registry entries)
-— Full supporting sub-site registry (5 sub-sites with complete entries)
-— Complete GOI doctrine (qualification, designation, classification stack, file standard, dual filing)
+- Observation restrictions and breach states
+- Information suppression and redaction format
+- Complete twelve-category anomaly log system with selection rules and naming standard
+- Complete site doctrine (SITE, SUB-SITE, categories, naming, criteria)
+- Complete site registry doctrine and writing standard
+- Complete jurisdiction doctrine (types, priority rules, routing logic, map security)
+- Full global site registry (5 major sites with complete registry entries)
+- Full supporting sub-site registry (5 sub-sites with complete entries)
+- Complete GOI doctrine (qualification, designation, classification stack, file standard, dual filing)
  Full sample GOIs (GAA, A-GA, Anstrall Market, Children of the Deep, DREAM .INC,
  Liberty
  Freedoms) with complete
  classification stacks
  Complete historical origin (ERE, first signs, first deployment, ENTITY-000, founding, ABYSS Floor construction, first
  doctrine, transition to modern A.C.T)
-— Foundational anomaly case study: ITHYOS, The World-Sleeper (ENTITY-000 / AFD-CH-000)
+- Foundational anomaly case study: ITHYOS, The World-Sleeper (ENTITY-000 / AFD-CH-000)
  Foundational anomaly case study: NEMNOLIA, The Golden Veil / The Forgetting Bloom (UFD-NB-004
  /
  AFD-NB-004)
-— Complete 004-Series Amnestic Compound Reference (004-A through 004-H with composition, effects, failure risks,
+- Complete 004-Series Amnestic Compound Reference (004-A through 004-H with composition, effects, failure risks,
  authorization, and medical warnings)
  Operational doctrine sequence (DETECT > VERIFY > CONCEAL > CONTAIN > ASSESS >
  RESEARCH >
  TRANSFORM > MAINTAIN)
-— Internal philosophy
-— Operational culture and division function in daily practice
-— Complete glossary of core terms
-— Quick reference index
+- Internal philosophy
+- Operational culture and division function in daily practice
+- Complete glossary of core terms
+- Quick reference index
 
 If future archive materials arrive, they can be added as new chapters or sub-sections
 without breaking the existing

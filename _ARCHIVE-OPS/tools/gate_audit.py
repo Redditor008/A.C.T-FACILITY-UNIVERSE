@@ -209,6 +209,24 @@ TEXT_TESTS = [
     ("REDACTED_VALUE_SPACING",
      "A.C.T Universe Document/ACT MAIN STORY/Chapters/Chapter-01-Correction-Order.md",
      "unspace_redaction", None),
+    # A list that opens with a hyphen bullet and continues with an em dash. The
+    # em dash is not a Markdown bullet, so the reader sees one list item and
+    # then a paragraph where the rest of the list should be. The target must be
+    # a document that currently carries no mixed block, so the injected pair is
+    # the only thing the gate can be counting.
+    ("MIXED_LIST_MARKERS", MD, "append", "\n- injected first item\n— injected second item\n"),
+    # A word count quoted in the story index that no longer matches the file it
+    # describes. The index claimed it was generated and could not drift, and
+    # quoted a pair that was stale in one figure and wrong in one comparison.
+    ("STORY_INDEX_WORD_COUNTS",
+     "A.C.T Universe Document/ACT MAIN STORY/00-Story-Index.md",
+     "append", "\nThe manuscript is 99,999 words.\n"),
+    # A reading-order entry that points at a file which is not there. The story
+    # index gave its reading order as backticked paths, so a rename in the story
+    # folder would have broken the map with nothing to notice it.
+    ("STORY_INDEX_LINKS",
+     "A.C.T Universe Document/ACT MAIN STORY/00-Story-Index.md",
+     "append", "\n[Ghost chapter](Chapters/Chapter-99-Not-Here.md)\n"),
 ]
 # A relocation rather than an edit. The Log folders are divided into
 # per-category shelves, and the defect is a dossier standing in the wrong place,

@@ -467,12 +467,12 @@ dossier pending later registry-integration work.
   category planning; listed names/designations are not approved GOIs.
 - [CONTROLLED RECORD
 FORM](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/main/A.C.T%20Universe%20Document/A.C.T%20GOI%20Document/GOI_MD/00_GOI_Record_Template.md)
-— Universal controlled in-world archive form for a future
+  — Universal controlled in-world archive form for a future
   approved original GOI dossier.
-  GOI RECOVERED DOCUMENT AND INTERCEPT FORMAT DOCTRINE — Controlled in-world format for
+- GOI RECOVERED DOCUMENT AND INTERCEPT FORMAT DOCTRINE — Controlled in-world format for
   recovered
   or intercepted GOI-origin documents.
-[Recovered_Document_Records/](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/main/A.C.T%20Universe%20Document/A.C.T%20GOI%20Document/GOI_MD/Recovered_Document_Records)
+- [Recovered_Document_Records/](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/main/A.C.T%20Universe%20Document/A.C.T%20GOI%20Document/GOI_MD/Recovered_Document_Records)
   — Holding folder for future recovered GOI document records.
 - What the A.C.T. Universe Is, Archive Record — This folder guide.
 
