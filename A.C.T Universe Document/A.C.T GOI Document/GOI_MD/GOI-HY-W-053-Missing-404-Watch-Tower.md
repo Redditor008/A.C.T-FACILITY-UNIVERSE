@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | COOPERATED / MONITOR / HELP |
 | KNOWN LEADERSHIP | Rotating tower offices; personal names compartmented |

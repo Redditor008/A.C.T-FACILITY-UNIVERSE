@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 3 / Site-02 Command
 +========================================================================+
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:          Large Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -182,5 +183,17 @@ the observation glass when such individuals are present.
 
 NOTE 002:
 [STRUCTURAL DATA OMITTED]
+
++========================================================================+
+                             FILE METADATA
++========================================================================+
+
+FILE CREATED:        15/11/1992
+FILE LAST UPDATED:   15/11/1992
+FILE AUTHOR:         Biological Containment Division
+REVIEWED BY:         White Grave Command / Bio-Subject Review
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-SU-902
 
 END OF FILE

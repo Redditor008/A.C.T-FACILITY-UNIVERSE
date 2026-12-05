@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 4 / Site-03-JP-E
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -149,5 +150,15 @@ NOTE 001:
 Subject perceives the A.C.T. staff as "Protagonists" holding the
 window of reality closed. This perspective makes her unusually
 cooperative.
+
+## FILE METADATA
+
+FILE CREATED: 05/12/2015
+FILE LAST UPDATED: 05/12/2015
+FILE AUTHOR: Kurokawa Command / Artificial Cognition Desk
+REVIEWED BY: Kurokawa Command / Artificial Cognition Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-283
 
 END OF FILE

@@ -21,6 +21,7 @@ CLEARANCE REQUIRED: Level 4
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INTANGIBLE
+BOX CLASS: Non-Box
 
 FRACTURE INDEX —
 CONTAINMENT: QUESTIONED
@@ -324,5 +325,15 @@ NOTE 004:
 A.C.T does not currently know whether ANM-QU-AS-0003 is the calendar, the red
 circle, the event statement, the impossible event, or the relationship between
 all four. Until resolved, personnel are to assume all four are dangerous.
+
+## FILE METADATA
+
+FILE CREATED: 24/03/1994
+FILE LAST UPDATED: 30/11/2004
+FILE AUTHOR: Archiver Division / Temporal Event Review
+REVIEWED BY: Temporal Event Review / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: ANM-QU-AS-0003
 
 END OF FILE

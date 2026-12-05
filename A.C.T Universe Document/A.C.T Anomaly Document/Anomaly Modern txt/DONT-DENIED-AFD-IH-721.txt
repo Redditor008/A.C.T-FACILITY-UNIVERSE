@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 2
 +========================================================================+
 
 CONTAINMENT CLASS:   INERT
+BOX CLASS:          Blind Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -160,5 +161,17 @@ NOTE 001:
 A trial where a subject was offered $1,000,000 to say the block was
 'Green' resulted in the subject suffering a localized throat-seizure
 until they recanted and stated it was 'Yellow.'
+
++========================================================================+
+                             FILE METADATA
++========================================================================+
+
+FILE CREATED:        15/03/1994
+FILE LAST UPDATED:   15/03/1994
+FILE AUTHOR:         Archiver Division
+REVIEWED BY:         Kurokawa Command / Info-Hazard Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-IH-721
 
 END OF FILE

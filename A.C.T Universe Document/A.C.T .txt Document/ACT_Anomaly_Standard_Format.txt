@@ -35,6 +35,10 @@ CONTAINMENT CLASS:   [INERT / RESIDUAL / SPORADIC / UNDISCLOSED /
                       ENTROPIC / REACTIVE / EXIGENT / INVERTED /
                       UNENCLOSABLE / INTANGIBLE / TIAMAT / [BLANK]]
 
+BOX CLASS:           [Small Box / Medium Box / Large Box / Massive Box /
+                      Enclosure Box / Box-cass / Monitoring Field /
+                      Blind Box / Eye Box / Non-Box / Unclose]
+
 FRACTURE INDEX —
 CONTAINMENT:         [NONE / QUESTIONED / ABSURD / MUTATED /
                       UNAUTHORED / SCHRÖDINGER]
@@ -424,6 +428,7 @@ HAZARD TAGS:         PHYS-IMPACT / OPR-HANDLING-RISK
 CLEARANCE REQUIRED:  Level 3
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:           Medium Box
 FRACTURE (CONT.):    NONE
 THREAT LEVEL:        4
 FRACTURE (SUB-T.):   NONE

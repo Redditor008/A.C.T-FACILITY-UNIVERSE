@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 3
 +==================================================================================+
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:          Medium Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -229,5 +230,17 @@ During Retrieval Operation Quiet Meridian, one civilian witness remained in the
 active zone for an estimated 72 seconds. The witness survived but could not
 answer questions in chronological order. When asked what happened first, the
 witness replied: "The last part got here before I did."
+
++==================================================================================+
+                                  FILE METADATA
++==================================================================================+
+
+FILE CREATED:        29/04/2009
+FILE LAST UPDATED:   29/04/2009
+FILE AUTHOR:         Field Containment Division / Cosmic Hazard Study Unit
+REVIEWED BY:         Chronometric Review Cell / Central Archive Administration
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-CH-002
 
 END OF FILE

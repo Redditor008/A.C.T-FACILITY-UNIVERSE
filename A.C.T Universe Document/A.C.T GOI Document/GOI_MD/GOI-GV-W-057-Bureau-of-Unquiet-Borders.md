@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | VEILED |
 | A.C.T POSTURE | COOPERATED / MONITOR / MISDIRECT |
 | KNOWN LEADERSHIP | Secretariat council unresolved; field authority held by Crossing Magistrates and Quiet-Line Wardens |

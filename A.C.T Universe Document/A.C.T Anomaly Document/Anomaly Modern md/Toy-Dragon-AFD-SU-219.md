@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INERT
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -157,5 +158,15 @@ staff as "new toy smell."
 during their monitored "Reading Sessions." It appears to enjoy the
 sound of her voice, often napping near the observation pane while
 she reads.
+
+## FILE METADATA
+
+FILE CREATED: 12/12/1950
+FILE LAST UPDATED: 12/12/1950
+FILE AUTHOR: Subject Care Division
+REVIEWED BY: Verde Null Command / Subject Care Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-219
 
 END OF FILE

@@ -106,6 +106,10 @@ In `ANM` form:
   four digits because fracture records share the registry with
   the older numbered series and require room for separate enumeration.
 
+**Series-composite exception.** [AFD-715 (Series Composite) — The 715 Displacement Event, Research & Analysis Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/Log/06-Research-and-Analysis/Thorne-Displacement-Event-Analysis-Dossier-AFD-715.md)
+uses a series-level designation. Its header records `FIELD TYPE: N/A`.
+Do not treat `715` as a field-type code or generalize this exception.
+
 #### UFD — Unknown Field Designation
 
 **Meaning.** UFD is the provisional label. It records that something is **suspected** of being anomalous but has not
@@ -438,6 +442,11 @@ failures, and any conditions under which the anomaly changed its ontological sta
 as the reserved type in the Standard Format and RCT templates and as a
 secondary annotation on files whose behavior
 shifts (for example, object-type filings annotated with a `?.H` behavioral note).
+
+**Recorded conflict.** [AFD-?.H-404 — The Refracted One, Anomaly File](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/The-Refracted-One-AFD-%5BQuestion%5D.H-404.md) remains a live primary `?.H` filing.
+Its filename uses `[Question]` only as a safe spelling; the record retains `AFD-?.H-404`.
+This conflicts with the no-live-designation statement above.
+Preserve the in-record designation; this reference does not resolve the conflict.
 
 **Do not confuse with.** ANM fracture designations (I-3). ANM describes anomalies
 whose *documentation* must use fracture logic; ?.H describes anomalies whose
@@ -1290,6 +1299,18 @@ the containment class (I-4). The distinction is load-bearing: a file that mixes 
 classification, and a reader who treats a class as a redaction (or a redaction
 as a class) has misread the file.
 
+**The second fixed spelling rule.** `[ REDACTED ]` with spaces is a redacted
+**value** — a number, a date, a frequency, a material, a count, a department
+name — something the file would have carried if the authority had allowed it to
+be written. `[REDACTED]` without spaces is a redacted **name**: a person, a
+place, or one segment of a compound identifier, as `Site-Sub-[REDACTED]-PL-C`
+carries it. A name is unspaced because the bracket is part of the name it is
+hiding, and a spaced bracket would break the identifier it belongs to. A value
+is spaced because it stands alone in its sentence or its field. The two are not
+interchangeable, and no global find-and-replace is ever run across them: a
+value written unspaced reads as a name, and a name written spaced reads as a
+value that was removed rather than a thing that was withheld.
+
 ---
 
 ### I-13 RCT Format and Its Axes
@@ -1528,7 +1549,10 @@ Business, Trade. `GOI-ML-G-039` (roadmap provisional) — Militant, Guild.
 
 ### II-4 Registry Numbering and the Live Register
 
-The registry number is sequential and unique within the GOI series. Existing live records at the time of this writing:
+The registry number is sequential and unique within the GOI series. Thirty numbers are issued: 001, 014, 027,
+and 048 through 074. Every issued number is held by a filed dossier, and the live register is kept in the GOI
+Registry, Rival Powers, and External Threat Doctrine, which carries the full file for each group. The thirty
+live records are:
 
 - `GOI-GV-P-001` — Government Anti Anomaly / GAA
 - `GOI-ML-X-014` — Anti-Global Anomaly / A-GA
@@ -1536,6 +1560,33 @@ The registry number is sequential and unique within the GOI series. Existing liv
 - `GOI-CU-X-048` — Children of the Deep / CoTD
 - `GOI-CP-B-049` — DREAM .INC / DREAM
 - `GOI-ML-X-050` — Liberty Freedoms / L.F.
+- `GOI-HY-U-051` — Mysterious Guild
+- `GOI-HY-X-052` — Amazoo Circus / Amazoo
+- `GOI-HY-W-053` — Missing 404 Watch Tower / M404-WT
+- `GOI-CP-P-054` — Lullaby Works / LW
+- `GOI-CP-W-055` — Cairn & Lintel / C&L
+- `GOI-CP-P-056` — Saint-Vera Restoration Concern / SVRC
+- `GOI-GV-W-057` — Bureau of Unquiet Borders / BUB
+- `GOI-GV-N-058` — Crown Office of Ash Keys / COAK
+- `GOI-GV-P-059` — Grey Harbor Civil Rescue Directorate / GHCRD
+- `GOI-GV-X-060` — Office for Witness Continuance / OWC
+- `GOI-CU-P-061` — The Kindly Molt / TKM
+- `GOI-CU-X-062` — Choir of the Unforgotten Name / CUN
+- `GOI-CU-N-063` — Keepers of the Ninth Reliquary / KNR
+- `GOI-CU-P-064` — Last Bell Congregation / LBC
+- `GOI-CU-X-065` — Mercy of the Quiet Sun / MQS
+- `GOI-CU-W-066` — Archivists of the Final Dawn / AFDN
+- `GOI-BS-P-067` — Candle-Under Exchange / CUE
+- `GOI-BS-N-068` — Velvet Provenance House / VPH
+- `GOI-BS-X-069` — Namewright Bazaar / NBZ
+- `GOI-BS-W-070` — Saint Morrow Passage / SMP
+- `GOI-HY-P-071` — Mercy Lock Institute / MLI
+- `GOI-HY-X-072` — Iron Meridian Authority / IMA
+- `GOI-HY-W-073` — Lantern Accord / LTA
+- `GOI-HY-N-074` — Ninefold Ark / NFA
+
+Forty-four numbers inside the issued range were never issued: 002 to 013, 015 to 026, and 028 to 047. They are
+reserved and are never reused. The next number available for an owner-directed group is 075.
 
 ### II-5 Reach Class
 

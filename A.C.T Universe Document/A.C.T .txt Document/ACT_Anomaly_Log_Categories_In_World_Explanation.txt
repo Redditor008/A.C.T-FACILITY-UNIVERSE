@@ -156,12 +156,10 @@ They are especially important when the anomaly's original context matters.
 
 Example:
 
-text
-Maid-Of-Gear-VESPER-Recovery-Dossier-AFD-SU-020.txt
+AFD-SU-020 — Maid Of Gear-VESPER, Recovery & Discovery Dossier
 
-
-This file would contain the alleyway recovery, low-metabolism condition, first-contact behavior, recovered future
-database, and transport to containment.
+This dossier records the alleyway recovery, low-metabolism condition,
+first-contact behavior, recovered future database, and transport to containment.
 
 +--------------------------------------------------------------------------------------------------------------------+
 
@@ -202,11 +200,9 @@ fully visible through sensors.
 
 Example:
 
-text
-Helping-Hand-Testimony-Dossier-AFD-SU-019.txt
+AFD-SU-019 — Helping Hand, Interview & Testimony Dossier
 
-
-This file would preserve first-hour survivor accounts before the
+This dossier preserves first-hour survivor accounts before the
 memory-softening effect reduces the rescuer into a “miracle” narrative.
 
 +--------------------------------------------------------------------------------------------------------------------+
@@ -784,8 +780,8 @@ Examples:
 
 text
 I-AM-A-Test-Testing-Dossier-AFD-OB-001.txt
-Maid-Of-Gear-VESPER-Recovery-Dossier-AFD-SU-020.txt
-Helping-Hand-Testimony-Dossier-AFD-SU-019.txt
+Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.txt
+Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.txt
 MACHINE-Heart-Incident-Dossier-AFD-OB-017.txt
 The-Unwritten-Return-Exploration-Dossier-ANM-UA-AS-0001.txt
 

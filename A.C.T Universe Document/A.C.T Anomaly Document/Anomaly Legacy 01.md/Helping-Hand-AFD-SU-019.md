@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: UNDISCLOSED
+BOX CLASS: Monitoring Field
 
 FRACTURE INDEX —
 CONTAINMENT: QUESTIONED
@@ -254,5 +255,15 @@ NOTE 003:
 Do not classify AFD-SU-019 as harmless simply because it saves lives. Any
 phenomenon that can rewrite rescue memory across months is still operationally
 significant.
+
+## FILE METADATA
+
+FILE CREATED: 18/01/2000
+FILE LAST UPDATED: 18/01/2000
+FILE AUTHOR: Field Containment Division / Memory Effects Review
+REVIEWED BY: Beneficial Anomaly Review / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-019
 
 END OF FILE

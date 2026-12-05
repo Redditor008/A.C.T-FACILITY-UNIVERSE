@@ -2199,10 +2199,14 @@ Dossier filenames should follow this structure:
 
 Examples:
 - I AM A Test Testing Dossier AFD OB 001, Archive Record
-- `Maid-Of-Gear-VESPER-Recovery-Dossier-AFD-SU-020.txt`
-- `Helping-Hand-Testimony-Dossier-AFD-SU-019.txt`
-- `MACHINE-Heart-Incident-Dossier-AFD-OB-017.txt`
-- `The-Unwritten-Return-Exploration-Dossier-ANM-UA-AS-0001.txt`
+- `Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.txt`
+- `Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.txt`
+- `Soul-Pendant-Incident-Dossier-AFD-OB-412.txt`
+- `MACHINE-Heart-Experiment-Testing-Dossier-AFD-OB-017.txt`
+
+Every example above is a filed dossier, and the reader can find it under the anomaly's
+log folder. A record that has no dossier yet is named for its record file instead, as
+`The-Unwritten-Return-ANM-UA-AS-0001.txt` is.
 
 The title should match the anomaly's Title I where possible. The category should be
 short but clear: Recovery,

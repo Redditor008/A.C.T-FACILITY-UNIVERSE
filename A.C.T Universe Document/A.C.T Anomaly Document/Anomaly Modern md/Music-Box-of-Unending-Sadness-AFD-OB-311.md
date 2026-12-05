@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Small Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -147,5 +148,15 @@ NOTE 002:
 Spectroscopic analysis of the "White" and "Black" visual artifacts
 shows they are not mere hallucinations but a localized [ REDACTED ]
 of light-waves.
+
+## FILE METADATA
+
+FILE CREATED: 22/03/2018
+FILE LAST UPDATED: 22/03/2018
+FILE AUTHOR: Object Containment Division
+REVIEWED BY: Kurokawa Site Command / Memetic Hazard Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-311
 
 END OF FILE

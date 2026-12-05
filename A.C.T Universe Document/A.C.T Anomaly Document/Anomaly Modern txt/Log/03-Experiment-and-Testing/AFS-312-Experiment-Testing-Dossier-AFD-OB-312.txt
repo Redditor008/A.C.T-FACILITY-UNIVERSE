@@ -24,7 +24,7 @@ DOSSIER STATUS:      Open — authorized testing under ballistic-vacuum protocol
                            CATEGORY CONTENTS
 +============================================================================+
 
-This dossier belongs to A.C.T Log Category IV — Experiment & Testing Dossier.
+This dossier belongs to A.C.T Log Category III — Experiment & Testing Dossier.
 AFD-OB-312 is held in a Total Light-Absorb vault at ACT-SITE-01-US-W, where
 solar denial prevents any recharge outside authorized testing. All discharge
 testing is performed within a ballistic-vacuum range, with no biological

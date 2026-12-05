@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 4
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Medium Box
 
 FRACTURE INDEX —
 CONTAINMENT: MUTATED
@@ -166,5 +167,15 @@ startling clarity.
 NOTE 002:
 The pendant's glow changed from blue to deep violet after the Thorne
 Incident. It has not changed back.
+
+## FILE METADATA
+
+FILE CREATED: 01/07/1984
+FILE LAST UPDATED: 01/07/1984
+FILE AUTHOR: Medical Care Division / Subject Care Division
+REVIEWED BY: White Grave Command / Bio-Subject Review Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-412
 
 END OF FILE

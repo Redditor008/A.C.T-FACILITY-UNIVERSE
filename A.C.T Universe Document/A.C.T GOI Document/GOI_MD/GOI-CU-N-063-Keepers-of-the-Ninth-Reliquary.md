@@ -12,6 +12,7 @@
 | REACH CLASS | REGIONAL |
 | ANOMALOUS CAPABILITY | PRACTITIONER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | VEILED |
 | A.C.T POSTURE | MONITOR / COOPERATED / CONTAIN |
 | KNOWN LEADERSHIP | Reliquary Abbots, Lamp-Bearers, Bone Notaries, and sealed Ninth Custodian; identity of current Ninth unresolved |

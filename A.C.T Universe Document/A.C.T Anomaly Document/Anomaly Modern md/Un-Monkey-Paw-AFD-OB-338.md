@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INERT
+BOX CLASS: Small Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -169,5 +170,15 @@ NOTE 002:
 O5-7 comment:
 "Stop using the paw to wish for better office chairs. The chairs
 always arrive with one squeaky wheel. It is not worth the paperwork."
+
+## FILE METADATA
+
+FILE CREATED: 05/06/1915
+FILE LAST UPDATED: 05/06/1915
+FILE AUTHOR: Object Containment Division
+REVIEWED BY: Redwood Veil Command / Minor Artifact Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-338
 
 END OF FILE

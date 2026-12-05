@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | ENGINEERING |
 | THREAT LEVEL | 4 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | COOPERATED / MONITOR / HELP / APPROPRIATE |
 | KNOWN LEADERSHIP | Charitable board and surgical directorate unresolved; named physicians use sealed restoration licenses |

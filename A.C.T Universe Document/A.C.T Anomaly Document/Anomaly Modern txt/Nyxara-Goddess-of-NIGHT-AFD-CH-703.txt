@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 5 / [ O5-RESTRICTED ]
 +=============================================================================+
 
 CONTAINMENT CLASS:   TIAMAT
+BOX CLASS:          Unclose
 
 FRACTURE INDEX —
 CONTAINMENT:         ABSURD
@@ -212,5 +213,17 @@ NOTE 002:
 Acoustic sensors on the Moon's surface have recorded a 1,000 km wide
 "Hum" that matches the delta-wave sleep pattern of a human woman,
 slowed by a factor of 4,000.
+
++=============================================================================+
+                                FILE METADATA
++=============================================================================+
+
+FILE CREATED:        07/10/1959 (Lunik 3 Correlation)
+FILE LAST UPDATED:   07/10/1959
+FILE AUTHOR:         Intelligence Division / Cosmic Hazard Review
+REVIEWED BY:         Cosmic Hazard Review / Nusantara Deep Relay (Maritime)
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-CH-703
 
 END OF FILE

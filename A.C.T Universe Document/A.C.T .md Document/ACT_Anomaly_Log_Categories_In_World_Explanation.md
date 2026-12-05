@@ -172,12 +172,10 @@ They are especially important when the anomaly's original context matters.
 
 Example:
 
-```text
-Maid-Of-Gear-VESPER-Recovery-Dossier-AFD-SU-020.txt
-```
+[AFD-SU-020 — Maid Of Gear-VESPER, Recovery & Discovery Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20.txt/Log/01-Recovery-and-Discovery/Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.md)
 
-This file would contain the alleyway recovery, low-metabolism condition, first-contact behavior, recovered future
-database, and transport to containment.
+This dossier records the alleyway recovery, low-metabolism condition,
+first-contact behavior, recovered future database, and transport to containment.
 
 ---
 
@@ -218,11 +216,9 @@ fully visible through sensors.
 
 Example:
 
-```text
-Helping-Hand-Testimony-Dossier-AFD-SU-019.txt
-```
+[AFD-SU-019 — Helping Hand, Interview & Testimony Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20.txt/Log/02-Interview-and-Testimony/Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.md)
 
-This file would preserve first-hour survivor accounts before the
+This dossier preserves first-hour survivor accounts before the
 memory-softening effect reduces the rescuer into a “miracle” narrative.
 
 ---
@@ -800,8 +796,8 @@ Examples:
 
 ```text
 I-AM-A-Test-Testing-Dossier-AFD-OB-001.txt
-Maid-Of-Gear-VESPER-Recovery-Dossier-AFD-SU-020.txt
-Helping-Hand-Testimony-Dossier-AFD-SU-019.txt
+Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.txt
+Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.txt
 MACHINE-Heart-Incident-Dossier-AFD-OB-017.txt
 The-Unwritten-Return-Exploration-Dossier-ANM-UA-AS-0001.txt
 ```

@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 5
 +=================================================================================+
 
 CONTAINMENT CLASS:   UNDISCLOSED
+BOX CLASS:          Unclose
 
 FRACTURE INDEX —
 CONTAINMENT:         UNAUTHORED
@@ -343,5 +344,17 @@ an exposed page renders as a black rectangle except for one frame captured in
 NOTE 004:
 Personnel must not thank AFD-CH-014. Gratitude implies relationship. No
 relationship has been confirmed.
+
++=================================================================================+
+                                  FILE METADATA
++=================================================================================+
+
+FILE CREATED:        03/10/1962
+FILE LAST UPDATED:   03/10/1962
+FILE AUTHOR:         Cosmic Hazard Review / Apocalyptic Continuity Desk
+REVIEWED BY:         Cosmic Hazard Review / Central Archive Administration
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-CH-014
 
 END OF FILE

@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3 / Verde Null Bio-Reserve
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -164,5 +165,15 @@ matched his harness's violet pulse. No interaction authorized.
 
 NOTE 002:
 [STRUCTURAL DATA OMITTED]
+
+## FILE METADATA
+
+FILE CREATED: 10/05/2008
+FILE LAST UPDATED: 10/05/2008
+FILE AUTHOR: Biological Containment Division
+REVIEWED BY: Verde Null Command / Bio-Subject Review
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-NB-325
 
 END OF FILE

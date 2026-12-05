@@ -19,6 +19,7 @@ CLEARANCE REQUIRED:  Level 4
 +=====================================================================================+
 
 CONTAINMENT CLASS:   UNDISCLOSED
+BOX CLASS:          Unclose
 
 FRACTURE INDEX —
 CONTAINMENT:         UNAUTHORED

@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | ENGINEERING |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | COOPERATED / MONITOR / APPROPRIATE |
 | KNOWN LEADERSHIP | Board identity restricted; local projects answer to named Foremen of Threshold and Shelter Wardens |

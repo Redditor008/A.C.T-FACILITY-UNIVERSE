@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 4
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: UNDISCLOSED
+BOX CLASS: Enclosure Box
 
 FRACTURE INDEX —
 CONTAINMENT: UNAUTHORED
@@ -293,5 +294,15 @@ NOTE 004:
 A recovered rifle from Kill Site 015-6 had been bent into the shape of
 antlers.
 No tool marks were found.
+
+## FILE METADATA
+
+FILE CREATED: 02/12/2007
+FILE LAST UPDATED: 02/12/2007
+FILE AUTHOR: Field Containment Division / Wilderness Suppression Desk
+REVIEWED BY: Predatory Humanoid Review / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-015
 
 END OF FILE

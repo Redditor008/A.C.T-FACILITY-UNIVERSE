@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 4
 +========================================================================+
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:          Blind Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -171,5 +172,17 @@ deployment of SAS technology.
 
 NOTE 002:
 [STRUCTURAL DATA OMITTED]
+
++========================================================================+
+                             FILE METADATA
++========================================================================+
+
+FILE CREATED:        12/02/1914
+FILE LAST UPDATED:   12/02/1914
+FILE AUTHOR:         Containment Division / Maritime Observation Desk
+REVIEWED BY:         Nusantara Site Command / Bio-Subject Review
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-NB-964
 
 END OF FILE

@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | VEILED |
 | A.C.T POSTURE | MONITOR / MISDIRECT / COOPERATED / APPROPRIATE |
 | KNOWN LEADERSHIP | Provenance Masters, Receipt Factors, Velvet Notaries, Lot Readers, and private-client officers |

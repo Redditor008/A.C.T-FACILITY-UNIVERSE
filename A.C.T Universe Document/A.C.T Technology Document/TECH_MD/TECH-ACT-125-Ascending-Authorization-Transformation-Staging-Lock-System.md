@@ -78,7 +78,7 @@ locked, recorded, and difficult to cross casually.
 
 ## PHYSICAL OR SYSTEM DESCRIPTION
 
-A AATSL installation includes evaluation suites, preparation chambers, staging locks, authorization terminals,
+An AATSL installation includes evaluation suites, preparation chambers, staging locks, authorization terminals,
 review-office links, chain-of-custody docks, transfer corridor gates, monitoring feeds, floor command controls, and
 documentation stations that bind physical movement to approval records.
 

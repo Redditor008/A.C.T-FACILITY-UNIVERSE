@@ -12,6 +12,7 @@
 | REACH CLASS | REGIONAL |
 | ANOMALOUS CAPABILITY | PRACTITIONER |
 | THREAT LEVEL | 5 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | INFILTRATE / CONTAIN / DISMANTLE |
 | KNOWN LEADERSHIP | The Sounding Council; individual identities restricted and continuity unverified |

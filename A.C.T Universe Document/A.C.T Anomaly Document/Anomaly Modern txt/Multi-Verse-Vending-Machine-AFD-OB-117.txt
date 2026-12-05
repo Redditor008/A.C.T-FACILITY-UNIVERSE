@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 4
 +===========================================================================+
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:          Medium Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -202,5 +203,17 @@ NOTE 002:
 Do not kick the machine if it fails to dispense. The "Sovereign-
 Dignity" research from AFD-SU-009 suggests that the machine
 responds negatively to "Coarse Manners."
+
++===========================================================================+
+                               FILE METADATA
++===========================================================================+
+
+FILE CREATED:        02/10/1958
+FILE LAST UPDATED:   02/10/1958
+FILE AUTHOR:         Object Containment Division
+REVIEWED BY:         Redwood Veil Command / Object Review Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-OB-117
 
 END OF FILE

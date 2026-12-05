@@ -1,6 +1,6 @@
 # A.C.T .md Document
 
-This folder holds 24 records. Doctrine records in markdown, each with its own contents list.
+This folder holds 29 records. Doctrine records in markdown, each with its own contents list.
 
 ## Inside
 
@@ -10,6 +10,7 @@ This folder holds 24 records. Doctrine records in markdown, each with its own co
 
 ## Files
 
+- [ACT_Anomaly_Classification_Manual.md](ACT_Anomaly_Classification_Manual.md)
 - [ACT_Anomaly_Classification_Manual_Archive.md](ACT_Anomaly_Classification_Manual_Archive.md)
 - [ACT_Anomaly_Log_Categories_In_World_Explanation.md](ACT_Anomaly_Log_Categories_In_World_Explanation.md)
 - [ACT_Anomaly_RCT_Format.md](ACT_Anomaly_RCT_Format.md)
@@ -17,5 +18,4 @@ This folder holds 24 records. Doctrine records in markdown, each with its own co
 - [ACT_Anomaly_Standard_Format.md](ACT_Anomaly_Standard_Format.md)
 - [ACT_Anomaly_Standard_Format_Archive.md](ACT_Anomaly_Standard_Format_Archive.md)
 - [ACT_Complete_Designation_and_Class_Reference.md](ACT_Complete_Designation_and_Class_Reference.md)
-- [ACT_Divisions_Personnel_and_Operational_Life_Archive.md](ACT_Divisions_Personnel_and_Operational_Life_Archive.md)
-- …and 16 more
+- …and 21 more

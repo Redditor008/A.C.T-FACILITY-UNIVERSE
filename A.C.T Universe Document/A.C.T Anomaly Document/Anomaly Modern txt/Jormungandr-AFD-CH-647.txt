@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 4 / Serpent-Class Contact Authorization
 +=======================================================================================+
 
 CONTAINMENT CLASS:   UNENCLOSABLE
+BOX CLASS:          Unclose
 
 FRACTURE INDEX —
 CONTAINMENT:         QUESTIONED
@@ -327,5 +328,17 @@ as a child of ITHYOS in official files. Use "possible ITHYOS-lineage claim" or
 NOTE 004:
 If the volcano becomes quiet, do not celebrate until lower-chamber thermal flow
 is confirmed. In this case, silence may mean the serpent has stopped feeding.
+
++=======================================================================================+
+                                     FILE METADATA
++=======================================================================================+
+
+FILE CREATED:        06/10/1974
+FILE LAST UPDATED:   06/10/1974
+FILE AUTHOR:         Field Containment Division / Cosmic Hazard Review
+REVIEWED BY:         Cosmic Hazard Review / Primary Facility Command /
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-CH-647
 
 END OF FILE

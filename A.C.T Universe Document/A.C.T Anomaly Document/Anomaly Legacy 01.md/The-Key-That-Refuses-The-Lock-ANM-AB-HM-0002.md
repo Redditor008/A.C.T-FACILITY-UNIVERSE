@@ -20,6 +20,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: [BLANK]
+BOX CLASS: Non-Box
 
 FRACTURE INDEX —
 CONTAINMENT: ABSURD
@@ -218,5 +219,15 @@ NOTE 003:
 The object has never opened anything that was not already open. This has not
 prevented three separate researchers from trying to use it as a skeleton key.
 All three received the phrase "NOT YET" on their test locks.
+
+## FILE METADATA
+
+FILE CREATED: 19/01/1989
+FILE LAST UPDATED: 19/01/1989
+FILE AUTHOR: Archiver Division / Object Containment Division
+REVIEWED BY: Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: ANM-AB-HM-0002
 
 END OF FILE

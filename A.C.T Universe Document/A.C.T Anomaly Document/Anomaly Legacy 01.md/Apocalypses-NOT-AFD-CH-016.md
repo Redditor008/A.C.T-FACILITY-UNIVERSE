@@ -19,6 +19,7 @@ CLEARANCE REQUIRED: Level 4
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: UNDISCLOSED
+BOX CLASS: Monitoring Field
 
 FRACTURE INDEX —
 CONTAINMENT: QUESTIONED
@@ -326,5 +327,15 @@ NOTE 004:
 If AFD-CH-016 appears alongside AFD-CH-014, all personnel are to withdraw to
 Level 5 observation protocol immediately. One judges apocalypses. The other is
 mistaken for one. Their interaction is not understood.
+
+## FILE METADATA
+
+FILE CREATED: 21/04/2010
+FILE LAST UPDATED: 21/04/2010
+FILE AUTHOR: Cosmic Hazard Review / Field Containment Division
+REVIEWED BY: Cosmic Hazard Review / Apocalyptic Continuity Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-CH-016
 
 END OF FILE

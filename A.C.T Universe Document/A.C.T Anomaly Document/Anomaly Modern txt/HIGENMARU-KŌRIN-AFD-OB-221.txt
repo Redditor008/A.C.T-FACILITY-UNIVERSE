@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 4 / Tactical Review Desk
 +========================================================================+
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:          Small Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -190,5 +191,17 @@ human wielders is currently suspended.
 
 NOTE 002:
 [STRUCTURAL DATA OMITTED]
+
++========================================================================+
+                             FILE METADATA
++========================================================================+
+
+FILE CREATED:        02/03/1978
+FILE LAST UPDATED:   02/03/1978
+FILE AUTHOR:         Object Containment Division
+REVIEWED BY:         Redwood Veil Command / Tactical Review Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-OB-221
 
 END OF FILE

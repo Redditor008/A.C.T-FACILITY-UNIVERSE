@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Medium Box
 
 FRACTURE INDEX —
 CONTAINMENT: SCHRÖDINGER
@@ -278,5 +279,15 @@ NOTE 004:
 A sign has been placed outside the observation room reading: DO NOT STARE AT
 THE MANNEQUIN FOR FIVE MINUTES. This sign is not a joke. Personnel have been
 reminded of this after three separate violations.
+
+## FILE METADATA
+
+FILE CREATED: 09/03/2014
+FILE LAST UPDATED: 09/03/2014
+FILE AUTHOR: Subject Containment Division / Object Behavior Desk
+REVIEWED BY: Humanoid Subject Review / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-013
 
 END OF FILE

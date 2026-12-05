@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 4
 +=========================================================================+
 
 CONTAINMENT CLASS:   EXIGENT
+BOX CLASS:          Large Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -199,5 +200,17 @@ NOTE 002:
 During the 2011 breach, AFD-OB-502 bypassed a standard steel door by
 vibrating its sharpest edges at a frequency that caused the door’s
 molecular structure to [ BLANK ].
+
++=========================================================================+
+                              FILE METADATA
++=========================================================================+
+
+FILE CREATED:        05/12/1994
+FILE LAST UPDATED:   05/12/1994
+FILE AUTHOR:         Object Containment Division
+REVIEWED BY:         Redwood Veil Command / Combat-Anomaly Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-OB-502
 
 END OF FILE

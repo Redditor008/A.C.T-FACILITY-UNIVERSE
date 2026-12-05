@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -175,5 +176,15 @@ on a table while the subject was still lifting him. The technician
 remained suspended 2 meters in the air for 14 minutes until the
 phone was recovered. He described the experience as "being held by a
 very warm, invisible cloud that smelled like jasmine."
+
+## FILE METADATA
+
+FILE CREATED: 21/02/2024
+FILE LAST UPDATED: 21/02/2024
+FILE AUTHOR: Subject Care Division
+REVIEWED BY: Kurokawa Site Command / Artificial Cognition Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-714
 
 END OF FILE

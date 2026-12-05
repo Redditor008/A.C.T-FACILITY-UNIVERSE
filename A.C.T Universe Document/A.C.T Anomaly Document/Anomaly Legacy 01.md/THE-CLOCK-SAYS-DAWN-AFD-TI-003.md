@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Blind Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -248,5 +249,15 @@ times:
 the clock says it is still looking
 
 No repeat of this variant has been approved for testing.
+
+## FILE METADATA
+
+FILE CREATED: 12/11/1998
+FILE LAST UPDATED: 12/11/1998
+FILE AUTHOR: Object Containment Division / Chronometric Review Cell
+REVIEWED BY: Chronometric Review Cell / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-TI-003
 
 END OF FILE

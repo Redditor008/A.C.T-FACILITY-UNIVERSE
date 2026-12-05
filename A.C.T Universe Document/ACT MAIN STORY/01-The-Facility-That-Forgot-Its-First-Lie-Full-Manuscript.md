@@ -270,9 +270,9 @@ The name field had been stripped, but the rank marker remained.
 
 Administered multiple times across a five-year span.
 
-Reason for treatment: [REDACTED]
+Reason for treatment: [ REDACTED ]
 
-Reason for repeat administration: [REDACTED]
+Reason for repeat administration: [ REDACTED ]
 
 Associated event cluster: **ABYSSAL REVIEW FAILURE**
 

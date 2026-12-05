@@ -26,7 +26,7 @@ DOSSIER STATUS: Open — two-person timing confirmation
 
 ## CATEGORY CONTENTS
 
-This dossier belongs to A.C.T Log Category IV — Experiment & Testing Dossier.
+This dossier belongs to A.C.T Log Category III — Experiment & Testing Dossier.
 AFD-CH-002 is a medium-sized object resembling a dark, smooth meteorite
 fragment suspended inside a cage of pale metallic ribs, measuring
 approximately 84 cm by 51 cm by 46 cm with a mass of 112

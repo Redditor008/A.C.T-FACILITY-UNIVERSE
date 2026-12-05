@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 1
 +======================================================================================+
 
 CONTAINMENT CLASS:   INERT
+BOX CLASS:          Small Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE

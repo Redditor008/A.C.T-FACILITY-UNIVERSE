@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | ENGINEERING |
 | THREAT LEVEL | 4 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | CONTAIN / DISMANTLE |
 | KNOWN LEADERSHIP | Unresolved; no universally verified central leader or command body |

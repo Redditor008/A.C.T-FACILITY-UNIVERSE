@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INERT
+BOX CLASS: Small Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -146,5 +147,15 @@ Founders were replaced with symbolic glyphs.
 NOTE 002:
 Subject has requested nothing. It sits on its shelf and waits for
 time to pass.
+
+## FILE METADATA
+
+FILE CREATED: 12/11/2001
+FILE LAST UPDATED: 12/11/2001
+FILE AUTHOR: Archiver Division
+REVIEWED BY: Kurokawa Site Command / Archiver Division
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-142
 
 END OF FILE

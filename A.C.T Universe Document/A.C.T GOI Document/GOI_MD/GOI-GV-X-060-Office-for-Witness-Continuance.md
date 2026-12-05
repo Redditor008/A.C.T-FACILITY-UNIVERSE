@@ -12,6 +12,7 @@
 | REACH CLASS | NATIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | MONITOR / MISDIRECT / INFILTRATE |
 | KNOWN LEADERSHIP | Continuance Commissioner; tribunal chairs and legal protectors confirmed; full ministerial sponsor unresolved |

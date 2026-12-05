@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INTANGIBLE
+BOX CLASS: Eye Box
 
 FRACTURE INDEX —
 CONTAINMENT: ABSURD
@@ -280,5 +281,15 @@ NOTE 004:
 Do not draw shark shapes on the chamber floor. The subject has shown repeated
 interest in artificial shark silhouettes and will attempt to circle or bite
 them. This complicates tracking and is not considered enrichment.
+
+## FILE METADATA
+
+FILE CREATED: 19/05/2021
+FILE LAST UPDATED: 19/05/2021
+FILE AUTHOR: Subject Containment Division / Spatial-Optic Hazard Desk
+REVIEWED BY: Intangible Hazard Review / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-010
 
 END OF FILE

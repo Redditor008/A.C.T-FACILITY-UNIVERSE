@@ -159,6 +159,56 @@ TEXT_TESTS = [
      "reword_dup", None),
     ("TXT_WIDE_PROSE_LINES", TX, "append", "\n" + WIDE + "\n"),
     ("MD_WIDE_PROSE_LINES", MD, "append", "\n" + WIDE + "\n"),
+    # A live anomaly file format template that drops its Box Class option list.
+    # The target must be a template that currently passes, so the option list is
+    # removed and the gate has to notice the field definition is gone. The
+    # worked example inside the same document still carries a BOX CLASS line,
+    # which is why the gate tests for the option list and not for any match.
+    ("ANOMALY_TEMPLATE_BOX_CLASS_MISSING",
+     "A.C.T Universe Document/A.C.T .md Document/ACT_Anomaly_Standard_Format.md",
+     "drop_line", "BOX CLASS: [Small Box"),
+    # A live anomaly file format template that drops its file metadata block.
+    ("ANOMALY_TEMPLATE_FILE_METADATA_MISSING",
+     "A.C.T Universe Document/A.C.T .md Document/ACT_Anomaly_Standard_Format.md",
+     "drop_line", "FILE CREATED:"),
+    # A filed anomaly record that loses its Box Class line. The target must be a
+    # record the gate currently passes, so the removed line is the defect.
+    ("ANOMALY_RECORD_BOX_CLASS_MISSING",
+     "A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/"
+     "AFS-312-Anti-Force-Shock-AFD-OB-312.md",
+     "drop_line", "BOX CLASS:"),
+    # A filed anomaly record that loses its file metadata block.
+    ("ANOMALY_RECORD_FILE_METADATA_MISSING",
+     "A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/"
+     "AFS-312-Anti-Force-Shock-AFD-OB-312.md",
+     "drop_line", "FILE CREATED:"),
+    # The exemption probe. This record is exempt because its own body states
+    # that its filed entries must be redacted. Removing that statement takes
+    # away the ground for the exemption, so the gates must start counting the
+    # record, which still carries no Box Class and no file metadata. A gate
+    # that stayed at 0 here would be an exemption hiding a defect.
+    ("ANOMALY_RECORD_BOX_CLASS_MISSING",
+     "A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/"
+     "[BLANK]-ANM-BL-BL-XXXX.md",
+     "drop_exemption", None),
+    ("ANOMALY_RECORD_FILE_METADATA_MISSING",
+     "A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/"
+     "[BLANK]-ANM-BL-BL-XXXX.md",
+     "drop_exemption", None),
+    # A file whose whole name is an extension. pathlib gives it no suffix, so
+    # every suffix-matching gate in this suite skips it and no count sees it.
+    # That is how `_ARCHIVE-OPS/STORY WRITING RULE/.txt` held the word
+    # PLACEHOLDER for as long as it existed without a single gate noticing.
+    # The injection creates exactly that shape, so the gate has to count it.
+    ("EXTENSION_NAMED_FILES",
+     "A.C.T Universe Document/A.C.T .md Document/ACT_Anomaly_Standard_Format.md",
+     "create_dotfile", ".txt"),
+    # A redacted value written in the unspaced form. The second fixed spelling
+    # rule says a value is `[ REDACTED ]` and a name is `[REDACTED]`, so a
+    # field whose whole value is the marker must carry the spaced form.
+    ("REDACTED_VALUE_SPACING",
+     "A.C.T Universe Document/ACT MAIN STORY/Chapters/Chapter-01-Correction-Order.md",
+     "unspace_redaction", None),
 ]
 # A relocation rather than an edit. The Log folders are divided into
 # per-category shelves, and the defect is a dossier standing in the wrong place,
@@ -200,8 +250,24 @@ def main() -> int:
         for gate, rel, kind, payload in TEXT_TESTS:
             tgt = resolve_target(repo, rel)
             orig = tgt.read_text(encoding="utf-8")
+            made: pathlib.Path | None = None
             try:
-                if kind == "truncate":
+                if kind == "unspace_redaction":
+                    # Write the unspaced marker where a spaced one stands, which
+                    # is the exact confusion the rule exists to prevent.
+                    tgt.write_text(
+                        orig.replace("Reason for treatment: [ REDACTED ]",
+                                     "Reason for treatment: [REDACTED]"),
+                        encoding="utf-8",
+                    )
+                elif kind == "create_dotfile":
+                    # Write a file whose entire name is an extension. It carries
+                    # no suffix, so it is invisible to every suffix-matching gate
+                    # in the suite; the extension-name gate is the one that has
+                    # to see it, and it is counted on the file's name.
+                    made = tgt.parent / payload
+                    made.write_text("PLACEHOLDER", encoding="utf-8")
+                elif kind == "truncate":
                     body = orig.split("\n")
                     tgt.write_text("\n".join(body[:40]), encoding="utf-8")
                 elif kind == "thin":
@@ -287,6 +353,19 @@ def main() -> int:
                         "\n".join(l for l in orig.split("\n") if payload not in l),
                         encoding="utf-8",
                     )
+                elif kind == "drop_exemption":
+                    # Remove the sentence that grants a record its own redaction
+                    # rule. The record then has no declared ground for
+                    # exemption, so the record gates must start counting it.
+                    tgt.write_text(
+                        re.sub(
+                            r"(?ms)^2\. ARCHIVAL REDACTION: All public-facing "
+                            r"entries for this anomaly\n.*?\n\n",
+                            "",
+                            orig,
+                        ),
+                        encoding="utf-8",
+                    )
                 elif kind == "strip_h1":
                     tgt.write_text(
                         "\n".join(l for l in orig.split("\n") if not l.startswith("# ")),
@@ -297,6 +376,8 @@ def main() -> int:
                 after = measure(repo).get(gate, "MISSING")
             finally:
                 tgt.write_text(orig, encoding="utf-8")
+                if made is not None and made.exists():
+                    made.unlink()
             fired = after not in ("MISSING", base.get(gate))
             if not fired:
                 blind.append(gate)

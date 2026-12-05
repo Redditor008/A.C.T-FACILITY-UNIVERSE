@@ -1,8 +1,9 @@
 # A.C.T FACILITY ARCHIVE FILE — GOI ML X 050 Liberty Freedoms LF
 ### GROUP OF INTEREST REGISTRY - LIBERTY FREEDOMS
 
-| GOI DESIGNATION | GOI-ML-X-050 |
+| REGISTRY FIELD | CURRENT VALUE |
 |---|---|
+| GOI DESIGNATION | GOI-ML-X-050 |
 | COMMON NAME | Liberty Freedoms |
 | SHORT NAME | L.F. (rendered LF in seized working drafts) |
 | KNOWN ALIASES | The Freedoms; the Open Hand (leaflet alias); name variants under which early material circulated are restricted |
@@ -11,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 4 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | EXPOSURE-ACTIVE |
 | A.C.T POSTURE | CONTAIN / DISMANTLE / INFILTRATE |
 | KNOWN LEADERSHIP | Assessed rotating council of founding defectors and regional commanders; individual identities compartmented and unresolved |

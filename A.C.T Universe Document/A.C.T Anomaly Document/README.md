@@ -22,7 +22,7 @@ remain in [Anomaly Modern txt/](Anomaly%20Modern%20txt/).
 | [Anomaly Modern md/](Anomaly%20Modern%20md/) | Markdown editions and log navigation |
 | [Anomaly Legacy 01 .txt/](Anomaly%20Legacy%2001%20.txt/) | Legacy-era files, with an observation `Log/` |
 | [Anomaly Legacy 01.md/](Anomaly%20Legacy%2001.md/) | A small number of legacy-era files in Markdown |
-| [ANOMALY_RECORD_INDEX.md](ANOMALY_RECORD_INDEX.md) | Index of every file in this folder, grouped by code family and type code |
+| [Anomaly record index](ANOMALY_RECORD_INDEX.md) | Primary records; separate Markdown and TXT edition counts |
 
 ## Designation codes
 

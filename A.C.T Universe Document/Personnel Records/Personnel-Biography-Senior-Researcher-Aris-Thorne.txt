@@ -7,7 +7,7 @@ Personnel-Biography-Senior-Researcher-Aris-Thorne
 +-------------------------------------------------------------------------+
 
 NAME:                Aris Thorne, PhD
-DESIGNATION:         SR-THORNE-412
+PERSONNEL FILING:    SR-THORNE-412
 RANK:                Senior Researcher / Lead Analyst
 CURRENT ASSIGNMENT:  Artifact Awakening Project / High-Threat
                      Transmutation Consultant.

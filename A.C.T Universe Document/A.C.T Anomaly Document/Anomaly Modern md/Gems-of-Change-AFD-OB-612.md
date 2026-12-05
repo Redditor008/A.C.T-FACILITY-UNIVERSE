@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Small Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -166,4 +167,15 @@ serving as the biological father for a third. Both children show 100%
 stability and zero anomalous traits.
 
 NOTE 002:
+
+## FILE METADATA
+
+FILE CREATED: 04/09/1972
+FILE LAST UPDATED: 04/09/1972
+FILE AUTHOR: Object Containment Division
+REVIEWED BY: Redwood Veil Command / Bio-Hazard Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-612
+
 END OF FILE

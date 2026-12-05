@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: SPORADIC
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: QUESTIONED
@@ -276,5 +277,15 @@ NOTE 004:
 Staff assigned to AFD-SU-011 commonly report improved sleep quality after
 several weeks, even without direct feeding exposure. This effect is mild,
 inconsistent, and not approved as a staff benefit.
+
+## FILE METADATA
+
+FILE CREATED: 10/12/2018
+FILE LAST UPDATED: 10/12/2018
+FILE AUTHOR: Subject Care Division / Sleep-State Anomaly Desk
+REVIEWED BY: Oneiric Phenomena Review / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-011
 
 END OF FILE

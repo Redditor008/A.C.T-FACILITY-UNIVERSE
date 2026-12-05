@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Blind Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -178,5 +179,15 @@ During Test 801-Gamma, an E-Class subject with a strong mind managed
 to hold the cleaver for 12 minutes without striking. He reported that
 the whispers began to name every individual in the observation
 room, followed by their "weight in prime cuts."
+
+## FILE METADATA
+
+FILE CREATED: 01/07/1895
+FILE LAST UPDATED: 01/07/1895
+FILE AUTHOR: Object Containment Division
+REVIEWED BY: Redwood Veil Command / Memetic Hazard Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-801
 
 END OF FILE

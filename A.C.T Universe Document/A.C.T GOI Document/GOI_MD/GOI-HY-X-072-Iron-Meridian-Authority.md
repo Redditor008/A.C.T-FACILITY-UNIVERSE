@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | CONTAINMENT |
 | THREAT LEVEL | 4 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | EXPOSURE-ACTIVE |
 | A.C.T POSTURE | INFILTRATE / MISDIRECT / CONTAIN / DISMANTLE |
 | KNOWN LEADERSHIP | Meridian Governors, Custody Marshals, Iron Magistrates, Zone Commandants, and chartered security boards |

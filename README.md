@@ -114,7 +114,7 @@ A.C.T-FACILITY-UNIVERSE/
 │   │   ├── GOI_MD/                 30 dossiers
 │   │   └── GOI_TXT/                plain-text twins
 │   ├── A.C.T .md Document/         core doctrine, Markdown
-│   │   ├── (24 doctrine records)
+│   │   ├── (29 doctrine records)
 │   │   ├── Operational Forms/      reusable in-world forms
 │   │   └── Site Dossier/           5 SITE + 5 SUB dossiers
 │   │       └── Floor Dossier/      46 individual floor dossiers
@@ -136,8 +136,8 @@ A.C.T-FACILITY-UNIVERSE/
 
 | Family | Path | Contents |
 |---|---|---|
-| Core doctrine (md) | `A.C.T Universe Document/A.C.T .md Document/` | 24 doctrine records: classification manual, site doctrine, registries, normalcy management, personnel exposure, transformation review, technology indexes, the NEMNOLIA amnestic archive |
-| Core doctrine (txt) | `…/A.C.T .txt Document/` | Plain-text twins of all 24, plus 2 legacy-only records |
+| Core doctrine (md) | `A.C.T Universe Document/A.C.T .md Document/` | 29 doctrine records: classification manual, site doctrine, registries, normalcy management, personnel exposure, transformation review, technology indexes, the NEMNOLIA amnestic archive |
+| Core doctrine (txt) | `…/A.C.T .txt Document/` | Plain-text twins of all 29, plus 2 legacy-only records |
 | Operational forms | `…/Operational Forms/` (both trees) | Access and egress ledger, amnestic administration and memory aftercare review, witness statement and testimony |
 | Site dossiers | `…/Site Dossier/` (both trees) | 5 `SITE` and 5 `SUB` comprehensive dossiers |
 | Floor dossiers | `…/Site Dossier/Floor Dossier/` (both trees) | 46 individual floor dossiers (`SUB-04` has no floors by canon) |
@@ -161,7 +161,10 @@ A.C.T-FACILITY-UNIVERSE/
 
 - **The doctrine records in `A.C.T .md Document/` are the source of record.** The
   `…_Archive` variants are the in-universe institutional copies of the same doctrine and
-  must not drift from them.
+  must not drift from them. Where a live edition names the archive it supersedes, the
+  live edition is the source of record and the archived edition is the evidence of what
+  the doctrine said before the live file was restored; both are kept, and neither is
+  rewritten to make the other.
 - **The BOOK** is the in-universe *history* of A.C.T — a readable synthesis, not the
   doctrine source of record.
 - **The Junior Handbook** is deliberately simplified for junior orientation. Do not force
@@ -169,7 +172,7 @@ A.C.T-FACILITY-UNIVERSE/
 - **Anomaly records** live in `Anomaly Modern txt/` and the two `Anomaly Legacy 01` folders.
   Available modern Markdown editions live separately in `Anomaly Modern md/`.
   Code families are `AFD` (anomaly, filed), `UFD` (unfiled) and `ANM` (anomaly, modern),
-  with type codes `OB`, `SU`, `CH`, `NB`, `ME`, `IH`, `PL`, `SP`, `TI` and `.H`.
+  with type codes `OB`, `SU`, `CH`, `NB`, `ME`, `IH`, `PL`, `SP`, `TI` and `?.H`.
 - **GOI designation** is `GOI-XX-X-XXX`. The two-letter segment is the **nature class** —
   `BS` business, `CP` corporate, `CU` cultic, `GV` government, `HY` hybrid, `ML` militant.
   The single letter is the **alignment class** — `P` positive, `N` neutral, `X` negative,

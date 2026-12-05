@@ -33,27 +33,36 @@ Current Individual Technology Records
 - TECH-GOI-001-1 - GAA Legal Masking and Task-Bounded Authorization Instrument Set / Legal Masking
 Set
   - TECH-GOI-001-1 — GAA Legal Masking and Task Bounded Authorization Instrument Set
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-001-2 - GAA Classified Logistics and Surface Documentation Layer / GAA Logistics Layer
   - TECH-GOI-001-2 — GAA Classified Logistics and Surface Documentation Layer
   - TECH-GOI-001-2 — GAA Classified Logistics and Surface Documentation Layer
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-001-3 - GAA Civil Continuity Cover Mechanism Set / Continuity Cover Set
   - TECH-GOI-001-3 — GAA Civil Continuity Cover Mechanism Set
   - TECH-GOI-001-3 — GAA Civil Continuity Cover Mechanism Set
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-001-4 - GAA Compartmented Awareness and Secure Document-Routing Channel System / Compartmented Awareness
 Set
   - TECH-GOI-001-4 — GAA Compartmented Awareness and Secure Document Routing Channel System
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-001-5 - GAA Function-Separated Access Point and Authority Boundary Architecture / Function-Separated Access
 Set
   - TECH-GOI-001-5 — GAA Function Separated Access Point and Authority Boundary Architecture
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-014-1 - Anti-Global Anomaly Containment Interference and Chamber Breach Equipment Set / Breach
 Set
   - TECH-GOI-014-1 — Anti Global Anomaly Containment Interference and Chamber Breach Equipment Set
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-014-2 - Anti-Global Anomaly Remote Detonation and Area-Denial Tool Set / Denial Set
   - TECH-GOI-014-2 — Anti Global Anomaly Remote Detonation and Area Denial Tool Set
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-014-3 - Anti-Global Anomaly Modified Surveillance, Tracking, and Transport Interception Set / Watch
 Set
@@ -62,6 +71,7 @@ Set
 - TECH-GOI-014-4 - Anti-Global Anomaly Data Extraction, Document Copying, and Leak Production Set /
 Copy Set
   - TECH-GOI-014-4 — Anti Global Anomaly Data Extraction Document Copying and Leak Production Set
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-014-5 - Anti-Global Anomaly Low-Visibility Field Workshop and Mundane-Component Procurement System / Field
 Workshop
@@ -70,34 +80,45 @@ Workshop
 - TECH-GOI-027-1 - Anstrall Market Broker Claim-Control and Controlled-Description Distribution System / Broker Claim
 Control
   - TECH-GOI-027-1 — Anstrall Market Broker Claim Control and Controlled Description System
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-027-2 - Anstrall Market Anomalous Object Valuation and Demand-Price Ledger / Demand-Price Ledger
   - TECH-GOI-027-2 — Anstrall Market Anomalous Object Valuation and Demand Price Ledger
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-027-3 - Anstrall Market Handler Improvised Custody Rule and Packaging Set / Handler
 Custody Set
   - TECH-GOI-027-3 — Anstrall Market Handler Improvised Custody Rule and Packaging Set
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-027-4 - Anstrall Market Concealed Payment and False Provenance Chain System / Concealed
 Payment
   - TECH-GOI-027-4 — Anstrall Market Concealed Payment and False Provenance Chain System
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-027-5 - Anstrall Market Staged Demonstration and Recorded Proof Exposure Set / Market
 Proof Set
   - TECH-GOI-027-5 — Anstrall Market Staged Demonstration and Recorded Proof Exposure Set
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-048-1 - Children of the Deep Low-Frequency Sounding and Timing Apparatus / Sounding
 Apparatus
   - TECH-GOI-048-1 — CoTD Low Frequency Sounding and Timing Apparatus
   - TECH-GOI-048-1 — CoTD Low Frequency Sounding and Timing Apparatus
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-048-2 - Children of the Deep Inland Mouth Overlay Map Set / Mouth
 Maps
   - TECH-GOI-048-2 — CoTD Inland Mouth Overlay Map Set
   - TECH-GOI-048-2 — CoTD Inland Mouth Overlay Map Set
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-048-3 - Children of the Deep Pressure Ritual Equipment and Sealed Container Set
 / Pressure Set
   - TECH-GOI-048-3 — CoTD Pressure Ritual Equipment and Sealed Container Set
   - TECH-GOI-048-3 — CoTD Pressure Ritual Equipment and Sealed Container Set
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-048-4 - Children of the Deep Compartmented Devotional Text, Distributed Recording, and Synchronized
 Calendar Set / Sounding Texts
   - Markdown record
@@ -105,678 +126,1098 @@ Calendar Set / Sounding Texts
 - TECH-GOI-048-5 - Children of the Deep Concealed Contribution and Technical Procurement System /
 Dredger Procurement
   - TECH-GOI-048-5 — CoTD Concealed Contribution and Technical Procurement System
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-049-1 - DREAM .INC Dream Nectar Extraction Apparatus / DNEA
   - TECH-GOI-049-1 — DREAM INC Dream Nectar Extraction Apparatus
   - TECH-GOI-049-1 — DREAM INC Dream Nectar Extraction Apparatus
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-049-2 - DREAM .INC Dream Nectar Sealed Batch System / DNSBS
   - TECH-GOI-049-2 — DREAM INC Dream Nectar Sealed Batch System
   - TECH-GOI-049-2 — DREAM INC Dream Nectar Sealed Batch System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-049-3 - DREAM .INC Wish Intake and Confidential Report System / DWICRS
   - TECH-GOI-049-3 — DREAM INC Wish Intake and Confidential Report System
   - TECH-GOI-049-3 — DREAM INC Wish Intake and Confidential Report System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-049-4 - DREAM .INC Twelve-Building Appointment Routing Network / DTBARN
   - TECH-GOI-049-4 — DREAM INC Twelve Building Appointment Routing Network
   - TECH-GOI-049-4 — DREAM INC Twelve Building Appointment Routing Network
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-049-5 - DREAM .INC Quiet Machine Condition Indicator System / DQMCIS
   - TECH-GOI-049-5 — DREAM INC Quiet Machine Condition Indicator System
   - TECH-GOI-049-5 — DREAM INC Quiet Machine Condition Indicator System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-050-1 - Liberty Freedoms Adapted Facility Transport Fixture and Restraint Set / Adapted
 Fixtures
   - TECH-GOI-050-1 — Liberty Freedoms Adapted Facility Transport Fixture and Restraint Set
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-050-2 - Liberty Freedoms Facility-Format Identification and Route Knowledge Set / Format Kit
   - TECH-GOI-050-2 — Liberty Freedoms Facility Format Identification and Route Knowledge Set
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-050-3 - Liberty Freedoms Carried-Subject Transport and Temporary Care System / Carry System
   - TECH-GOI-050-3 — Liberty Freedoms Carried Subject Transport and Temporary Care System
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-050-4 - Liberty Freedoms Fragment-Assembly Publication and Masthead Relay System / Open Hand
   - TECH-GOI-050-4 — Liberty Freedoms Fragment Assembly Publication and Masthead Relay System
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-050-5 - Liberty Freedoms Staged-Truth Recruitment Verification and Compartmentation System / Staged Truth
   - Markdown record
   - Plain-text reading copy
 - TECH-GOI-051-1 - Mysterious Guild OMEGA-KERN Gamification Protocol Control Layer / OMEGA-KERN
   - TECH-GOI-051-1 — Mysterious Guild OMEGA KERN Gamification Protocol Control Layer
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-051-2 - Mysterious Guild Registry Maintenance Contact System / Guild Registry
   - TECH-GOI-051-2 — Mysterious Guild Registry Maintenance Contact System
   - TECH-GOI-051-2 — Mysterious Guild Registry Maintenance Contact System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-051-3 - Mysterious Guild Argus KSG-16 Smart-Shotgun Data / Argus KSG-16
   - TECH-GOI-051-3 — Mysterious Guild Argus KSG 16 Smart Shotgun Data
   - TECH-GOI-051-3 — Mysterious Guild Argus KSG 16 Smart Shotgun Data
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-051-4 - Mysterious Guild Feedbacker Shield Record System / Feedbacker Shield
   - TECH-GOI-051-4 — Mysterious Guild Feedbacker Shield Record System
   - TECH-GOI-051-4 — Mysterious Guild Feedbacker Shield Record System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-051-5 - Mysterious Guild Ghost File Record Erasure System / Ghost File
   - TECH-GOI-051-5 — Mysterious Guild Ghost File Record Erasure System
   - TECH-GOI-051-5 — Mysterious Guild Ghost File Record Erasure System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-052-1 - Amazoo Circus Reinforced Iron Performance Cage System / Amazoo Cage
   - TECH-GOI-052-1 — Amazoo Circus Reinforced Iron Performance Cage System
   - TECH-GOI-052-1 — Amazoo Circus Reinforced Iron Performance Cage System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-052-2 - Amazoo Circus Audience Conditioning Performance Environment / ACPE
   - TECH-GOI-052-2 — Amazoo Circus Audience Conditioning Performance Environment
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-052-3 - Amazoo Circus Emotional-Siphoning Performance Frame / ESPF
   - TECH-GOI-052-3 — Amazoo Circus Emotional Siphoning Performance Frame
   - TECH-GOI-052-3 — Amazoo Circus Emotional Siphoning Performance Frame
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-052-4 - Amazoo Circus Trauma-Command and Act-Naming System / TCANS
   - TECH-GOI-052-4 — Amazoo Circus Trauma Command and Act Naming System
   - TECH-GOI-052-4 — Amazoo Circus Trauma Command and Act Naming System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-052-5 - Amazoo Circus Fairground Mobility and Route Concealment System / FMRC
   - TECH-GOI-052-5 — Amazoo Circus Fairground Mobility and Route Concealment System
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-053-1 - Missing 404 Watch Tower Dead-Address Ledger System / DAL
   - TECH-GOI-053-1 — Missing 404 Watch Tower Dead Address Ledger System
   - TECH-GOI-053-1 — Missing 404 Watch Tower Dead Address Ledger System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-053-2 - Missing 404 Watch Tower Null-Coordinate Map Set / NCM
   - TECH-GOI-053-2 — Missing 404 Watch Tower Null Coordinate Map Set
   - TECH-GOI-053-2 — Missing 404 Watch Tower Null Coordinate Map Set
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-053-3 - Missing 404 Watch Tower Rescue Bell Continuance Register / Bell Ledger
   - TECH-GOI-053-3 — Missing 404 Watch Tower Rescue Bell Continuance Register
   - TECH-GOI-053-3 — Missing 404 Watch Tower Rescue Bell Continuance Register
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-053-4 - Missing 404 Watch Tower Locked Emergency Phone and Signal Relay /
 Signal Relay
   - TECH-GOI-053-4 — Missing 404 Watch Tower Locked Emergency Phone and Signal Relay
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-053-5 - Missing 404 Watch Tower Analog Photograph and Dead-Link Vault / Photo
 Vault
   - TECH-GOI-053-5 — Missing 404 Watch Tower Analog Photograph and Dead Link Vault
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-054-1 - Lullaby Works Sleep-Safe Nightlight Lot System / Sleep-Safe Nightlight
   - TECH-GOI-054-1 — Lullaby Works Sleep Safe Nightlight Lot System
   - TECH-GOI-054-1 — Lullaby Works Sleep Safe Nightlight Lot System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-054-2 - Lullaby Works Listening Plush Distress Transducer / Listening Plush
   - TECH-GOI-054-2 — Lullaby Works Listening Plush Distress Transducer
   - TECH-GOI-054-2 — Lullaby Works Listening Plush Distress Transducer
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-054-3 - Lullaby Works Quiet Blanket Panic-Reduction Weave / Quiet Blanket
   - TECH-GOI-054-3 — Lullaby Works Quiet Blanket Panic Reduction Weave
   - TECH-GOI-054-3 — Lullaby Works Quiet Blanket Panic Reduction Weave
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-054-4 - Lullaby Works Nightmare-Loop Music Box Interrupter / Music Box Interrupter
   - TECH-GOI-054-4 — Lullaby Works Nightmare Loop Music Box Interrupter
   - TECH-GOI-054-4 — Lullaby Works Nightmare Loop Music Box Interrupter
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-054-5 - Lullaby Works Warranty Recall and Failure Ledger / Warranty Ledger
   - TECH-GOI-054-5 — Lullaby Works Warranty Recall and Failure Ledger
   - TECH-GOI-054-5 — Lullaby Works Warranty Recall and Failure Ledger
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-055-1 - Cairn & Lintel Threshold Stone Marking System / Threshold Stone
   - TECH-GOI-055-1 — Cairn and Lintel Threshold Stone Marking System
   - TECH-GOI-055-1 — Cairn and Lintel Threshold Stone Marking System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-055-2 - Cairn & Lintel Emergency Corridor Stabilization Array / Emergency Corridor
   - TECH-GOI-055-2 — Cairn and Lintel Emergency Corridor Stabilization Array
   - TECH-GOI-055-2 — Cairn and Lintel Emergency Corridor Stabilization Array
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-055-3 - Cairn & Lintel Shelter Key Activation System / Shelter Key
   - TECH-GOI-055-3 — Cairn and Lintel Shelter Key Activation System
   - TECH-GOI-055-3 — Cairn and Lintel Shelter Key Activation System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-055-4 - Cairn & Lintel Sealed Living Floor Plan Archive / Living Floor
 Plan
   - TECH-GOI-055-4 — Cairn and Lintel Sealed Living Floor Plan Archive
   - TECH-GOI-055-4 — Cairn and Lintel Sealed Living Floor Plan Archive
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-055-5 - Cairn & Lintel Promised Exit Lintel Assembly / Promised Exit
   - TECH-GOI-055-5 — Cairn and Lintel Promised Exit Lintel Assembly
   - TECH-GOI-055-5 — Cairn and Lintel Promised Exit Lintel Assembly
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-056-1 - Saint-Vera Restoration Theater Surgical Environment / Restoration Theater
   - TECH-GOI-056-1 — Saint Vera Restoration Theater Surgical Environment
   - TECH-GOI-056-1 — Saint Vera Restoration Theater Surgical Environment
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-056-2 - Saint-Vera Green-Thread Tissue Stabilizer / Green Thread
   - TECH-GOI-056-2 — Saint Vera Green Thread Tissue Stabilizer
   - TECH-GOI-056-2 — Saint Vera Green Thread Tissue Stabilizer
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-056-3 - Saint-Vera Memory-Sensitive Consent Form System / Memory-Sensitive Consent
   - TECH-GOI-056-3 — Saint Vera Memory Sensitive Consent Form System
   - TECH-GOI-056-3 — Saint Vera Memory Sensitive Consent Form System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-056-4 - Saint-Vera Living Prosthetic Memory-Motion System / Living Prosthetic
   - TECH-GOI-056-4 — Saint Vera Living Prosthetic Memory Motion System
   - TECH-GOI-056-4 — Saint Vera Living Prosthetic Memory Motion System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-056-5 - Saint-Vera Cold Ledger and Sealed Patient Continuity Archive / Cold Ledger
   - TECH-GOI-056-5 — Saint Vera Cold Ledger and Sealed Patient Continuity Archive
+  - Markdown record
   - Plain-text reading copy
 - TECH-GOI-071-1 - Mercy Lock Gentle Lock System / ML-GLS
   - TECH-GOI-071-1 — Mercy Lock Gentle Lock System
   - TECH-GOI-071-1 — Mercy Lock Gentle Lock System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-071-2 - Mercy Lock Patient Bell Distress Signal System / MLPBDSS
   - TECH-GOI-071-2 — Mercy Lock Patient Bell Distress Signal System
   - TECH-GOI-071-2 — Mercy Lock Patient Bell Distress Signal System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-071-3 - Mercy Lock Consent Ledger and Custody Status System / MLCLCSS
   - TECH-GOI-071-3 — Mercy Lock Consent Ledger and Custody Status System
   - TECH-GOI-071-3 — Mercy Lock Consent Ledger and Custody Status System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-071-4 - Mercy Lock Quiet Room Low-Stimulation Care Architecture / MLQRLCA
   - TECH-GOI-071-4 — Mercy Lock Quiet Room Low Stimulation Care Architecture
   - TECH-GOI-071-4 — Mercy Lock Quiet Room Low Stimulation Care Architecture
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-071-5 - Mercy Lock Shielded Ambulance Transfer System / MLSATS
   - TECH-GOI-071-5 — Mercy Lock Shielded Ambulance Transfer System
   - TECH-GOI-071-5 — Mercy Lock Shielded Ambulance Transfer System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-001 - Reality Stabilization Anchor System / RSA
   - TECH-ACT-001 — Reality Stabilization Anchor System
   - TECH-ACT-001 — Reality Stabilization Anchor System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-002 - Anti Reality Mesh System / ARM
   - TECH-ACT-002 — Anti Reality Mesh System, Technology Record
   - TECH-ACT-002 — Anti Reality Mesh System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-003 - Quantum Narrative Buffer System / QNB
   - TECH-ACT-003 — Quantum Narrative Buffer System
   - TECH-ACT-003 — Quantum Narrative Buffer System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-004 - 004-Series Amnestic Compound System / 004-Series
   - TECH-ACT-004 — 004 Series Amnestic Compound System
   - TECH-ACT-004 — 004 Series Amnestic Compound System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-005 - Causal Static Generator System / CSG
   - TECH-ACT-005 — Causal Static Generator System, Technology Record
   - TECH-ACT-005 — Causal Static Generator System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-006 - Facility Converted Aircraft System / FCA
   - TECH-ACT-006 — Facility Converted Aircraft System
   - TECH-ACT-006 — Facility Converted Aircraft System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-007 - Static-Pulse Crystal / SPC
   - TECH-ACT-007 — Static Pulse Crystal, Technology Record
   - TECH-ACT-007 — Static Pulse Crystal, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-008 - Causal Anchor Nails / CAN
   - TECH-ACT-008 — Causal Anchor Nails, Technology Record
   - TECH-ACT-008 — Causal Anchor Nails, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-009 - Chrono-Stuttered Visors / CSV
   - TECH-ACT-009 — Chrono Stuttered Visors, Technology Record
   - TECH-ACT-009 — Chrono Stuttered Visors, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-010 - Digital Resonance Sensors / DRS
   - TECH-ACT-010 — Digital Resonance Sensors, Technology Record
   - TECH-ACT-010 — Digital Resonance Sensors
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-011 - Narrative Seal Varnish / NSV
   - TECH-ACT-011 — Narrative Seal Varnish, Technology Record
   - TECH-ACT-011 — Narrative Seal Varnish, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-012 - Banalist White-Noise Broadcast / BWB
   - TECH-ACT-012 — Banalist White Noise Broadcast, Technology Record
   - TECH-ACT-012 — Banalist White Noise Broadcast
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-013 - Magnetic Torsion Restraints / MTR
   - TECH-ACT-013 — Magnetic Torsion Restraints, Technology Record
   - TECH-ACT-013 — Magnetic Torsion Restraints
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-014 - Tactical Feedbacker Arm / TFA
   - TECH-ACT-014 — Tactical Feedbacker Arm, Technology Record
   - TECH-ACT-014 — Tactical Feedbacker Arm, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-015 - Static Pulse Biometric ID / SPBID
   - TECH-ACT-015 — Static Pulse Biometric ID, Technology Record
   - TECH-ACT-015 — Static Pulse Biometric ID
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-016 - Causal Tethering Cables / CTC
   - TECH-ACT-016 — Causal Tethering Cables, Technology Record
   - TECH-ACT-016 — Causal Tethering Cables, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-017 - Vacuum Isolation Spheres / VIS
   - TECH-ACT-017 — Vacuum Isolation Spheres, Technology Record
   - TECH-ACT-017 — Vacuum Isolation Spheres
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-018 - Non-Euclidean Compass / NEC
   - TECH-ACT-018 — Non Euclidean Compass, Technology Record
   - TECH-ACT-018 — Non Euclidean Compass, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-019 - Cryo-Seismic Stabilizers / CSS
   - TECH-ACT-019 — Cryo Seismic Stabilizers, Technology Record
   - TECH-ACT-019 — Cryo Seismic Stabilizers
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-020 - Regression-Resistant Ink / RRI
   - TECH-ACT-020 — Regression Resistant Ink, Technology Record
   - TECH-ACT-020 — Regression Resistant Ink
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-021 - Spectral Vibration Sensors / SVS
   - TECH-ACT-021 — Spectral Vibration Sensors, Technology Record
   - TECH-ACT-021 — Spectral Vibration Sensors
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-022 - Synthetic Sanguine-Fuel / SSF
   - TECH-ACT-022 — Synthetic Sanguine Fuel, Technology Record
   - TECH-ACT-022 — Synthetic Sanguine Fuel, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-023 - Genetic Perfection Protocol / GPP
   - TECH-ACT-023 — Genetic Perfection Protocol, Technology Record
   - TECH-ACT-023 — Genetic Perfection Protocol
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-024 - Pale Wood Scalpel / PWS
   - TECH-ACT-024 — Pale Wood Scalpel, Technology Record
   - TECH-ACT-024 — Pale Wood Scalpel, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-025 - Thermal-Lure Beacon / TLB
   - TECH-ACT-025 — Thermal Lure Beacon, Technology Record
   - TECH-ACT-025 — Thermal Lure Beacon, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-026 - Biometric Resonance Dampeners / BRD
   - TECH-ACT-026 — Biometric Resonance Dampeners, Technology Record
   - TECH-ACT-026 — Biometric Resonance Dampeners
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-027 - Gold-Tipped Mining Drills / GTMD
   - TECH-ACT-027 — Gold Tipped Mining Drills, Technology Record
   - TECH-ACT-027 — Gold Tipped Mining Drills
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-028 - Neural Lacing Type 004-MOD / NL-004
   - TECH-ACT-028 — Neural Lacing Type 004 MOD, Technology Record
   - TECH-ACT-028 — Neural Lacing Type 004 MOD
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-029 - Cryogenic Biological Isolation Units / CBI
   - TECH-ACT-029 — Cryogenic Biological Isolation Units
   - TECH-ACT-029 — Cryogenic Biological Isolation Units
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-030 - Soul-Stasis Harness / SSH
   - TECH-ACT-030 — Soul Stasis Harness, Technology Record
   - TECH-ACT-030 — Soul Stasis Harness, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-031 - Adrenaline Micro-Surge Detectors / AMSD
   - TECH-ACT-031 — Adrenaline Micro Surge Detectors
   - TECH-ACT-031 — Adrenaline Micro Surge Detectors
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-032 - HPP Resonance Scanners / HPP-RS
   - TECH-ACT-032 — HPP Resonance Scanners, Technology Record
   - TECH-ACT-032 — HPP Resonance Scanners, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-033 - Abyssal Masonry / ABM
   - TECH-ACT-033 — Abyssal Masonry, Technology Record
   - TECH-ACT-033 — Abyssal Masonry, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-034 - Abyssal Anchor Plating / AAP
   - TECH-ACT-034 — Abyssal Anchor Plating, Technology Record
   - TECH-ACT-034 — Abyssal Anchor Plating, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-035 - Phase-Shifted Containment Glass / PSCG
   - TECH-ACT-035 — Phase Shifted Containment Glass
   - TECH-ACT-035 — Phase Shifted Containment Glass
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-036 - Ectothermic Regeneration Gel / ERG
   - TECH-ACT-036 — Ectothermic Regeneration Gel, Technology Record
   - TECH-ACT-036 — Ectothermic Regeneration Gel
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-037 - Sub-Abyssal Sonar / SAS
   - TECH-ACT-037 — Sub Abyssal Sonar, Technology Record
   - TECH-ACT-037 — Sub Abyssal Sonar, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-038 - Causal Static Earpieces / CSE
   - TECH-ACT-038 — Causal Static Earpieces, Technology Record
   - TECH-ACT-038 — Causal Static Earpieces, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-039 - High-Density Liquid Lead / HDLL
   - TECH-ACT-039 — High Density Liquid Lead, Technology Record
   - TECH-ACT-039 — High Density Liquid Lead
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-040 - Vesper-Pattern Tactical AI / VPT-AI
   - TECH-ACT-040 — Vesper Pattern Tactical AI, Technology Record
   - TECH-ACT-040 — Vesper Pattern Tactical AI
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-041 - Harvested Pale Wood / HPW
   - TECH-ACT-041 — Harvested Pale Wood, Technology Record
   - TECH-ACT-041 — Harvested Pale Wood, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-042 - Refined Steel-Dirt / RSD
   - TECH-ACT-042 — Refined Steel Dirt, Technology Record
   - TECH-ACT-042 — Refined Steel Dirt, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-043 - Galaxy-Motive Textile / GMT
   - TECH-ACT-043 — Galaxy Motive Textile, Technology Record
   - TECH-ACT-043 — Galaxy Motive Textile, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-044 - Causal-Reactive Mercury / CRM
   - TECH-ACT-044 — Causal Reactive Mercury, Technology Record
   - TECH-ACT-044 — Causal Reactive Mercury, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-045 - Refined NEMNOLIA Sap / RNS
   - TECH-ACT-045 — Refined Nemnolia Sap, Technology Record
   - TECH-ACT-045 — Refined Nemnolia Sap, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-046 - Sanguine-Conductive Alloy / SCA
   - TECH-ACT-046 — Sanguine Conductive Alloy, Technology Record
   - TECH-ACT-046 — Sanguine Conductive Alloy
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-047 - Phase-Stable Silicone / PSS
   - TECH-ACT-047 — Phase Stable Silicone, Technology Record
   - TECH-ACT-047 — Phase Stable Silicone, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-048 - Red-River Acid (Stabilized) / RRA-S
   - TECH-ACT-048 — Red River Acid Stabilized, Technology Record
   - TECH-ACT-048 — Red River Acid Stabilized
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-049 - Abyssal Basalt / AB-BAS
   - TECH-ACT-049 — Abyssal Basalt, Technology Record
   - TECH-ACT-049 — Abyssal Basalt, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-050 - Digital Resonance Mapping Suite / DRM Suite
   - TECH-ACT-050 — Digital Resonance Mapping Suite
   - TECH-ACT-050 — Digital Resonance Mapping Suite
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-051 - Steam-Drill Excavator / SDE
   - TECH-ACT-051 — Steam Drill Excavator, Technology Record
   - TECH-ACT-051 — Steam Drill Excavator, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-052 - High-Density Lead Vaulting / HDLV
   - TECH-ACT-052 — High Density Lead Vaulting, Technology Record
   - TECH-ACT-052 — High Density Lead Vaulting
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-053 - Clockwork Causal Anchors / CCA
   - TECH-ACT-053 — Clockwork Causal Anchors, Technology Record
   - TECH-ACT-053 — Clockwork Causal Anchors
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-054 - Reinforced Iron Caging / RIC
   - TECH-ACT-054 — Reinforced Iron Caging, Technology Record
   - TECH-ACT-054 — Reinforced Iron Caging, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-055 - Silent Boundary System / SBS
   - TECH-ACT-055 — Silent Boundary System, Technology Record
   - TECH-ACT-055 — Silent Boundary System, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-056 - Memetic Filtering Infrastructure / MFI
   - TECH-ACT-056 — Memetic Filtering Infrastructure
   - TECH-ACT-056 — Memetic Filtering Infrastructure
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-057 - Anomalous Intake Screening Suites / AISS
   - TECH-ACT-057 — Anomalous Intake Screening Suites
   - TECH-ACT-057 — Anomalous Intake Screening Suites
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-058 - F-1 Closure System / F1-CS
   - TECH-ACT-058 — F 1 Closure System, Technology Record
   - TECH-ACT-058 — F 1 Closure System, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-059 - Document Quarantine Cells / DQC
   - TECH-ACT-059 — Document Quarantine Cells, Technology Record
   - TECH-ACT-059 — Document Quarantine Cells
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-060 - Artifact-Influence Isolation Suites / AIIS
   - TECH-ACT-060 — Artifact Influence Isolation Suites
   - TECH-ACT-060 — Artifact Influence Isolation Suites
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-061 - Suspended Vault Mounting System / SVMS
   - TECH-ACT-061 — Suspended Vault Mounting System
   - TECH-ACT-061 — Suspended Vault Mounting System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-062 - QNB-Hardened Archive Structure / QHAS
   - TECH-ACT-062 — QNB Hardened Archive Structure, Technology Record
   - TECH-ACT-062 — QNB Hardened Archive Structure
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-063 - Memetic Contamination Treatment Suites / MCTS
   - TECH-ACT-063 — Memetic Contamination Treatment Suites
   - TECH-ACT-063 — Memetic Contamination Treatment Suites
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-064 - Water-Capable Containment Chambers / WCCC
   - TECH-ACT-064 — Water Capable Containment Chambers
   - TECH-ACT-064 — Water Capable Containment Chambers
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-065 - Pressure-Rated Environmental Transition System / PRETS
   - TECH-ACT-065 — Pressure Rated Environmental Transition System
   - TECH-ACT-065 — Pressure Rated Environmental Transition System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-066 - Maritime Platform Containment Infrastructure / MPCI
   - TECH-ACT-066 — Maritime Platform Containment Infrastructure
   - TECH-ACT-066 — Maritime Platform Containment Infrastructure
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-067 - Deep-Earth Sensor Arrays / DESA
   - TECH-ACT-067 — Deep Earth Sensor Arrays, Technology Record
   - TECH-ACT-067 — Deep Earth Sensor Arrays
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-068 - Sensor Nexus Signal Processing Architecture / SNSPA
   - TECH-ACT-068 — Sensor Nexus Signal Processing Architecture
   - TECH-ACT-068 — Sensor Nexus Signal Processing Architecture
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-069 - Abyss-Linked Observation Recording System / ALORS
   - TECH-ACT-069 — Abyss Linked Observation Recording System
   - TECH-ACT-069 — Abyss Linked Observation Recording System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-070 - Deep Monitoring Processing Center / DMPC
   - TECH-ACT-070 — Deep Monitoring Processing Center
   - TECH-ACT-070 — Deep Monitoring Processing Center
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-071 - Seismic Records Vaults / SRV
   - TECH-ACT-071 — Seismic Records Vaults, Technology Record
   - TECH-ACT-071 — Seismic Records Vaults, Technology Record
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-072 - Restricted Records Vaults / RRV
   - TECH-ACT-072 — Restricted Records Vaults, Technology Record
   - TECH-ACT-072 — Restricted Records Vaults
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-073 - Marine Biology Laboratory Suites / MBLS
   - TECH-ACT-073 — Marine Biology Laboratory Suites
   - TECH-ACT-073 — Marine Biology Laboratory Suites
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-074 - Deep-Earth Sample Analysis Laboratories / DESAL
   - TECH-ACT-074 — Deep Earth Sample Analysis Laboratories
   - TECH-ACT-074 — Deep Earth Sample Analysis Laboratories
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-075 - Sonar Void Research Program Infrastructure / SVRPI
   - TECH-ACT-075 — Sonar Void Research Program Infrastructure
   - TECH-ACT-075 — Sonar Void Research Program Infrastructure
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-076 - Command Communications Nexus / CCN
   - TECH-ACT-076 — Command Communications Nexus, Technology Record
   - TECH-ACT-076 — Command Communications Nexus
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-077 - Internal Logistics Coordination Center / ILCC
   - TECH-ACT-077 — Internal Logistics Coordination Center
   - TECH-ACT-077 — Internal Logistics Coordination Center
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-078 - Seismic Preparedness Shelter and Response System / SPSRS
   - TECH-ACT-078 — Seismic Preparedness Shelter and Response System
   - TECH-ACT-078 — Seismic Preparedness Shelter and Response System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-079 - Surface Cover Research Campus / SCRC
   - TECH-ACT-079 — Surface Cover Research Campus, Technology Record
   - TECH-ACT-079 — Surface Cover Research Campus
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-080 - Concealed Transition Access Architecture / CTAA
   - TECH-ACT-080 — Concealed Transition Access Architecture
   - TECH-ACT-080 — Concealed Transition Access Architecture
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-081 - Maritime Separation Port Operations System / MSPOS
   - TECH-ACT-081 — Maritime Separation Port Operations System
   - TECH-ACT-081 — Maritime Separation Port Operations System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-082 - Emergency Intake and Secure Storage System / EISSS
   - TECH-ACT-082 — Emergency Intake and Secure Storage System
   - TECH-ACT-082 — Emergency Intake and Secure Storage System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-083 - Coastal Watch Coordination Center / CWCC
   - TECH-ACT-083 — Coastal Watch Coordination Center
   - TECH-ACT-083 — Coastal Watch Coordination Center
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-084 - Volcanic-Seismic Monitoring Suites / VSMS
   - TECH-ACT-084 — Volcanic Seismic Monitoring Suites
   - TECH-ACT-084 — Volcanic Seismic Monitoring Suites
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-085 - Recovery Support Staging Area / RSSA
   - TECH-ACT-085 — Recovery Support Staging Area, Technology Record
   - TECH-ACT-085 — Recovery Support Staging Area
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-086 - Natural Cover Research Station System / NCRSS
   - TECH-ACT-086 — Natural Cover Research Station System
   - TECH-ACT-086 — Natural Cover Research Station System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-087 - Shared-Instrument Observation Network / SION
   - TECH-ACT-087 — Shared Instrument Observation Network
   - TECH-ACT-087 — Shared Instrument Observation Network
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-088 - Short-Term Holding Vault System / STHVS
   - TECH-ACT-088 — Short Term Holding Vault System
   - TECH-ACT-088 — Short Term Holding Vault System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-089 - Witness Processing and Sanitation Suites / WPSS
   - TECH-ACT-089 — Witness Processing and Sanitation Suites
   - TECH-ACT-089 — Witness Processing and Sanitation Suites
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-090 - Archive Relay Buffering Area / ARBA
   - TECH-ACT-090 — Archive Relay Buffering Area, Technology Record
   - TECH-ACT-090 — Archive Relay Buffering Area
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-091 - Intake Staging and Routing System / ISRS
   - TECH-ACT-091 — Intake Staging and Routing System
   - TECH-ACT-091 — Intake Staging and Routing System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-092 - Agricultural Biotech Cover Campus / ABCC
   - TECH-ACT-092 — Agricultural Biotech Cover Campus
   - TECH-ACT-092 — Agricultural Biotech Cover Campus
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-093 - Low-Visibility Processing Logistics System / LVPLS
   - TECH-ACT-093 — Low Visibility Processing Logistics System
   - TECH-ACT-093 — Low Visibility Processing Logistics System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-094 - Interim Cryogenic Holding System / ICHS
   - TECH-ACT-094 — Interim Cryogenic Holding System
   - TECH-ACT-094 — Interim Cryogenic Holding System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-095 - Quarantine Assessment and Medical Staging Suites / QAMSS
   - TECH-ACT-095 — Quarantine Assessment and Medical Staging Suites
   - TECH-ACT-095 — Quarantine Assessment and Medical Staging Suites
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-096 - Arctic Cold-Storage Cover and Silent Movement System / ACSCSMS
   - TECH-ACT-096 — Arctic Cold Storage Cover and Silent Movement System
   - TECH-ACT-096 — Arctic Cold Storage Cover and Silent Movement System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-097 - Minor Memetic Quarantine Vault System / MMQVS
   - TECH-ACT-097 — Minor Memetic Quarantine Vault System
   - TECH-ACT-097 — Minor Memetic Quarantine Vault System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-098 - Controlled Reading and Redaction Workroom System / CRRWS
   - TECH-ACT-098 — Controlled Reading and Redaction Workroom System
   - TECH-ACT-098 — Controlled Reading and Redaction Workroom System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-099 - Document Preservation Studio Cover System / DPSCS
   - TECH-ACT-099 — Document Preservation Studio Cover System
   - TECH-ACT-099 — Document Preservation Studio Cover System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-100 - Native Containment Field System / NCFS
   - TECH-ACT-100 — Native Containment Field System
   - TECH-ACT-100 — Native Containment Field System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-101 - Concealed Perimeter Sector Network / CPSN
   - TECH-ACT-101 — Concealed Perimeter Sector Network
   - TECH-ACT-101 — Concealed Perimeter Sector Network
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-102 - Hollow Canopy Field Station and Remote Monitoring System / HCFSRMS
   - TECH-ACT-102 — Hollow Canopy Field Station and Remote Monitoring System
   - TECH-ACT-102 — Hollow Canopy Field Station and Remote Monitoring System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-103 - Interior Biological Habitat Chamber System / IBHCS
   - TECH-ACT-103 — Interior Biological Habitat Chamber System
   - TECH-ACT-103 — Interior Biological Habitat Chamber System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-104 - Biological Analysis and Sample Control Laboratories / BASCL
   - TECH-ACT-104 — Biological Analysis and Sample Control Laboratories
   - TECH-ACT-104 — Biological Analysis and Sample Control Laboratories
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-105 - Deep Cultivation Vault System / DCVS
   - TECH-ACT-105 — Deep Cultivation Vault System, Technology Record
   - TECH-ACT-105 — Deep Cultivation Vault System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-106 - Reserve Command and Operations Coordination System / RCOCS
   - TECH-ACT-106 — Reserve Command and Operations Coordination System
   - TECH-ACT-106 — Reserve Command and Operations Coordination System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-107 - Personnel Processing and Reserve Clearance System / PPRCS
   - TECH-ACT-107 — Personnel Processing and Reserve Clearance System
   - TECH-ACT-107 — Personnel Processing and Reserve Clearance System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-108 - Surface Research Campus Cover Integration System / SRCCIS
   - TECH-ACT-108 — Surface Research Campus Cover Integration System
   - TECH-ACT-108 — Surface Research Campus Cover Integration System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-109 - Maritime Holding Intake and Transfer System / MHITS
   - TECH-ACT-109 — Maritime Holding Intake and Transfer System
   - TECH-ACT-109 — Maritime Holding Intake and Transfer System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-110 - Climate-Controlled Island Holding Unit System / CCIHUS
   - TECH-ACT-110 — Climate Controlled Island Holding Unit System
   - TECH-ACT-110 — Climate Controlled Island Holding Unit System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-111 - Seismic Data Interpretation and Restriction Enforcement System / SDIRES
   - TECH-ACT-111 — Seismic Data Interpretation and Restriction Enforcement System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-112 - Island Personnel Habitation and Sustainment System / IPHSS
   - TECH-ACT-112 — Island Personnel Habitation and Sustainment System
   - TECH-ACT-112 — Island Personnel Habitation and Sustainment System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-113 - Relay Command Floor Status and Decision System / RCFSD
   - TECH-ACT-113 — Relay Command Floor Status and Decision System
   - TECH-ACT-113 — Relay Command Floor Status and Decision System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-114 - Surface Transition and Maritime Cover Gateway System / STMCGS
   - TECH-ACT-114 — Surface Transition and Maritime Cover Gateway System
   - TECH-ACT-114 — Surface Transition and Maritime Cover Gateway System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-115 - Archive Boundary Personnel Clearance System / ABPCS
   - TECH-ACT-115 — Archive Boundary Personnel Clearance System
   - TECH-ACT-115 — Archive Boundary Personnel Clearance System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-116 - Operational Archive Training and Doctrine Preparation System / OATDPS
   - TECH-ACT-116 — Operational Archive Training and Doctrine Preparation System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-117 - Public Archive Absolute Separation and Immediate Transfer System / PAASITS
   - TECH-ACT-117 — Public Archive Absolute Separation and Immediate Transfer System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-118 - Symbol Behavior Controlled Observation Suites / SBCOS
   - TECH-ACT-118 — Symbol Behavior Controlled Observation Suites
   - TECH-ACT-118 — Symbol Behavior Controlled Observation Suites
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-119 - Media Propagation Tracking Center System / MPTCS
   - TECH-ACT-119 — Media Propagation Tracking Center System
   - TECH-ACT-119 — Media Propagation Tracking Center System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-120 - Redaction Release Authorization and Filtering Record System / RRAFRS
   - TECH-ACT-120 — Redaction Release Authorization and Filtering Record System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-121 - Unread Archive Anti-Reading Preservation Vault System / UAARPV
   - TECH-ACT-121 — Unread Archive Anti Reading Preservation Vault System
   - TECH-ACT-121 — Unread Archive Anti Reading Preservation Vault System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-122 - Blind Box and Eye Box Perception-Control Vault System / BBEBPCVS
   - TECH-ACT-122 — Blind Box and Eye Box Perception Control Vault System
   - TECH-ACT-122 — Blind Box and Eye Box Perception Control Vault System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-123 - Signal-Isolated Anomalous Document Storage System / SIADSS
   - TECH-ACT-123 — Signal Isolated Anomalous Document Storage System
   - TECH-ACT-123 — Signal Isolated Anomalous Document Storage System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-124 - Standard Box Holding Chamber System / SBHCS
   - TECH-ACT-124 — Standard Box Holding Chamber System
   - TECH-ACT-124 — Standard Box Holding Chamber System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-125 - Ascending Authorization Transformation Staging Lock System / AATSL
   - TECH-ACT-125 — Ascending Authorization Transformation Staging Lock System
   - TECH-ACT-125 — Ascending Authorization Transformation Staging Lock System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-126 - Controlled Study Environment and Research Sample-Custody System / CSERSCS
   - TECH-ACT-126 — Controlled Study Environment and Research Sample Custody System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-127 - Medical Isolation and Cognitive Recovery Ward System / MICRWS
   - TECH-ACT-127 — Medical Isolation and Cognitive Recovery Ward System
   - TECH-ACT-127 — Medical Isolation and Cognitive Recovery Ward System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-128 - QNB-Hardened Repository and Record Retrieval System / QHRRRS
   - TECH-ACT-128 — QNB Hardened Repository and Record Retrieval System
   - TECH-ACT-128 — QNB Hardened Repository and Record Retrieval System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-129 - Vertical-Flow Personnel Processing and Clearance Verification System / VFPPCVS
   - TECH-ACT-129 — Vertical Flow Personnel Processing and Clearance Verification System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-130 - Unmarked Wall Surface Boundary and Loading Transition System / UWSBLTS
   - TECH-ACT-130 — Unmarked Wall Surface Boundary and Loading Transition System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-131 - Seasonal Arctic Research Cover and Transition Control System / SARCTCS
   - TECH-ACT-131 — Seasonal Arctic Research Cover and Transition Control System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-132 - Long-Rotation Habitation and Main Security Checkpoint System / LRHMSCS
   - TECH-ACT-132 — Long Rotation Habitation and Main Security Checkpoint System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-133 - Long-Term Biological Observation and Cold-Suppressed Study System / LTBOCSS
   - TECH-ACT-133 — Long Term Biological Observation and Cold Suppressed Study System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-134 - Biological Suppression Chamber and Climate-Controlled Deep-Isolation Holding System / BSCCDIHS
   - Markdown record
   - Plain-text reading copy
 - TECH-ACT-135 - Failure-Tolerant Entropic Holding and Self-Repairing Environment System / FTEHSRES
   - TECH-ACT-135 — Failure Tolerant Entropic Holding and Self Repairing Environment System
+  - Markdown record
   - Plain-text reading copy
 - TECH-ACT-136 - Long Sleep Vault and F-1 Closure Containment System / LSVF1CCS
   - TECH-ACT-136 — Long Sleep Vault and F 1 Closure Containment System
   - TECH-ACT-136 — Long Sleep Vault and F 1 Closure Containment System
+  - Markdown record
+  - Plain-text reading copy
 - TECH-ACT-137 - Neuro-Mantid Sacral-Spurs / NMSS
   - TECH-ACT-137 — Neuro Mantid Sacral Spurs, Technology Record
   - TECH-ACT-137 — Neuro Mantid Sacral Spurs
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-057-1 - BUREAU QUIET-LINE HOLD SEAL AND NONARRIVAL STAMP SET
   - TECH-GOI-057-1 — BUREAU QUIET-LINE HOLD SEAL AND NONARRIVAL STAMP SET
   - TECH-GOI-057-1 — BUREAU QUIET-LINE HOLD SEAL AND NONARRIVAL STAMP SET
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-057-2 - BUREAU QUIET-LINE STATION AND GREY HOLDING ROOM ARCHITECTURE
   - TECH-GOI-057-2 — BUREAU QUIET-LINE STATION AND GREY HOLDING ROOM ARCHITECTURE
   - TECH-GOI-057-2 — BUREAU QUIET-LINE STATION AND GREY HOLDING ROOM ARCHITECTURE
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-057-3 - BUREAU SEALED CROSSING LEDGER AND PAPER TRANSFER SLIP SYSTEM
   - TECH-GOI-057-3 — BUREAU SEALED CROSSING LEDGER AND PAPER TRANSFER SLIP SYSTEM
   - TECH-GOI-057-3 — BUREAU SEALED CROSSING LEDGER AND PAPER TRANSFER SLIP SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-057-4 - BUREAU CUSTODY VEHICLE INTERCHANGEABLE STATE PLATE SYSTEM
   - TECH-GOI-057-4 — BUREAU CUSTODY VEHICLE INTERCHANGEABLE STATE PLATE SYSTEM
   - TECH-GOI-057-4 — BUREAU CUSTODY VEHICLE INTERCHANGEABLE STATE PLATE SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-057-5 - BUREAU TREATY CORRIDOR ROUTING MAP AND REMOVED-ROAD ATLAS
   - TECH-GOI-057-5 — BUREAU TREATY CORRIDOR ROUTING MAP AND REMOVED-ROAD ATLAS
   - TECH-GOI-057-5 — BUREAU TREATY CORRIDOR ROUTING MAP AND REMOVED-ROAD ATLAS
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-058-1 - CROWN OFFICE ASH KEY AND COLD-RESIDUE LOCK SET
   - TECH-GOI-058-1 — CROWN OFFICE ASH KEY AND COLD-RESIDUE LOCK SET
   - TECH-GOI-058-1 — CROWN OFFICE ASH KEY AND COLD-RESIDUE LOCK SET
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-058-2 - CROWN OFFICE BURNED-LOCK LEDGER AND CANDLELIGHT INVENTORY SYSTEM
   - TECH-GOI-058-2 — CROWN OFFICE BURNED-LOCK LEDGER AND CANDLELIGHT INVENTORY SYSTEM
   - TECH-GOI-058-2 — CROWN OFFICE BURNED-LOCK LEDGER AND CANDLELIGHT INVENTORY SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-058-3 - CROWN OFFICE ESTATE DUTY-ROOM MARKING SYSTEM
   - TECH-GOI-058-3 — CROWN OFFICE ESTATE DUTY-ROOM MARKING SYSTEM
   - TECH-GOI-058-3 — CROWN OFFICE ESTATE DUTY-ROOM MARKING SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-058-4 - CROWN OFFICE OATH SEAL AND CHARTER LANGUAGE SEALING SYSTEM
   - TECH-GOI-058-4 — CROWN OFFICE OATH SEAL AND CHARTER LANGUAGE SEALING SYSTEM
   - TECH-GOI-058-4 — CROWN OFFICE OATH SEAL AND CHARTER LANGUAGE SEALING SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-058-5 - CROWN OFFICE PROCESSIONAL ROUTE AND VAULT USHER PROTOCOL
   - TECH-GOI-058-5 — CROWN OFFICE PROCESSIONAL ROUTE AND VAULT USHER PROTOCOL
   - TECH-GOI-058-5 — CROWN OFFICE PROCESSIONAL ROUTE AND VAULT USHER PROTOCOL
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-059-1 - GREY HARBOR GREY-TAG SURVIVOR STATUS MARKING KIT
   - TECH-GOI-059-1 — GREY HARBOR GREY-TAG SURVIVOR STATUS MARKING KIT
   - TECH-GOI-059-1 — GREY HARBOR GREY-TAG SURVIVOR STATUS MARKING KIT
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-059-2 - GREY HARBOR SHELTER COUNT AND RESTRICTED TRIAGE ARCHITECTURE
   - TECH-GOI-059-2 — GREY HARBOR SHELTER COUNT AND RESTRICTED TRIAGE ARCHITECTURE
   - TECH-GOI-059-2 — GREY HARBOR SHELTER COUNT AND RESTRICTED TRIAGE ARCHITECTURE
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-059-3 - GREY HARBOR SIREN TOWER CODED EVACUATION TONE SYSTEM
   - TECH-GOI-059-3 — GREY HARBOR SIREN TOWER CODED EVACUATION TONE SYSTEM
   - TECH-GOI-059-3 — GREY HARBOR SIREN TOWER CODED EVACUATION TONE SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-059-4 - GREY HARBOR CHILD EXTRACTION BAG AND PAPER IDENTITY CARD SYSTEM
   - TECH-GOI-059-4 — GREY HARBOR CHILD EXTRACTION BAG AND PAPER IDENTITY CARD SYSTEM
   - TECH-GOI-059-4 — GREY HARBOR CHILD EXTRACTION BAG AND PAPER IDENTITY CARD SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-059-5 - GREY HARBOR BODY AND SURVIVOR LEDGER AND SEALED AUDIO ARCHIVE SYSTEM
   - TECH-GOI-059-5 — GREY HARBOR BODY AND SURVIVOR LEDGER AND SEALED AUDIO ARCHIVE SYSTEM
   - TECH-GOI-059-5 — GREY HARBOR BODY AND SURVIVOR LEDGER AND SEALED AUDIO ARCHIVE SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-060-1 - OFFICE CONTINUANCE WRIT AND EMERGENCY CUSTODY STAY SYSTEM
   - TECH-GOI-060-1 — OFFICE CONTINUANCE WRIT AND EMERGENCY CUSTODY STAY SYSTEM
   - TECH-GOI-060-1 — OFFICE CONTINUANCE WRIT AND EMERGENCY CUSTODY STAY SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-060-2 - OFFICE PROTECTED TESTIMONY VAULT AND FIRST-RECORDING SYSTEM
   - TECH-GOI-060-2 — OFFICE PROTECTED TESTIMONY VAULT AND FIRST-RECORDING SYSTEM
   - TECH-GOI-060-2 — OFFICE PROTECTED TESTIMONY VAULT AND FIRST-RECORDING SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-060-3 - OFFICE AMNESTIC CHALLENGE FORM AND CONSENT OBSERVER SYSTEM
   - TECH-GOI-060-3 — OFFICE AMNESTIC CHALLENGE FORM AND CONSENT OBSERVER SYSTEM
   - TECH-GOI-060-3 — OFFICE AMNESTIC CHALLENGE FORM AND CONSENT OBSERVER SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-060-4 - OFFICE ALTERED-PERSON LEDGER AND DEATH-RECORD REVERSAL SYSTEM
   - TECH-GOI-060-4 — OFFICE ALTERED-PERSON LEDGER AND DEATH-RECORD REVERSAL SYSTEM
   - TECH-GOI-060-4 — OFFICE ALTERED-PERSON LEDGER AND DEATH-RECORD REVERSAL SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-060-5 - OFFICE RED-STAMP HEARING CARD AND RESISTANT-INK SYSTEM
   - TECH-GOI-060-5 — OFFICE RED-STAMP HEARING CARD AND RESISTANT-INK SYSTEM
   - TECH-GOI-060-5 — OFFICE RED-STAMP HEARING CARD AND RESISTANT-INK SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-068-1 - VELVET PROVENANCE HOUSE RECEIPT, SEAL, AND RETURN-CLAUSE INSTRUMENT SET
   - TECH-GOI-068-1 — VELVET PROVENANCE HOUSE RECEIPT, SEAL, AND RETURN-CLAUSE INSTRUMENT SET
   - TECH-GOI-068-1 — VELVET PROVENANCE HOUSE RECEIPT, SEAL, AND RETURN-CLAUSE INSTRUMENT SET
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-068-2 - VELVET PROVENANCE HOUSE BUYER-BOOK PAGE AND BARRED-CLIENT MARK SYSTEM
   - TECH-GOI-068-2 — VELVET PROVENANCE HOUSE BUYER-BOOK PAGE AND BARRED-CLIENT MARK SYSTEM
   - TECH-GOI-068-2 — VELVET PROVENANCE HOUSE BUYER-BOOK PAGE AND BARRED-CLIENT MARK SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-069-1 - NAMEWRIGHT BAZAAR PARTIAL NAME LEDGER
   - TECH-GOI-069-1 — NAMEWRIGHT BAZAAR PARTIAL NAME LEDGER
   - TECH-GOI-069-1 — NAMEWRIGHT BAZAAR PARTIAL NAME LEDGER
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-069-2 - NAMEWRIGHT BAZAAR ALIAS KNIFE
   - TECH-GOI-069-2 — NAMEWRIGHT BAZAAR ALIAS KNIFE
   - TECH-GOI-069-2 — NAMEWRIGHT BAZAAR ALIAS KNIFE
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-069-3 - NAMEWRIGHT BAZAAR COUNTERFEIT COURT STAMP
   - TECH-GOI-069-3 — NAMEWRIGHT BAZAAR COUNTERFEIT COURT STAMP
   - TECH-GOI-069-3 — NAMEWRIGHT BAZAAR COUNTERFEIT COURT STAMP
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-069-4 - NAMEWRIGHT BAZAAR DEAD-NAME CUPBOARD DOOR
   - TECH-GOI-069-4 — NAMEWRIGHT BAZAAR DEAD-NAME CUPBOARD DOOR
   - TECH-GOI-069-4 — NAMEWRIGHT BAZAAR DEAD-NAME CUPBOARD DOOR
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-070-1 - SAINT MORROW PASSAGE WHITE TICKET
   - TECH-GOI-070-1 — SAINT MORROW PASSAGE WHITE TICKET
   - TECH-GOI-070-1 — SAINT MORROW PASSAGE WHITE TICKET
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-070-2 - SAINT MORROW PASSAGE ROUTE BELL
   - TECH-GOI-070-2 — SAINT MORROW PASSAGE ROUTE BELL
   - TECH-GOI-070-2 — SAINT MORROW PASSAGE ROUTE BELL
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-070-3 - SAINT MORROW PASSAGE COLD-MAP FRAGMENT
   - TECH-GOI-070-3 — SAINT MORROW PASSAGE COLD-MAP FRAGMENT
   - TECH-GOI-070-3 — SAINT MORROW PASSAGE COLD-MAP FRAGMENT
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-070-4 - SAINT MORROW PASSAGE PARTIAL CROSSING LEDGER
   - TECH-GOI-070-4 — SAINT MORROW PASSAGE PARTIAL CROSSING LEDGER
   - TECH-GOI-070-4 — SAINT MORROW PASSAGE PARTIAL CROSSING LEDGER
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-072-1 - IRON MERIDIAN SUPPRESSION COLLAR AND RESTRAINT HARNESS
   - TECH-GOI-072-1 — IRON MERIDIAN SUPPRESSION COLLAR AND RESTRAINT HARNESS
   - TECH-GOI-072-1 — IRON MERIDIAN SUPPRESSION COLLAR AND RESTRAINT HARNESS
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-072-2 - IRON MERIDIAN SURVEY GUN AND LINE MARKER SYSTEM
   - TECH-GOI-072-2 — IRON MERIDIAN SURVEY GUN AND LINE MARKER SYSTEM
   - TECH-GOI-072-2 — IRON MERIDIAN SURVEY GUN AND LINE MARKER SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-072-3 - IRON MERIDIAN CUSTODY TRAIN AND SEALED TRANSPORT SYSTEM
   - TECH-GOI-072-3 — IRON MERIDIAN CUSTODY TRAIN AND SEALED TRANSPORT SYSTEM
   - TECH-GOI-072-3 — IRON MERIDIAN CUSTODY TRAIN AND SEALED TRANSPORT SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-072-4 - IRON MERIDIAN BLACK LEDGER PRISONER CATEGORY RECORD
   - TECH-GOI-072-4 — IRON MERIDIAN BLACK LEDGER PRISONER CATEGORY RECORD
   - TECH-GOI-072-4 — IRON MERIDIAN BLACK LEDGER PRISONER CATEGORY RECORD
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-072-5 - IRON MERIDIAN RESTRAINT DOOR AND HAZARD-LABEL LOCKING SYSTEM
   - TECH-GOI-072-5 — IRON MERIDIAN RESTRAINT DOOR AND HAZARD-LABEL LOCKING SYSTEM
   - TECH-GOI-072-5 — IRON MERIDIAN RESTRAINT DOOR AND HAZARD-LABEL LOCKING SYSTEM
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-073-1 - LANTERN ACCORD COLLAPSIBLE SIGNAL BEACON
   - TECH-GOI-073-1 — LANTERN ACCORD COLLAPSIBLE SIGNAL BEACON
   - TECH-GOI-073-1 — LANTERN ACCORD COLLAPSIBLE SIGNAL BEACON
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-073-2 - LANTERN ACCORD SEAL AND TEMPORARY CUSTODY TAG
   - TECH-GOI-073-2 — LANTERN ACCORD SEAL AND TEMPORARY CUSTODY TAG
   - TECH-GOI-073-2 — LANTERN ACCORD SEAL AND TEMPORARY CUSTODY TAG
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-073-3 - LANTERN ACCORD YELLOW-LINE WARRANT FRAGMENT
   - TECH-GOI-073-3 — LANTERN ACCORD YELLOW-LINE WARRANT FRAGMENT
   - TECH-GOI-073-3 — LANTERN ACCORD YELLOW-LINE WARRANT FRAGMENT
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-073-4 - LANTERN ACCORD VIOLATION LEDGER COPY
   - TECH-GOI-073-4 — LANTERN ACCORD VIOLATION LEDGER COPY
   - TECH-GOI-073-4 — LANTERN ACCORD VIOLATION LEDGER COPY
+  - Markdown record
+  - Plain-text reading copy
 - TECH-GOI-074-1 - NINEFOLD ARK SEIZED SAMPLE COFFER
   - TECH-GOI-074-1 — NINEFOLD ARK SEIZED SAMPLE COFFER
   - TECH-GOI-074-1 — NINEFOLD ARK SEIZED SAMPLE COFFER
 
+  - Markdown record
+  - Plain-text reading copy
 Numbering Rule
 +--------------------------------------------------------------------------------------------------------------------+
 

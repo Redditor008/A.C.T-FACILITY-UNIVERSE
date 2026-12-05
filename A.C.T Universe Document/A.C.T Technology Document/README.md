@@ -8,6 +8,7 @@ schedule, failure history and open questions.
 
 Any record stands alone. A good first read is [TECH-ACT-007-Static-Pulse-Crystal.md](TECH_MD/TECH-ACT-007-Static-Pulse-Crystal.md)
 — a material record, which is the clearest shape in the set.
+Its plain-text twin is [Plain-text reading copy](TECH_TXT/TECH-ACT-007-Static-Pulse-Crystal.txt).
 
 ## What is in here
 

@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | PRACTITIONER |
 | THREAT LEVEL | 4 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | EXPOSURE-ACTIVE |
 | A.C.T POSTURE | INFILTRATE / MISDIRECT / CONTAIN |
 | KNOWN LEADERSHIP | Cantors, Name Bearers, Vestry Archivists, and Refrain Mothers; no single high priest confirmed |

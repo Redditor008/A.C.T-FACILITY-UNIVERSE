@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 4
 +==================================================================================+
 
 CONTAINMENT CLASS:   EXIGENT
+BOX CLASS:          Large Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -295,5 +296,17 @@ log
 the event as acoustic bait. They are not to answer. They are especially not
 to
 apologize.
+
++==================================================================================+
+                                  FILE METADATA
++==================================================================================+
+
+FILE CREATED:        23/06/2003
+FILE LAST UPDATED:   23/06/2003
+FILE AUTHOR:         Biohazard Containment Division / Predatory Organism Desk
+REVIEWED BY:         Biohazard Suppression Unit / Central Archive Administration
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-NB-007
 
 END OF FILE

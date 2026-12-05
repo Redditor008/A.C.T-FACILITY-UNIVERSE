@@ -12,6 +12,7 @@
 | REACH CLASS | NATIONAL |
 | ANOMALOUS CAPABILITY | ENGINEERING |
 | THREAT LEVEL | 4 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | EXPOSURE-ACTIVE |
 | A.C.T POSTURE | INFILTRATE / CONTAIN / APPROPRIATE |
 | KNOWN LEADERSHIP | Unresolved corporate executive structure; local directors use compartmented identities |

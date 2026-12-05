@@ -61,19 +61,41 @@ or official A.C.T. term, Core Doctrine Canon is the first place to check.
 ### 2.2 Part Series Canon
 
 The Part series is the organized teaching and compilation layer of the core universe.
-
-Primary location:
-
-```text
-A.C.T Universe Document/A.C.T .md Document/Part/
-A.C.T Universe Document/A.C.T .txt Document/PART/
-```
-
-The Part series explains the universe in numbered doctrine form. It should stay aligned
-with the root doctrine files
+It explains the universe in numbered doctrine form. It should stay aligned with the root doctrine files
 and archive copies. If a Part file and a root doctrine file drift, the
 drift should be reviewed rather than silently
 ignored.
+
+**The Part series was consolidated into the root doctrine files.** No `Part/` directory exists under either doctrine
+shelf and no Part file exists on disk, but the material is not lost. Each Part file was folded into the root
+doctrine file that carries its subject, and that file is where a reader now finds the material:
+
+```text
+A.C.T Universe Document/A.C.T .md Document/ACT_Facility_Archive_Overview.md
+A.C.T Universe Document/A.C.T .md Document/ACT_Internal_Structure_and_Reality_Doctrine.md
+A.C.T Universe Document/A.C.T .md Document/ACT_Anomaly_Classification_Manual.md
+A.C.T Universe Document/A.C.T .md Document/ACT_GOI_Registry_and_External_Threat_Doctrine.md
+A.C.T Universe Document/A.C.T .md Document/ACT_Historical_Origin_and_Abyss.md
+A.C.T Universe Document/A.C.T .md Document/ACT_Divisions_Personnel_and_Operational_Life.md
+```
+
+The correspondence is one to one. Part 1, the facility overview, is now the Facility Archive Overview. Part 2, the
+internal structure and reality doctrine, is now the Internal Structure and Reality Doctrine. Part 3, the anomaly
+classification manual and file standard, is now the Anomaly Classification Manual. Part 4, the GOI registry, rival
+powers, and external threat doctrine, is now the GOI Registry and External Threat Doctrine. Part 5, the history of
+A.C.T, first deployment, and the ABYSS origin, is now the Historical Origin and Abyss. Part 6, the facility
+divisions, personnel roles, and operational life, is now the Divisions, Personnel and Operational Life. The
+plain-text shelf holds the same six files in its own editions.
+
+Do not confuse this series with the numbered divisions inside the Complete Designation and Class Reference. That
+reference carries `PART I` through `PART IV` — anomaly file designations and classes, the GOI designation and
+classification stack, site, sub-site and floor designations, and supporting record and log categories. Those
+divisions are sections of one file, not a series of files, and they are a different thing from the Part series this
+section describes.
+
+An earlier version of this policy named a `Part/` folder in each shelf. Those folders are gone; a pointer that
+cannot be followed is worse than no pointer. A Part document written in future belongs in the root doctrine file
+that carries its subject, not in a folder of its own.
 
 ### 2.3 Archive Copy Canon
 
@@ -97,8 +119,16 @@ Primary locations include:
 A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 .txt/
 A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01.md/
 A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern txt/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/
 A.C.T Universe Document/A.C.T Anomaly Document/ITHYOS Document/
 ```
+
+The modern tree is split by edition. `Anomaly Modern txt/` holds the plain-text editions and
+`Anomaly Modern md/` holds the Markdown editions of the same records; a reader who wants the Markdown edition of a
+modern anomaly looks in the `md/` shelf, and the two shelves are the same records in different editions rather than
+two different canons. Pairing is not assumed to be complete. Every modern primary record has an edition in both
+shelves, but the log dossiers are not guaranteed to, and a file found in only one shelf is an edition gap to be
+reported rather than a difference in what the archive holds.
 
 Anomaly records are canon to the file they describe, but they may contain limited
 knowledge, old terminology,
@@ -230,11 +260,20 @@ The current `docs/` scaffold may remain minimal until wiki implementation is aut
 Crossover material is not Core A.C.T. Canon unless Central Archive
 explicitly declares a specific element to be imported into core continuity.
 
-Known crossover/example location:
+Known crossover/example locations — the anomaly shelves named in 2.4, where the non-core tales are filed at the top
+level beside the records rather than in a folder of their own:
 
 ```text
-A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 .txt/STORY/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern txt/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01.md/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 .txt/
 ```
+
+The side tales carry their status in their own titles, as `The Long Commute to Nowhere` names itself a side tale and
+`The Countess of Horn` presents itself as a secret chronicle. An earlier version of this policy named a `STORY/`
+folder under the legacy shelf; no such folder exists, and the material it named is filed where the listings above
+point.
 
 Crossover stories may be preserved in the repository as creative work, experiments,
 alternate material, or non-core tales. They must not be used as automatic evidence

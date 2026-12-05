@@ -12,6 +12,7 @@
 | REACH CLASS | NATIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | COOPERATED / HELP / MONITOR |
 | KNOWN LEADERSHIP | Director-General concealed under civil-disaster authority; regional rescue chiefs and harbor captains confirmed |

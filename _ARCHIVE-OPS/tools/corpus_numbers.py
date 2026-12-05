@@ -110,6 +110,16 @@ def main() -> int:
     r["DOCUMENT_COUNT_EX_OPS"] = len(files)
     r["MD_FILES"] = len(md)
     r["TXT_FILES"] = len(tx)
+    # A file whose whole name is an extension has no suffix, so every
+    # suffix-matching tool in this suite skips it and no count ever sees it.
+    # That is how `_ARCHIVE-OPS/STORY WRITING RULE/.txt` survived: it held the
+    # word PLACEHOLDER, it was invisible to every gate, and DOCUMENT_COUNT was
+    # short by one for as long as it existed. The class is now counted so it
+    # cannot return unseen.
+    r["EXTENSION_NAMED_FILES"] = sum(
+        1 for p in ROOT.rglob("*")
+        if p.is_file() and p.suffix == "" and p.name in (".md", ".txt")
+    )
     r["RECORDS_NOT_ONE_H1"] = sum(
         1 for p in md if len(re.findall(r"^# ", read(p), re.M)) != 1
     )
@@ -359,7 +369,7 @@ def main() -> int:
         # files are exempted by these rules today, two of each kind.
         if "INTERNAL MEMORANDUM" in text:
             continue
-        desig = re.search(r"^DESIGNATION:\s*(.+)$", text, re.M)
+        desig = re.search(r"^(?:PERSONNEL FILING|DESIGNATION):\s*(.+)$", text, re.M)
         if desig and "Personnel Record" in desig.group(1):
             continue
         r["LOG_PRIMARY_FILE_GAPS"] += 1
@@ -667,6 +677,97 @@ def main() -> int:
         and p.name != "ANOMALY_RECORD_INDEX.md"
     ]
     r["ANOMALY_FILES"] = len(anom)
+
+    # Owner ruling 2026-09-16: BOX CLASS and FILE METADATA are two mandated
+    # fields that the corpus did not carry, and the review found them to be two
+    # separate shapes of the same defect: the templates that define the fields
+    # omitted one of them, and the records that use the templates omitted both.
+    # The two are counted together so they cannot be fixed one at a time and
+    # left in this state separately.
+    #
+    # A format template is identified by shape, not by name: a document that
+    # offers a bracketed CONTAINMENT CLASS option list is defining the field,
+    # not filing a record. The option list carries a separator, either a slash
+    # between choices or the arrow of a range, so a record whose containment
+    # class is the single bracketed value [BLANK] is a record and not a
+    # template. An archive variant declares itself in its own first heading
+    # line, so the exemption is structural rather than a filename list.
+    def is_template(body: str) -> bool:
+        m = re.search(r"(?m)^\s*CONTAINMENT CLASS:\s*(\[[^\]]*\].*)$", body)
+        if not m:
+            return False
+        value = m.group(1)
+        return "/" in value or "\u2192" in value
+
+    def self_declared_archive(body: str) -> bool:
+        first = next((l for l in body.split("\n") if l.strip()), "")
+        return "ARCHIVE FILE" in first.upper()
+
+    template_docs = []
+    for p in files:
+        body = read(p)
+        if not is_template(body) or self_declared_archive(body):
+            continue
+        template_docs.append((p, body))
+    r["ANOMALY_FORMAT_TEMPLATES"] = len(template_docs)
+    # The template field is the option list, not the worked example inside the
+    # same document. A test that accepts any BOX CLASS line would pass a file
+    # that kept only the example and lost the field definition.
+    r["ANOMALY_TEMPLATE_BOX_CLASS_MISSING"] = sum(
+        1 for _, body in template_docs if not re.search(r"(?m)^BOX CLASS:\s*\[", body)
+    )
+    r["ANOMALY_TEMPLATE_FILE_METADATA_MISSING"] = sum(
+        1 for _, body in template_docs if not re.search(r"(?m)^FILE CREATED:", body)
+    )
+    # A filed record is a document that states a CONTAINMENT CLASS value rather
+    # than an option list. Both fields are measured on that population so a
+    # template can never satisfy the record count.
+    record_docs = []
+    for p in anom:
+        body = read(p)
+        m = re.search(r"(?m)^\s*CONTAINMENT CLASS:\s*(\S.*)$", body)
+        if not m or is_template(body):
+            continue
+        record_docs.append((p, body))
+    # The 2026-09-16 record sweep closed the field gap on every record that can
+    # carry it. Two grounds of exemption remain, and both are declared by the
+    # document itself rather than by a filename list:
+    #   R1  a document whose own first heading declares it an ARCHIVE FILE is a
+    #       snapshot, and a snapshot is evidence of an earlier form.
+    #   R2  a record whose own body states that its filed entries must be
+    #       redacted cannot carry filing metadata without breaking its own rule.
+    # The exempt population is counted and reported. It is never hidden, and it
+    # is never a blanket: the gate audit injects the defect into an exempt
+    # record after removing the ground for the exemption, and the gate must
+    # fire, which proves the exemption is targeted rather than a blind spot.
+    def record_exempt(body: str) -> bool:
+        first = next((l for l in body.split("\n") if l.strip()), "")
+        if "ARCHIVE FILE" in first.upper():
+            return True
+        return "All public-facing entries for this anomaly" in body
+
+    live_records = [(p, b) for p, b in record_docs if not record_exempt(b)]
+    r["ANOMALY_RECORDS_WITH_CONTAINMENT_CLASS"] = len(record_docs)
+    r["ANOMALY_RECORDS_METADATA_EXEMPT"] = len(record_docs) - len(live_records)
+    r["ANOMALY_RECORD_BOX_CLASS_MISSING"] = sum(
+        1 for _, body in live_records if not re.search(r"(?m)^BOX CLASS:", body)
+    )
+    r["ANOMALY_RECORD_FILE_METADATA_MISSING"] = sum(
+        1 for _, body in live_records if not re.search(r"(?m)^FILE CREATED:", body)
+    )
+
+    # The second fixed spelling rule, from I-12 of the designation reference:
+    # a redacted value is written `[ REDACTED ]` and a redacted name is written
+    # `[REDACTED]`. A field whose whole value is the marker is a value by
+    # position, so it must carry the spaced form. Writing it unspaced makes a
+    # removed value read as a withheld name, which is the confusion the rule
+    # exists to prevent.
+    _red_val = 0
+    for p in texts(include_ops=True):
+        _red_val += len(
+            re.findall(r"(?m)^\s*[A-Za-z][A-Za-z0-9 /()&.'-]{1,48}:\s*\[REDACTED\]\s*$", read(p))
+        )
+    r["REDACTED_VALUE_SPACING"] = _red_val
 
     doc_md = [
         p

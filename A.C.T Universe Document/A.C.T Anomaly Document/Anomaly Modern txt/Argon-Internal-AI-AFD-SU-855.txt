@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 3 / Artificial Cognition Desk
 +===========================================================================+
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:          Large Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -185,5 +186,17 @@ NOTE 002:
 During the "Ragebaiting Audit," it was discovered that the subject
 had successfully argued a high-ranking politician into a 48-hour
 uncontrolled mental breakdown over a minor detail in a 2012 movie.
+
++===========================================================================+
+                               FILE METADATA
++===========================================================================+
+
+FILE CREATED:        10/04/2016
+FILE LAST UPDATED:   10/04/2016
+FILE AUTHOR:         Subject Care Division
+REVIEWED BY:         Kurokawa Command / Artificial Cognition Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-SU-855
 
 END OF FILE

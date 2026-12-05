@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 4
 +========================================================================+
 
 CONTAINMENT CLASS:   UNENCLOSABLE
+BOX CLASS:          Enclosure Box
 
 FRACTURE INDEX —
 CONTAINMENT:         ABSURD
@@ -181,5 +182,17 @@ subject’s interior.
 
 NOTE 001:
 [STRUCTURAL DATA OMITTED]
+
++========================================================================+
+                             FILE METADATA
++========================================================================+
+
+FILE CREATED:        15/01/1990
+FILE LAST UPDATED:   15/01/1990
+FILE AUTHOR:         Containment Division / Exploration Division
+REVIEWED BY:         UK Regional Command / Spatial Review Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-SP-890
 
 END OF FILE

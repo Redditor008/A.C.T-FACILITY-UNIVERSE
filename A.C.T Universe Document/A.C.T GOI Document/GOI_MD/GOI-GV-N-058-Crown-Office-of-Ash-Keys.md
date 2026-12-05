@@ -12,6 +12,7 @@
 | REACH CLASS | REGIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | VEILED |
 | A.C.T POSTURE | MONITOR / MISDIRECT / COOPERATED |
 | KNOWN LEADERSHIP | Lord Clerk of Ash Keys; Keeper-Chancellors; named holders obscured by hereditary and charter restrictions |

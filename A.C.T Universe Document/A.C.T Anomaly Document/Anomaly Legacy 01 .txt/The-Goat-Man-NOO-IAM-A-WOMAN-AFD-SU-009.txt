@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 3
 +=================================================================================+
 
 CONTAINMENT CLASS:   SPORADIC
+BOX CLASS:          Large Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -294,5 +295,17 @@ hostility toward plastic cups, fluorescent lighting, and being asked if she
 NOTE 004:
 The subject once corrected an interviewer by saying: "You may catalogue my
 horns, Madam, but you will not mistake them for my title."
+
++=================================================================================+
+                                  FILE METADATA
++=================================================================================+
+
+FILE CREATED:        09/11/1976
+FILE LAST UPDATED:   09/11/1976
+FILE AUTHOR:         Subject Care Division / Historical Anomaly Review
+REVIEWED BY:         Humanoid Subject Review / Central Archive Administration
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-SU-009
 
 END OF FILE

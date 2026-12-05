@@ -21,6 +21,7 @@ Commonly addressed as Countess / Her Ladyship
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Small Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -353,5 +354,15 @@ NOTE 004:
 The book is not to be corrected for historical spelling, archaic grammar, or
 honorific exaggeration. Attempts to modernize the text have resulted in marginal
 notes reading: "A clerk has touched this."
+
+## FILE METADATA
+
+FILE CREATED: 13/11/1976
+FILE LAST UPDATED: 13/11/1976
+FILE AUTHOR: Archiver Division
+REVIEWED BY: Central Archive Administration / Historical Anomaly Review
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-021
 
 END OF FILE

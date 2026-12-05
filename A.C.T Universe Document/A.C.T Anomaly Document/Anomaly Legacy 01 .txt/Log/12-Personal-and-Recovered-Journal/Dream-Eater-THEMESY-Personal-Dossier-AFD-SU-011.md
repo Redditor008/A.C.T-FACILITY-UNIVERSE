@@ -21,6 +21,7 @@ for this anomaly subjective writing is the evidence
 CLEARANCE REQUIRED: Level 2
 
 CONTAINMENT CLASS: SPORADIC
+BOX CLASS: Large Box
 THREAT LEVEL: 1
 RECOVERY CONTEXT: Pediatric sleep clinic / Geneva, Switzerland
 RESPONDING UNIT: Field Containment Division / Oneiric Phenomena Review
@@ -297,3 +298,13 @@ are retained as recovered and were not corrected for this file.
 CURRENT DOSSIER STATUS: Open / Subjective Record Preserved Uncondensed
 
 END OF DOSSIER
+
+## FILE METADATA
+
+FILE CREATED: 
+FILE LAST UPDATED: 
+FILE AUTHOR: Central Archive Administration
+REVIEWED BY: Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-011

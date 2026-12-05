@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | PRACTITIONER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | MONITOR / HELP / COOPERATED |
 | KNOWN LEADERSHIP | Bellwardens, Alarm Readers, Shelter Deacons, Calendar Mothers, and one unverified First Ringer tradition |

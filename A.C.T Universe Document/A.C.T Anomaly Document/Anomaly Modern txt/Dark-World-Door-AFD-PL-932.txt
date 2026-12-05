@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 4
 +====================================================================================+
 
 CONTAINMENT CLASS:   EXIGENT
+BOX CLASS:          Medium Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -225,5 +226,17 @@ that disrupts standard NVG (Night Vision Goggles) equipment.
 NOTE 002:
 Sample 932-Red (River Liquid) corroded a standard titanium sample jar in
 under 14 minutes. Use high-density ceramic or gold-lined containers only.
+
++====================================================================================+
+                                   FILE METADATA
++====================================================================================+
+
+FILE CREATED:        05/11/1984
+FILE LAST UPDATED:   05/11/1984
+FILE AUTHOR:         Containment Division / Exploration Division
+REVIEWED BY:         White Grave Command / Dimensional Review Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-PL-932
 
 END OF FILE

@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INERT
+BOX CLASS: Small Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -160,5 +161,15 @@ NOTE 002:
 Staff have nicknamed the die "Little Unlucky." This is permitted, as it
 seems to slightly stabilize the subject's emotional state, provided it
 is said in a comforting tone.
+
+## FILE METADATA
+
+FILE CREATED: 19/04/1974
+FILE LAST UPDATED: 19/04/1974
+FILE AUTHOR: Object Containment Division
+REVIEWED BY: Redwood Veil Command / Minor Artifact Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-713
 
 END OF FILE

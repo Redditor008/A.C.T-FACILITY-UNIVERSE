@@ -12,6 +12,7 @@
 | REACH CLASS | NATIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 2 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | VEILED |
 | A.C.T POSTURE | COOPERATED |
 | KNOWN LEADERSHIP | No singular leadership identity released; liaison authority is function-bound and segmented |

@@ -10933,3 +10933,787 @@ contradicts the ruling.
 ### Verification
 
 ci_check.py reads defect keys checked 40 and all read 0, exit 0.
+
+---
+
+## Prompt End Update — 2026-11-20, Box Class Resolved As A Template Gap
+
+### The question
+
+Review 2's R2-04 reported `BOX CLASS` at zero coverage, and said `BOX CLASS` and
+`FILE METADATA` must not be left in separate states. That instruction needs a prior
+answer nobody had asked for: which document decides whether these fields exist?
+
+Three documents can answer it, and they disagreed. The designation reference §I-8
+defines `Box Class`, lists eleven categories, and says every anomaly file states
+its structure category. The live file format templates carried no `BOX CLASS`
+field at all. The records carried none either. 118 of them carried no file
+metadata in any form.
+
+### The resolution
+
+Neither field is demoted, and the document that changes is the form, not the
+doctrine.
+
+The reference is already correct and was not touched. It stays the only place
+that defines the field, the categories, and the rule that class and box
+class are filled separately. The live templates — Standard Format and RCT
+Format, Markdown and TXT editions — now each carry the option list, byte-identical
+to the reference's list and order, `Box-cass` spelling included, placed directly
+beneath `CONTAINMENT CLASS`. The Standard Format's worked example header carries
+a value too.
+
+`FILE METADATA` needed no template change. It was already in both live templates.
+Its absence in 118 anomaly-tree records is a corpus gap, the same kind as
+the missing `BOX CLASS`. The two are queued as one sweep over one record
+set, not two.
+
+No record was stamped. A box class is read off that record's own containment
+procedure, site, and chamber description. A metadata block is a statement about
+filing history, and that history is not in the record body. Inventing either
+would put false provenance into the archive.
+
+The archive variants of the two templates were left as they are. They declare
+themselves archive files in their own first heading, and a snapshot is the
+evidence that a form once differed from its successor.
+
+### The measurements
+
+Six figures added to `corpus_numbers.py`, all read in the turn they are quoted:
+`ANOMALY_FORMAT_TEMPLATES` 4, `ANOMALY_TEMPLATE_BOX_CLASS_MISSING` 0,
+`ANOMALY_TEMPLATE_FILE_METADATA_MISSING` 0,
+`ANOMALY_RECORDS_WITH_CONTAINMENT_CLASS` 128,
+`ANOMALY_RECORD_BOX_CLASS_MISSING` 128,
+`ANOMALY_RECORD_FILE_METADATA_MISSING` 118.
+
+The denominator was worth the measuring. Templates are identified by shape, so a
+record whose containment class is the single value `[BLANK]` counts as a record
+and not a template. The archive templates are excluded by their own declared
+status, not by a filename list. The figure of 74 of 79 files missing
+`FILE METADATA` that Review 2 cited was measured against technology records and
+was closed on 2026-10-22. All 242 technology records carry a `## FILE METADATA`
+heading today, in a different form from the template's `FILE CREATED:` line.
+
+### The gates
+
+`ANOMALY_TEMPLATE_BOX_CLASS_MISSING` and `ANOMALY_TEMPLATE_FILE_METADATA_MISSING`
+are enforced defect keys. The first is proven by injecting the defect into the
+Standard Format: the option-list line is removed while the worked example inside
+the same document still carries a `BOX CLASS` line. The gate therefore tests for
+the option list, not for any match. The second is proven by removing the
+`FILE CREATED:` line. `gate_audit.py` reads 41 gates tested, 41 fired, 0 blind.
+`ci_check.py` reads 42 of 42 defect keys at zero.
+
+The two record figures are reported scale figures, not defect keys, because a
+defect key reading non-zero fails the build, and the record gap is open. The
+batch that closes the sweep promotes them in the same change that closes them.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-11-20_Box_Class_And_File_Metadata_Requirement_Resolution.md`
+holds the reasoning, the measurements, and the list of what later work should do.
+
+## Prompt End Update — 2026-11-21, The Record Sweep Closed: 124 Documents Stamped
+
+### The authorization
+
+The owner chose `start_record_sweep`: work the 128 record documents in batches,
+deriving each box class from that record's own containment text. The previous
+entry had measured the gap and refused to stamp it, on the grounds that the two
+fields are two different kinds of derivation and that neither was in the record
+body at the time.
+
+That was right about the part that is not derivable and wrong about the rest.
+
+### What was derivable, and what was not
+
+A box class was always derivable. Every record states its containment procedure,
+its containment site, and the structure the anomaly is held in, and the eleven
+categories of the designation reference are enough to name that structure without
+invention. Two records name their own box class in their own text, and the sweep
+took those names as given.
+
+Five of the six metadata fields are derivable too. The verification date is the
+filing date, the containing division is the author, the jurisdictional authority
+is the reviewing authority, the designation is the designation history, and a
+live filed record is Active. The sixth field is a person's name and rank. The
+corpus states one nowhere, so none was invented. The author field records the
+desk that holds the file, which is the form the technology records already use.
+
+### The measurements
+
+`ANOMALY_RECORDS_WITH_CONTAINMENT_CLASS` 128 — 64 records, each with a Markdown
+and a TXT edition. `ANOMALY_RECORDS_METADATA_EXEMPT` 4.
+`ANOMALY_RECORD_BOX_CLASS_MISSING` 0, down from 128.
+`ANOMALY_RECORD_FILE_METADATA_MISSING` 0, down from 118.
+
+124 documents were stamped: 62 records in both editions.
+
+### The exemptions
+
+Four documents were left alone, on grounds the documents themselves declare. Two
+are archive snapshots whose own first heading says so. Two are the record that
+states all public-facing entries for it must be 100% redacted; adding a filing
+stamp to that file would put a name and a date on a record whose own rule forbids
+it, so its redactions and its length are unchanged.
+
+An exemption that hides a defect is a blind spot wearing a name, so the gate audit
+probes it. The defect is injected into the exempt record after the sentence that
+granted the exemption is removed, and both record gates must then fire. They do.
+
+### The gates
+
+The two record figures are enforced defect keys now, promoted in the same change
+that closed them. `ci_check.py` reads 44 defect keys at 0. `gate_audit.py` reads
+45 gates tested, 45 fired, 0 blind. The Markdown and TXT editions of every record
+were compared field by field afterwards: 72 twin pairs, zero mismatches.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-11-21_Box_Class_And_File_Metadata_Record_Sweep.md`
+holds the derivation rules and the full assignment table. The rules are also in
+the generation guide, section 15, so the next filed record reaches the same
+answer.
+
+## Prompt End Update — 2026-11-21, The Live Doctrine Editions Restored: Five Doctrines, Their Twins, And The Defects Found Along The Way
+
+### The authorization
+
+The owner asked for live Markdown and plain-text counterparts for the five doctrines that
+existed only as archived editions, with every archived edition kept as evidence. The GOI
+work was to keep all the populated dossier facts, name the canonical 0–5 threat scale, repair
+the malformed dossier headers, and keep the MD and TXT editions synchronized. The remaining
+four restorations were to close genuine omissions without regenerating the hand-built archive
+twins. The finish was to reconcile the stale cross-references and README totals, resolve or
+contain the known markup defects, run every project gate, and refresh the Operation 2 diff
+artifact.
+
+### What the five restorations were
+
+| Live edition | Built from | Part |
+|---|---|---|
+| `ACT_GOI_Registry_and_External_Threat_Doctrine` | its archived edition | Part Four |
+| `ACT_Anomaly_Classification_Manual` | its archived edition | Part Three |
+| `ACT_Divisions_Personnel_and_Operational_Life` | its archived edition | Part Six |
+| `ACT_Historical_Origin_and_Abyss` | its archived edition | Part Five |
+| `ACT_Internal_Structure_and_Reality_Doctrine` | its archived edition | Part Two |
+
+Each live edition keeps the archived wording exactly. The changes are the ones a live edition
+requires: the title drops the word ARCHIVE, the status table becomes a live status table with
+a SUPERSEDES row naming the archived edition, a Revision Note records what changed, the
+Archive Note is kept because it still describes the body, and a closing note says where the
+archived edition lives. The archived edition is not touched.
+
+### The GOI register
+
+The live GOI doctrine now carries all thirty filed groups, the forty-four registry numbers
+inside the issued range that were never issued and are now recorded as reserved, and the
+number 075 as the next available. Section II-4 of both editions of the Complete Designation
+and Class Reference was reconciled to the same thirty records. `validate_goi_register.py`
+reads 30 register rows, 30 dossiers, 44 reserved numbers, 330 field comparisons, and 0
+problems.
+
+Every GOI dossier now states `THREAT SCALE IN USE | GOI Threat Level 0-5`. No populated
+`THREAT LEVEL` value was overwritten. The Government Anti Anomaly keeps its threat level 2.
+
+### Defects found while restoring, and what was done about them
+
+**The Liberty Freedoms dossier had no H1.** Its Markdown file began at the registry table. Its
+own plain-text twin still carried the title and the registry heading, and all twenty-nine
+sibling dossiers carry both, so the two heading lines were restored. `RECORDS_NOT_ONE_H1` and
+`RECORDS_ZERO_H1` both read 0 now, and both read 1 before.
+
+**The Historical Origin archive had its title wrong and its Contents block at the end.** Its
+H1 named "Closing Summary", which is one of its own sections, and its Contents list sat at the
+foot of the file naming two sections of a document with more than a dozen. The live edition
+takes the real title from the heading below, puts the Contents block under the title where
+every other doctrine puts it, and lists every section. Its heading levels were raised to the
+house pattern.
+
+**The converter left markup in the twin when a span crossed a line break.** A code span or a
+link label that opens on one line and closes on the next was not recognised, because the rule
+ran one line at a time. Nine residual lines remained across four live documents. The rule now
+runs across the whole run of lines, as the bold rule already did. All nine are gone, and the
+change was checked against all 665 conversions in the corpus: every one either stayed identical
+or lost residual markup.
+
+**A bold run longer than the house limit could not be fitted.** A bold run written on one line
+is indivisible, so a run of more than fourteen words could not be re-wrapped at all. The run may
+still be broken across lines, with the markers kept at the ends of the run; the twin strips the
+markers across the whole run. The re-wrap tool now does this, and it changed no other document:
+the live GOI doctrine is byte-identical before and after, and its re-wrap is idempotent.
+
+**A wide link line was reported as a prose defect.** A link cannot be wrapped without breaking
+it. The corpus already made that allowance for wide link lines, and the re-wrap tool now makes
+the same allowance, so the two agree.
+
+### What was deliberately not done
+
+The archived editions were not re-wrapped. An archived edition is evidence, and evidence keeps
+the line breaks it was filed with. The archive twins were not regenerated. Seven of the thirty
+GOI twins use a narrower hand wrap than the other twenty-three, and the Liberty Freedoms twin
+was repaired surgically rather than re-rendered, because a re-render would have changed 64.7% of
+its lines for no gain. The GOI twins were not broadly re-rendered for the same reason.
+
+### The measurements
+
+`ci_check.py` reads 44 defect keys at 0. `gate_audit.py` reads 45 gates tested, 45 fired, 0
+blind. `corpus_numbers.py` reads `RECORDS_NOT_ONE_H1` 0, `RECORDS_ZERO_H1` 0,
+`TXT_LINES_OVER_118` 0, `TXT_WIDE_PROSE_LINES` 0, `MD_WIDE_PROSE_LINES` 0,
+`README_BROKEN_LINKS` 0 and `README_DEAD_ENDS` 0. `rewrap_prose.py --check` reads 0 violations
+in each of the five live doctrine editions.
+
+The two shelves hold the same twenty-nine record stems. The only `.txt`-only files are the two
+documented legacy-only records.
+
+The generator is reproducible: rebuilding all four editions from their archived editions
+reproduces the files on disk byte for byte, Markdown and plain text.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-11-21_Record_Sweep_Diff.md` now carries the full diff of
+the five live editions against the archived editions they were built from, alongside the
+anomaly sweep diff that was already in it.
+
+## Prompt End Update — 2026-11-23, Review 1 And Review 2 Measured Finding By Finding, And The One Gap That Is A Missing Document
+
+### The question
+
+The owner asked whether all findings from both Review 1 and Review 2 are already fixed, and
+required an exact finding-by-finding comparison against the original reviews rather than an
+inference from the completion of the selected operations.
+
+### What the comparison found
+
+Review 2 is closed in full. R2-01, the absent live GOI registry, is fixed: the live doctrine
+pair carries all thirty groups, and the independent validator reads thirty register rows,
+thirty dossiers, forty-four reserved numbers, three hundred and thirty field comparisons and
+zero problems. R2-02, the numbering gaps, is fixed: two hundred and two to zero thirteen,
+zero fifteen to zero twenty-six and zero twenty-eight to zero forty-seven are listed
+explicitly as reserved in the live doctrine and in both Complete Reference editions, with
+zero seventy-five as the next available. R2-03, the threat scale, is fixed: all thirty
+Markdown and all thirty plain-text dossiers carry the declaration, and no populated threat
+level was overwritten. R2-04, the box class, is fixed at both the template layer and the
+record layer, and both record figures were promoted to defect keys in the change that closed
+them, as the 2026-11-20 resolution required.
+
+Review 1 is not closed in full, and the reason is a missing document rather than a missing
+repair. The corpus names exactly one Review 1 finding, F-11 on FILE METADATA, and it is
+fixed: the record figure moved from one hundred and eighteen to zero in the same single
+sweep pass that closed R2-04, which is the joint treatment Review 2 demanded when it said
+the two fields must not be left in separate states. The corpus also uses F-01 for the group
+of five documents that existed only as archived copies; that work is fixed under either
+reading, and the provenance is flagged rather than overstated.
+
+### Where the original reviews were searched for
+
+The repository working tree, the git object store including one thousand two hundred and
+forty-four dangling blobs, the git refs, reflog and stash, the GitHub issues and pull
+requests on the repository, Google Drive by name and by full text, Dropbox, and the local
+scratch directories were all searched. Only the three dated research memos carry review
+markers. The original Review 1 findings list is not in any of them.
+
+### What was deliberately not done
+
+No blanket claim was made. Completing the selected operation sequence was not treated as
+proof that every review finding is closed; Review 2 is demonstrated closed finding by
+finding, and Review 1 is stated as one finding proven fixed with the remainder
+unenumerated. The F-01 through F-05 labels in the sweep diff were not treated as review
+finding identifiers, and the F-1 to F-9 strings in the site dossiers were not treated as
+findings at all.
+
+### The measurements
+
+`ci_check.py` reads forty-four defect keys at zero. `gate_audit.py` reads forty-five gates
+tested, forty-five fired, zero blind. `validate_goi_register.py` reads thirty register
+rows, thirty dossiers, forty-four reserved numbers, three hundred and thirty field
+comparisons and zero problems. `corpus_numbers.py` reads
+`ANOMALY_TEMPLATE_BOX_CLASS_MISSING` zero, `ANOMALY_TEMPLATE_FILE_METADATA_MISSING` zero,
+`ANOMALY_RECORD_BOX_CLASS_MISSING` zero and `ANOMALY_RECORD_FILE_METADATA_MISSING` zero
+against a population of one hundred and twenty-eight filed record documents. The four
+documents exempt from stamping remain the two blank-bracket record editions and the two
+ITHYOS archive snapshots, exempt on grounds the document itself declares.
+`restore_live_doctrines.py --check` rebuilds all four non-GOI pairs byte-identically and
+writes nothing. `rewrap_prose.py --check` reads zero violations. `git diff --check` is
+clean.
+
+The technology tree was measured while the comparison was being made, because it is the
+one area the omitted operation touches. Both shelves hold two hundred and forty-two
+per-system records, every one with both editions, none with one edition only, and none
+without a file metadata block. Both technology READMEs list all two hundred and forty-two
+records by identifier with none unlisted. Only one hundred and sixty-nine of them carry a
+hyperlink, and the coverage is uneven: of one hundred and seventy-one distinct record
+stems linked, one hundred and twenty link both editions, eighteen link the Markdown
+edition only and thirty-three link the plain-text edition only. The Master Index 50 pair
+carries the same fifty identifiers in both editions, with fifty Markdown links and no
+plain-text links in the Markdown edition and no hyperlinks in the plain-text edition.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-11-23_Review_1_And_Review_2_Finding_Status.md` holds the
+finding-by-finding table, the sources searched for the original reviews, the verification
+run, and the one thing still required to close the Review 1 half: the original Review 1
+findings list. `_ARCHIVE-OPS/tools/wrap_research_memo.py` wraps that memo's prose to the
+research folder's 118-character width, using the archive's atom rules so that a code
+span, a bold run, and a link are never broken. It refuses to write if any word changes
+and it is idempotent. It was added because the archive's own re-wrap tool enforces a
+14-word limit that belongs to the live doctrine editions, while the research folder is
+exempt from the width gates and wraps at 118 characters instead.
+
+## Prompt End Update — 2026-11-23, Operation 4 Executed: The Technology Index Crosswalk Now Carries Both Editions
+
+### The instruction
+
+The owner confirmed Operation 4 as the crosswalk, with the explicit direction to close the
+gap by linking both editions everywhere, and confirmed the scope as the technology READMEs
+and the Master Index, followed by a re-run of every gate. This supersedes the earlier owner
+decision to omit Operation 4, which had been recorded in entry 146 as a scope decision rather
+than a defect.
+
+### The gap, measured before the work
+
+The technology index listed all two hundred and forty-two records in both editions, with none
+unlisted, but only one hundred and sixty-nine of the two hundred and forty-two carried a
+hyperlink and the coverage was uneven: one hundred and twenty linked both editions, sixteen
+linked the Markdown edition only, thirty-three linked the plain-text edition only, and
+seventy-three were listed as text entries with no address at all. The Master Index 50 pair
+carried the same fifty identifiers and the same descriptions in both editions, with fifty
+Markdown links and no plain-text links in the Markdown edition, and no hyperlinks in the
+plain-text edition. No record had a duplicate same-edition link, and no record block was
+one-sided on disk: two hundred and forty-two pairs, zero one-sided records, zero records
+missing a file metadata block.
+
+### What was done
+
+Five files were changed, and no existing wording was changed and no original line was removed
+in any of them.
+
+- `A.C.T Universe Document/A.C.T Technology Document/TECH_MD/README.md` now carries exactly
+  one Markdown link and one plain-text link on each of its two hundred and forty-two record
+  blocks. Its start-here table gained a third column holding the plain-text copy of each of
+  the three records it points at, and the status-report link in its Current Status section
+  gained its plain-text twin. The Markdown link comes first on every block and the plain-text
+  link second, with the house separator between them.
+- `A.C.T Universe Document/A.C.T Technology Document/TECH_TXT/README.txt` now carries both
+  plain-text edition markers on each of its two hundred and forty-two record blocks, the
+  Markdown marker first to match the order of the links in the Markdown index. The plain-text
+  edition gained no Markdown hyperlink and no backtick, because a TXT edition may not carry
+  either.
+- `A.C.T Universe Document/A.C.T Technology Document/README.md`, the folder README, gives its
+  one worked-example link a plain-text twin.
+- `A.C.T Universe Document/A.C.T .md Document/ACT_Technological_Master_Index_50.md` now
+  carries fifty Markdown links and fifty plain-text links, the plain-text link in the same
+  form as the Markdown link it sits beside.
+- `A.C.T Universe Document/A.C.T .txt Document/ACT_Technological_Master_Index_50.txt` now
+  carries the fifty matching plain-text lines, drawn inside its own seventy-character boxes.
+  The label was kept short for that reason, because a longer line would not sit inside them.
+
+The link form was settled rather than assumed. Each file keeps the address form it already
+used: the technology index keeps its absolute addresses on the main branch with the folder
+name written `A.C.T%20Universe%20Document`, and the Master Index keeps its own absolute
+addresses on the session branch. Relative links were not substituted for absolute ones,
+because that would have rewritten three hundred and eighty-nine pre-existing addresses to
+solve a problem that the existing convention does not have.
+
+### The tools
+
+`_ARCHIVE-OPS/tools/build_tech_crosswalk.py` builds the technology index crosswalk and
+`_ARCHIVE-OPS/tools/build_master_index_crosswalk.py` builds the Master Index crosswalk. Both
+inventory the paired records on disk rather than trusting the index, both support a check
+mode that reports problems without writing, both refuse to write while any problem remains,
+and both are idempotent, so running either over its own output changes nothing.
+`_ARCHIVE-OPS/tools/validate_crosswalk_links.py` is the separate instrument that resolves
+every link in the five files against the working tree, accepting both the on-disk folder
+name and its percent-encoded spelling, and resolving the branch itself, which carries a
+slash.
+
+Three defects in the builders were found and fixed before the files were written, and they
+are recorded because the first two would have shipped a broken index. The plain-text
+edition's last record block ran to the end of the file, which put its markers inside the
+Current Status section; the block now ends at the Numbering Rule. The plain-text link was
+being written after the plain-text link on blocks that already carried one; the insertion
+point was moved so the Markdown link always comes first. And the status-report link was
+being given a second plain-text link on every run, which the idempotency guard now
+prevents.
+
+### The measurements after the work
+
+Two hundred and forty-two of two hundred and forty-two technology index blocks carry
+exactly one Markdown link and one plain-text link, and both targets resolve on disk. Two
+hundred and forty-two of two hundred and forty-two plain-text index blocks carry both
+markers, and the file's widest line is one hundred and eighteen characters. The Master Index
+Markdown edition carries fifty Markdown links and fifty plain-text links, and its plain-text
+twin carries the fifty matching lines. Five hundred and ninety-nine links across the five files were resolved
+against the working tree with none unresolved. Both plain-text files carry zero hyperlinks,
+zero backticks, zero wide lines and no heading marks.
+
+`ci_check.py` reads forty-four defect keys at zero. `gate_audit.py` reads forty-five gates
+tested, forty-five fired, zero blind. `validate_goi_register.py` reads thirty register rows,
+thirty dossiers, forty-four reserved numbers, three hundred and thirty field comparisons and
+zero problems. `restore_live_doctrines.py --check` rebuilds all four non-GOI pairs
+byte-identically and writes nothing. `engine.py` passes its own self-test for the box
+renderer, the Markdown table renderer, the converter and the one hundred and
+eighteen-character width gate. `git diff --check` is clean.
+
+This ledger now holds 147 entries and 99,744 words. The figure before this entry was
+96,905 words at 146 entries, so this entry added 2,864 words. That count is recorded here
+because the ledger's own rule holds every quoted figure to a measurement, and the earlier
+figure of 98,514 words had been taken before the wrapper note was added to entry 146 and
+was therefore stale.
+
+### What was deliberately not done
+
+No review finding was attributed to this work, and none is inferred from it. The crosswalk
+was ordered by the owner as index work. The Review 1 half of the finding-by-finding
+comparison still stands at one finding proven fixed and the remainder unenumerated, because
+the original Review 1 findings list is still missing; the owner has said it will be pasted.
+The review status memo was revised in the same pass so that section 6 records Operation 4 as
+executed, section 8 records the coverage before and after, and the scope note states
+explicitly that the crosswalk closes no review finding.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-11-23_Review_1_And_Review_2_Finding_Status.md` holds the
+revised finding-by-finding table, the completed Operation 4 record, the before-and-after
+coverage, and the verification run. The memo's prose is wrapped to the research folder's
+118-character width by `_ARCHIVE-OPS/tools/wrap_research_memo.py`, which refuses to write if
+any word changes and is idempotent.
+
+## Prompt End Update — 2026-11-23, All Three Reviews Measured: Forty-Eight Findings, Thirty-One Fixed, Thirteen Open, Two Partial, Two False
+
+### The instruction
+
+The owner supplied the Review 1 fix list and the Review 2 and Review 3 documents, and asked for
+three things: determine whether the findings are already fixed, using an exact finding-by-finding
+comparison rather than inferring closure from completed operations; reconcile all supplied findings
+against the current checkout; and distinguish genuine open defects from stale pinned-snapshot
+observations. The standing constraint from the earlier passes holds — completion of the operation
+sequence is not proof that a review finding is closed, and no finding may be represented as closed
+by Operation 4.
+
+### Why the earlier comparison could not be made
+
+The three reviews are now documents. Until they were, the finding-by-finding comparison had no
+input: the earlier memo recorded Review 1 as unenumerable and Review 2 as four findings. The list
+that arrived is a twenty-two-finding fix list with three owner decisions, and Reviews 2 and 3 add
+twelve further Review 2 findings, three blind spots, and eight Review 3 findings. The earlier matrix
+was measuring a fraction of the corpus and was superseded.
+
+All three were pinned to commit `9b3e887` and none had modified the clone, so their observations had
+to be checked against the present worktree before any of them could be believed. They are now filed
+in the research folder as `2026-11-14_A.C.T._Repository_Fix_List_Review_1.md`,
+`2026-11-14_A.C.T._Repository_Review_2.md` and `2026-11-14_A.C.T._Repository_Review_3.md`,
+byte-identical to the supplied documents, so the evidence the earlier searches could not find is in
+the repository and cannot go missing again.
+
+### The instrument
+
+`_ARCHIVE-OPS/tools/measure_review_findings.py` measures all forty-eight findings and prints one
+line each. It is the instrument behind every status in the finding memo. Its rule is that a failed
+measurement is not a pass: a finding whose measurement raises is reported as `ERROR`, never as
+`FIXED`. It reports `FALSE` as a distinct status, because a finding that does not describe the
+corpus is not an open defect but a retraction, and this repository has a documented history of false
+findings and a recorded practice of retracting them.
+
+The instrument was wrong three times before it was right, and each error was instructive. The first
+pass counted every anomaly Log edition as a primary record, when a Log dossier is evidence about a
+parent and not a record in its own right. It counted the GOI support files as dossiers, which
+inflated the denominator past the registry's own count. And it read the GOI number in the wrong
+form, missing a registry row that was there. The largest error was the subtlest: it read backticked
+explanatory prose as live links and live citations, which made two findings look like defects when
+they are the opposite — they are the corpus stating a convention. Two of the three reviews' own
+findings turned out to be exactly that species.
+
+### The findings, measured
+
+Thirty-one fixed, thirteen open, two partial, two false. The two false findings are F-17 and F-18,
+both the same shape: a tool that read a code span as a live link. The string `GitHub blob URL` and
+the string `readme.md` appear in the Patch Saver, but both are inside backticks, describing a
+convention rather than asserting one, and the gate that the second names accepts `readme.md`. No 404
+is possible from either.
+
+The two partial findings are R2-06, where the Fracture table has not been extended with `BL` and the
+09-08 notes say that extension is an owner decision, and R2-09, where the doctrine now states
+honestly that `ENTROPIC` and `INVERTED` have no filed example and writing one is a creative act
+rather than a repair.
+
+### Six findings closed, each by a repair with a measurement behind it
+
+**R2-05.** The root README wrote the type-code list ending in `.H`. The canonical form is `?.H`. One
+character, one line, and the root README now reads `?.H`.
+
+**R2-12.** `_ARCHIVE-OPS/STORY WRITING RULE/.txt` held twelve bytes reading `PLACEHOLDER`, and it
+was invisible to every suffix-matching tool in the suite, including the one that counts the corpus.
+The file is deleted. A new gate, `EXTENSION_NAMED_FILES`, counts files whose entire name is an
+extension, so the shape cannot come back unseen.
+
+**F-22.** The BOOK's dossier-naming standard gave four examples. Two were the pattern template and
+one more was a naming-pattern placeholder; the fourth and fifth named dossiers that were never
+filed. Both now name dossiers that exist on disk, and the section says in one line that every
+example above is a filed dossier and that a record with no dossier yet is named for its record file
+instead.
+
+**R3-05.** The causal-integrity memo cited `AFD-SU-442, Dramaturgy`, a record that was never filed,
+and the generation guide cited `AFD-ME-118` as a worked exemplar that could be read as a claim about
+a record. The memo now points at the A.C.T Orientation Handbook, which names the same concept and
+does exist, and the guide marks its exemplar in the designation line itself as a worked example and
+not a filed record.
+
+**R2-10.** Two personal logs and the personnel biography put a personnel code in the record's
+`DESIGNATION` field. The review prescribed the fix precisely: retitle the field rather than mint an
+unofficial designation form. All five files now read `PERSONNEL FILING:`, in the Markdown editions
+and in the plain-text editions, with the plain-text value column preserved at column twenty-two. The
+corpus gate that detects personnel records by their designation line was widened to match the new
+field name, so the record gap gate still reads zero.
+
+**F-16.** The finding had two halves and the first was already closed: the containment class token
+was normalised to `[BLANK]` and the designation reference already stated the rule at I-12. The
+second half was open. The redaction marker was split three hundred and six spaced against one
+hundred and fourteen unspaced, and no document said which was which. The corpus's own practice
+turned out to be a real distinction that was never written down: a redacted value is a number, a
+date, a frequency, a material, a count, and is written `[ REDACTED ]`; a redacted name is a person,
+a place, or one segment of a compound identifier such as `Site-Sub-[REDACTED]-PL-C`, and is written
+`[REDACTED]`, because a spaced bracket would break the identifier it belongs to. The designation
+reference now states the second fixed spelling rule, in both editions, and says explicitly that no
+global find-and-replace is ever run across the two forms. The ten field values that were written in
+the name form are now written in the value form, and a new gate, `REDACTED_VALUE_SPACING`, counts
+any that regress.
+
+### Two new gates, both proved to fire
+
+`EXTENSION_NAMED_FILES` and `REDACTED_VALUE_SPACING` were added to `corpus_numbers.py` and enforced
+by `ci_check.py`. Each was also given an injection case in `gate_audit.py`, because a gate that
+reads zero proves nothing on its own: the audit copies the corpus, injects the exact defect each
+gate claims to catch, and confirms the number moves. The extension-name case writes a file called
+`.txt` beside a live document; the redaction case writes the unspaced marker where a spaced one
+stands in a story chapter. Both fire.
+
+### The measurements after the work
+
+`measure_review_findings.py` reads forty-eight findings measured: thirty-one fixed, thirteen open,
+two partial, two false. `ci_check.py` reads forty-six defect keys at zero. `gate_audit.py` reads
+forty-seven gates tested, forty-seven fired, zero blind. `validate_goi_register.py` reads thirty
+register rows, thirty dossiers, forty-four reserved numbers, three hundred and thirty field
+comparisons and zero problems. `corpus_numbers.py` reads `DOCUMENT_COUNT` 1227,
+`DOCUMENT_COUNT_EX_OPS` 1193, `ANOMALY_RECORDS_WITH_CONTAINMENT_CLASS` 128,
+`ANOMALY_RECORDS_METADATA_EXEMPT` 4, `ANOMALY_RECORD_BOX_CLASS_MISSING` 0,
+`ANOMALY_RECORD_FILE_METADATA_MISSING` 0, `TECH_UNPAIRED_TWINS` 0, `EXTENSION_NAMED_FILES` 0,
+`REDACTED_VALUE_SPACING` 0, `LOG_PRIMARY_FILE_GAPS` 0, `PATCH_SAVER_ENTRIES` 147 before this entry.
+
+The document count rose by three because the three original reviews are now filed in the research
+folder, where they are counted but never cited. The crosswalk builders still report zero problems,
+the five hundred and ninety-nine crosswalk links still resolve, and `restore_live_doctrines.py
+--check` still rebuilds all four non-GOI pairs byte-identically and writes nothing. `git diff
+--check` is clean.
+
+This ledger now holds 148 entries and 101,642 words. The figure before this entry was 99,744
+words at 147 entries, so this entry added 1,898 words. That count is recorded here because the
+ledger's own rule holds every quoted figure to a measurement.
+
+### What was deliberately not done
+
+No finding is claimed closed because an operation that would close it was executed, and Operation 4
+is credited with closing no review finding. R2-08 was already satisfied before the crosswalk was
+written — every catalog item already carried its record id in the same entry — and the crosswalk
+added the second edition to each entry and the folder README's worked example, which is index work,
+not a finding repair.
+
+Thirteen findings are left open and two are partial, and the reason is not that the work was
+refused. Six of them are blocked on an owner decision that has not been made: OD-1, the dating rule
+for imported crossover files, is recorded nowhere and seventy-three files still carry 2026 dates;
+OD-2, whether an archive is a frozen copy or a mirror of the live file, is stated in none of the ten
+archive headers, and F-08 and F-10 both follow from it; R2-06 turns on whether the Fracture table is
+extended or the demonstration file is re-coded, and the 09-08 notes say that choice is the owner's;
+R3-08 needs the Council's seat count stated, and the review's proposed wording carries a number that
+is the reviewer's proposal rather than a recorded fact.
+
+Five are a pass over one tree. F-09 is the story twins, where fifteen of seventeen live editions
+drift and the index drifts by six point two nine percent. F-14 is two profile files that describe
+subjects already filed as anomalies. F-15 needs the dossier-clearance rule stated in the
+log-categories doctrine and then one of the two `AFD-SU-855` files aligned to it. F-12 is four
+folders named with file extensions, and renaming them touches every link that names them. R3-06 is
+two folders called Working Files and fifteen documents with no twin, and one of the two folders has
+to be renamed before the twins can be placed.
+
+Two are gates that do not exist yet. B1 asks for pairing gates outside the technology tree, and B2
+is the reason the story drift went unnoticed, since the gate fires only above ten percent of word
+count. R3-07 is three MEW ephemera that belong in a log dossier rather than in the record folder,
+which is a move with a named destination.
+
+No new record was filed and no new fiction was written. R2-09's two unused containment classes would
+close by filing one record that exercises each, and the doctrine already states the honest position,
+so that was left to the owner.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-11-23_Review_1_And_Review_2_Finding_Status.md` was rewritten
+around the measurement rather than around the operations. It carries the full forty-eight-row matrix
+in three tables, one per review, a section on what the numbers mean and what they do not, a section
+grouping the thirteen open findings by what each would take, the verification run, and a scope note
+that states what the memo does not claim. The three original reviews are filed beside it. The memo's
+prose is wrapped to the research folder's 118-character width by
+`_ARCHIVE-OPS/tools/wrap_research_memo.py`, which refuses to write if any word changes and is
+idempotent.
+## Prompt End Update — 2026-12-06, The Core-Universe Proofreading Preview Assessed: Sixty-Three Findings, Forty-Two Fixed, Sixteen Open, Two Partial, Two False, One Stale
+
+### The instruction
+
+The owner supplied a new proofreading and continuity preview of the core universe, pinned to
+commit `9b3e887`, and asked for it to be read and assessed independently against the current
+checkout: every observation reproduced, intentional ambiguity and institutional misinformation
+preserved, confirmed defects separated from open questions, and owner rulings sought wherever
+canon hierarchy, archive drift, title authority or in-world voice would change.
+
+The preview edits nothing and says so. It is filed in the research folder as
+`2026-12-06_A.C.T._Core_Proofreading_Continuity_Review.md`, byte-identical to the supplied copy.
+
+### The shape of the answer
+
+The preview is mostly sound. Five of its six confirmed findings reproduce against the working tree,
+two of its five connection checks are recorded as coherent with the corpus's own reasoning, and
+its warnings against silent normalisation were the right warnings. But two of its six findings
+are wrong about the corpus, one of them wrong in a way that would have destroyed evidence, and it
+missed two real defects in the same files it read.
+
+Fifteen new measurements were added to `_ARCHIVE-OPS/tools/measure_review_findings.py`. The
+matrix now reads sixty-three findings: forty-two fixed, sixteen open, two partial, two false, one
+stale. The first forty-eight are Reviews 1, 2 and 3 and they did not move.
+
+### The preview's own figures are stale
+
+The preview reports forty tracked defect keys and thirty-nine tested gates. The instruments in the
+tree now carry forty-six keys and forty-seven gates, and every one of them reads zero or fires.
+That is an older snapshot of the tooling, not a regression in the corpus, and it is recorded as
+R4-15, stale.
+
+The preview's own caveat is the part that mattered, and it was taken seriously: a passing audit
+does not prove every cross-reference or fact is correct. The policy's code-fenced paths are not
+covered by any link gate in the suite, so every path the continuity policy names was resolved
+against the filesystem directly.
+
+### The Part series was not missing, it was consolidated, and that was measured
+
+The policy named a `Part/` folder in each doctrine shelf and neither exists. The preview was right
+to warn against assuming the series itself is gone.
+
+The series is in the repository's own history. The previous layout held seven Markdown Part files
+and their plain-text twins, and each one's body is contained in the root doctrine file that now
+carries its subject at between seventy-seven and one hundred percent. Part 1 is the Facility
+Archive Overview. Part 2 is the Internal Structure and Reality Doctrine. Part 3 is the Anomaly
+Classification Manual. Part 4 is the GOI Registry and External Threat Doctrine. Part 5 is the
+Historical Origin and Abyss. Part 6 is the Divisions, Personnel and Operational Life.
+
+Section 2.2 of the policy, in both editions, now says so, names the six files, and distinguishes
+the thing from its namesake: the Complete Designation and Class Reference carries numbered
+divisions `PART I` to `PART IV`, which are sections of one file and are a different thing from the
+Part series.
+
+### The two ITHYOS pairs are not the same finding, and one of them is not a defect
+
+The preview reported that the source records and their archive copies differ in evidentiary
+precision, and asked whether the weaker estimate is intentional drift.
+
+The modern pair needs nothing. The live record resolves the archive's `F-xxxx` to `F-1` and says
+in its own text that the shorthand marks a draft whose floor had not been declassified. The live
+record is a strict superset of its archive. The control that settles it is the intake record,
+whose live file and own archive state the measurement in the same words. This is documented drift
+and the archive is evidence of the pre-declaration state. Nothing was normalised.
+
+The vault pair is the one thing nothing explains. Thirteen files carry the precise formulation and
+four carry the superseded one, and all four are archive editions. The vault archive is the
+archivist's later rehousing of the raw vault document, and in the same pass it simplified the
+measurement sentence. Both formulations say about ten kilometres, partial and uncertain, so this is
+not a contradiction, but the archive declares nothing and the policy holds that unplanned drift is
+a maintenance issue until Central Archive declares it intentional.
+
+This cannot be closed without OD-2, the unmade Review 1 decision on whether archives are frozen or
+mirrored. The modern pair already answers part of it, because that archive is demonstrably not a
+mirror. R4-14 closes with the ruling.
+
+### The two defects the preview did not report
+
+First, a third dead path in the same policy. Section 2.12 of both editions pointed at a `STORY/`
+folder under the legacy shelf that has never existed. The non-core tales are filed at the top level
+of the four anomaly shelves, and section 2.12 now lists them and says so.
+
+Second, one modern log dossier has a plain-text edition and no Markdown edition, while fifty-four
+of its fifty-five siblings are paired. The legacy shelf's twenty-nine plain-text-only log dossiers
+are the documented state and are not a gap. Writing the one missing Markdown edition is a content
+addition to a sovereign-anomaly dossier, so it was left for the owner.
+
+### The four repairs
+
+The article in the staging-lock technology record and its plain-text twin. Section 2.2 of the
+continuity policy, both editions. Section 2.4 of the continuity policy, both editions, naming the
+modern Markdown shelf and stating that pairing is not assumed complete. Section 2.12 of the
+continuity policy, both editions, replacing the dead `STORY/` path.
+
+One backstage repair with no effect on the corpus: the 2026-11-23 status memo carried three stale
+figures in its narrative, left over from the draft before the six repairs closed. They now agree
+with that memo's own header and verification table.
+
+### Two of the five questions were not questions, and the corpus answered both
+
+The first draft of the assessment put five questions to the owner. Two of them were answered by
+the corpus, in files the preview never opened, and this pass had not looked.
+
+R4-03, the ITHYOS title, is answered by the Anomaly Classification Manual, which quotes the
+vault record's title block verbatim for both ENTITY-000 and the modern AFD-CH-000 and calls the
+vault document the historical beginning of A.C.T anomaly doctrine. The designation reference
+quotes the same compound title in prose. Three subjects carry a name-and-gloss Title II, and the
+four modern and intake editions carry the identical title pair with no unauthorised flag at all.
+The flag is used only by the one pre-anomaly-era vault document, which has a reason to catalogue
+names, and it records that the gloss may not stand alone. There is no contradiction and no
+question.
+
+R4-13, the one modern log dossier with a plain-text edition and no Markdown edition, is answered
+by the Markdown Log shelf README, which states that there are fifty-five source log records across
+eleven shelves and that fifty-four have Markdown editions. The shelf's eleven per-category counts
+match the plain-text shelf exactly. The unpaired dossier is the exception the README already
+accounts for.
+
+Both closures are measured, not asserted. The instrument now checks that the doctrine quotes the
+title pair, that the modern editions carry it unflagged, that the flag is used only by the vault
+record, and that the shelf README's stated counts match the shelf.
+
+### The three questions that remain
+
+R4-06, whether the technology records are wholly in-world, since the production-language phrase is
+in ninety-two of two hundred and forty-four records and in ninety-two plain-text twins, not in the
+two the preview named. R4-14, the vault archive's simplified measurement, which is OD-2 wearing a
+new name. R4-09, which is not a decision but a fact: whether the 1952 Site-04 bloom is the plant
+now held in the Primary Facility's North Wings. The bloom's discovery site is redacted and its
+dates are restricted, so no amount of reading will settle it.
+
+### What was deliberately not done
+
+The NEMNOLIA relationship was left open. One reading fits every record, that the bloom grew at
+Site-04 and was later brought to the Primary Facility, and no record states that transfer, so no
+connective history was invented. The ABYSS terms were left alone, because the corpus already
+resolves them in its own words and the preview asked that the historical name not be renamed. The
+modern ITHYOS archive was not normalised. The vault archive was not normalised. The unauthorised
+title was not rewritten. The ninety-two technology archive notes were not rewritten. The legacy
+bloom record's restricted dates and redacted discovery site were not touched, because the story's
+clue ahead of the official discovery depends on them.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-06_Review_4_Proofreading_Continuity_Assessment.md` carries
+the full assessment, the six findings, the five connections, the two unreported defects, the
+complete sixty-three-finding matrix, what was preserved and why, the verification run, and a scope
+note stating what the memo does not claim. The preview is filed beside it, and the 2026-11-23 memo
+is corrected where its narrative had drifted from its own measurements.
+
+### The verification run
+
+`measure_review_findings.py` reads sixty-three findings: forty-two fixed, sixteen open, two
+partial, two false, one stale. `ci_check.py` reads forty-six defect keys at zero. `gate_audit.py` reads
+forty-seven gates tested, forty-seven fired, zero blind. `validate_goi_register.py` reads thirty
+register rows, thirty dossiers, forty-four reserved numbers, three hundred and thirty field
+comparisons, zero problems. Both crosswalk builders rerun byte-stable and `validate_crosswalk_links.py`
+reads five hundred and ninety-nine links checked, zero unresolved. `git diff --check` is clean.
+
+The instrument grew a rule that is worth keeping: a fenced entry in a policy is a path only when it
+opens with a real root of the tree. The first version of the check read the policy's prose fences as
+dead pointers and reported sixteen missing paths where there were none. The corrected check
+resolves twenty-one paths and reports zero missing.

@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | PRACTITIONER |
 | THREAT LEVEL | 4 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | EXPOSURE-ACTIVE |
 | A.C.T POSTURE | INFILTRATE / MISDIRECT / CONTAIN / DISMANTLE |
 | KNOWN LEADERSHIP | Namewrights, Mouth Factors, Ledger Mothers, Alias Cutters, Debt Registrars, and unidentified auction callers |

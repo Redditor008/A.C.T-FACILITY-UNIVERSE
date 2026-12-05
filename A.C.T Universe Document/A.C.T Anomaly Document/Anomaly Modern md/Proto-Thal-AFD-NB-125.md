@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 5 / [ O5-RESTRICTED ]
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: TIAMAT
+BOX CLASS: Enclosure Box
 
 FRACTURE INDEX —
 CONTAINMENT: UNENCLOSABLE
@@ -184,5 +185,15 @@ Proto-Thal's consciousness appears to be entirely focused on the
 balance of water and weight. It does not respond to human attempts
 at communication, viewing us as no more significant than the plankton
 it consumes.
+
+## FILE METADATA
+
+FILE CREATED: 20/08/1992
+FILE LAST UPDATED: 20/08/1992
+FILE AUTHOR: Containment Division / Maritime Observation Desk
+REVIEWED BY: Nusantara Deep Relay Command / O5 Oversight
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-NB-125
 
 END OF FILE

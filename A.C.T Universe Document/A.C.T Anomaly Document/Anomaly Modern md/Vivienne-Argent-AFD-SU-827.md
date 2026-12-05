@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -170,5 +171,15 @@ Staff are encouraged to allow these references.
 NOTE 002:
 Observation 827-Alpha: When confident, the subject refers to
 new movement techniques as "trained skills."
+
+## FILE METADATA
+
+FILE CREATED: 15/09/2023
+FILE LAST UPDATED: 15/09/2023
+FILE AUTHOR: Subject Care Division
+REVIEWED BY: Verde Null Command / Subject Care Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-827
 
 END OF FILE

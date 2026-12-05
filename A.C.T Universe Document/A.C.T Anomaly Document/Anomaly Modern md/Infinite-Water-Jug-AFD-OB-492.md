@@ -17,6 +17,7 @@ CLEARANCE REQUIRED: Level 1
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INERT
+BOX CLASS: Small Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -154,5 +155,15 @@ NOTE 002:
 During the "Great Drought" of 1952 in [ REDACTED ], the jug was used
 to maintain the primary NEMNOLIA bloom at Site-04 when the local
 water lines failed. Its reliability is its greatest asset.
+
+## FILE METADATA
+
+FILE CREATED: 05/04/1924
+FILE LAST UPDATED: 05/04/1924
+FILE AUTHOR: Object Containment Division
+REVIEWED BY: Redwood Veil Command / Minor Artifact Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-492
 
 END OF FILE

@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -151,5 +152,15 @@ Grand Master Amazoo to fit her "Monster" role.
 NOTE 002:
 During Recovery, a scrap of paper was found in her cage. It contained
 the words: "Time is dead and gone, Show must go on."
+
+## FILE METADATA
+
+FILE CREATED: 20/08/2021
+FILE LAST UPDATED: 20/08/2021
+FILE AUTHOR: Subject Care Division
+REVIEWED BY: Subject Care Division / Regional Command
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-507
 
 END OF FILE

@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Small Box
 
 FRACTURE INDEX —
 CONTAINMENT: MUTATED
@@ -262,5 +263,15 @@ murder
 weapon and forgot there were other tricks." The description is informal but has
 been retained in training material because it accurately reduces overconfidence
 among new handlers.
+
+## FILE METADATA
+
+FILE CREATED: 01/10/2011
+FILE LAST UPDATED: 01/10/2011
+FILE AUTHOR: Object Containment Division / Anomalous Weapons Review
+REVIEWED BY: Object Containment Division / Biohazard Review Support
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-006
 
 END OF FILE

@@ -24,7 +24,7 @@ DOSSIER STATUS: Open — segmented-format testing only
 
 ## CATEGORY CONTENTS
 
-This dossier belongs to A.C.T Log Category IV — Experiment & Testing Dossier.
+This dossier belongs to A.C.T Log Category III — Experiment & Testing Dossier.
 AFD-ME-018 is a memetic visual anomaly presenting as a simplified eye-like
 symbol: a narrow black oval, a white vertical pupil, and three short radial
 marks beneath the lower curve. The shape is simple enough to be redrawn

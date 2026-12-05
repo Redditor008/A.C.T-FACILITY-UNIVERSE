@@ -19,6 +19,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: SPORADIC
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -292,5 +293,15 @@ material.
 NOTE 004:
 When asked if Mori means forest, AFD-SU-572 answered: "Yes. But a forest is not
 only trees. It is where things agree to be lost together."
+
+## FILE METADATA
+
+FILE CREATED: 03/11/1934
+FILE LAST UPDATED: 03/11/1934
+FILE AUTHOR: Subject Care Division
+REVIEWED BY: Subject Care Division / Cultural Continuity Review /
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-572
 
 END OF FILE

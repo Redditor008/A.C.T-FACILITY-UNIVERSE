@@ -21,6 +21,7 @@ bearing on this record
 CLEARANCE REQUIRED: Level 5
 
 CONTAINMENT CLASS: UNDISCLOSED
+BOX CLASS: Unclose
 THREAT LEVEL: 5
 RESPONDING UNIT: Central Archive Administration / Cosmic Hazard Review
 NARRATIVE STATUS: Internal only / sealed cosmic hazard record
@@ -269,3 +270,13 @@ review
 CURRENT DOSSIER STATUS: Closed / Standing Policy In Force
 
 END OF DOSSIER
+
+## FILE METADATA
+
+FILE CREATED: 
+FILE LAST UPDATED: 
+FILE AUTHOR: Central Archive Administration
+REVIEWED BY: Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-CH-014

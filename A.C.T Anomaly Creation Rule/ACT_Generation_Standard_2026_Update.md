@@ -18,8 +18,8 @@ G) are formally classified as **Exogenous Reality Nodes**.
     the "PLAYER" in Reality E) are **not** connected to the
     Main A.C.T timeline.
     **Scrubbing Rule:** In-universe anomaly files for these subjects must **not** contain the words "Reality A" or
-    "Reality-F." Site staff only see the AFD/OB-715 number. Only the
-    O5-level `ACT-715-Unknown-ACT-Reality-List.txt` tracks the mapping.
+    "Reality-F." Site staff only see the AFD/OB-715 number. The O5-level mapping list was
+    intentionally erased. Do not reconstruct or substitute it.
 
 ---
 

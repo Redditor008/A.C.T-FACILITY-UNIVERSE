@@ -32,6 +32,9 @@ HAZARD TAGS:         [PHYS-____ / BIO-____ / COG-____ / MEM-____ /
 CLEARANCE REQUIRED:  [Level 0–5 / O5 Access]
 
 CONTAINMENT CLASS:   [INERT → [BLANK]]
+BOX CLASS:           [Small Box / Medium Box / Large Box / Massive Box /
+                      Enclosure Box / Box-cass / Monitoring Field /
+                      Blind Box / Eye Box / Non-Box / Unclose]
 THREAT LEVEL:        [0 → 10]
 TRANSFORMATION
 VIABILITY:           [INVIOLABLE → INTEGRATED]

@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 4
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Massive Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -305,5 +306,15 @@ NOTE 004:
 Do not describe AFD-OB-017 as asleep when inert. Personnel exposed to that term
 showed increased sympathy toward the object's incompleteness. Use "inactive" or
 "empty" only.
+
+## FILE METADATA
+
+FILE CREATED: 04/09/2001
+FILE LAST UPDATED: 04/09/2001
+FILE AUTHOR: Object Containment Division / Heavy Entity Suppression
+REVIEWED BY: Anomalous Machinery Review / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-OB-017
 
 END OF FILE

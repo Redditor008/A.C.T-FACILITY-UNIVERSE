@@ -606,6 +606,7 @@ When generating an anomaly, prefer this structure:
 - HAZARD TAGS
 - CLEARANCE REQUIRED
 - CONTAINMENT CLASS
+- BOX CLASS
 - FRACTURE INDEX — CONTAINMENT
 - THREAT LEVEL
 - FRACTURE INDEX — SUB-THREAT
@@ -621,6 +622,33 @@ When generating an anomaly, prefer this structure:
 - RESEARCH SUMMARY
 - TRANSFORMATION NOTES
 - ADDITIONAL NOTES
+
+The file metadata block of a Standard anomaly file — created, updated, author,
+reviewer, status, designation history — is a filing stamp. It is completed at
+filing from the filing record, not written from imagination, and a generator
+leaves it to the desk that files the document.
+
+**How a filed record's box class is decided.** The value is read off that
+record's own containment text. A named structure takes the case: a locker,
+case, drawer or shelf is a Small Box; a chamber or vault holding an
+object is a Medium Box; a suite, habitat or vault built around a live
+occupant is a Large Box; an industrial enclosure built around the anomaly
+is a Massive Box. A bounded region with controlled access is an
+Enclosure Box. A monitored field, exclusion zone or watch-zone is a
+Monitoring Field. A structure whose design is to deny sight is a Blind
+Box, and one whose design keeps the anomaly in view is an Eye Box.
+An anomaly that is itself a container or vessel is a Box-cass.
+Containment that is procedural rather than architectural is a Non-Box,
+and an anomaly too vast, too distributed or too abstract to enclose is
+an Unclose.
+
+**How a filed record's metadata block is filled.** Every field comes from
+the record itself. The verification date is the filing date, the containing
+division is the author, the jurisdictional authority is the reviewing
+authority, and the designation is the designation history. A record that
+states no date keeps the bracketed token it already carries, and a record
+whose own text requires its filed entries to be redacted carries no
+metadata block at all.
 
 You may generate it either as:
 - a **Standard anomaly file**
@@ -640,19 +668,22 @@ When generating a new anomaly, follow this order:
 6. Define the **main anomalous effect**
 7. Decide how it is **contained**
 8. Assign **containment class**
-9. Assign **threat level**
-10. Decide if fracture logic applies
-11. Decide whether it is transformable
-12. Assign **lifecycle state**
-13. Assign evidenced **hazard tags**
-14. Assign **site integration** fields
-15. Add one or two strong research or story hooks
+9. Assign **box class** — the structure reality tolerates, not a second
+   containment class
+10. Assign **threat level**
+11. Decide if fracture logic applies
+12. Decide whether it is transformable
+13. Assign **lifecycle state**
+14. Assign evidenced **hazard tags**
+15. Assign **site integration** fields
+16. Leave the file metadata block to the filing desk
+17. Add one or two strong research or story hooks
 
 ---
 
 ## 17. Example Mini-Concept
 ### DESIGNATION
-AFD-ME-118
+AFD-ME-118 (worked example; this designation is not a filed record)
 
 ### REGISTRY BAND
 LEGACY ACCEPTED 001–120

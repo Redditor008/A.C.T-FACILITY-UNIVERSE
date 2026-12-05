@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: UNDISCLOSED
+BOX CLASS: Monitoring Field
 
 FRACTURE INDEX —
 CONTAINMENT: QUESTIONED
@@ -295,5 +296,15 @@ the post-event nightmare imprint.
 NOTE 004:
 If the red eyes become visible before the mist boundary forms, withdraw. This
 sequence has preceded multi-target events in two historical cases.
+
+## FILE METADATA
+
+FILE CREATED: 19/06/1902
+FILE LAST UPDATED: 19/06/1902
+FILE AUTHOR: Field Containment Division / Spatial-Phenomenon Desk
+REVIEWED BY: Field Containment Division / Memory Effects Review
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-PL-384
 
 END OF FILE

@@ -19,6 +19,7 @@ CLEARANCE REQUIRED:  Level 3 / Tactical Review Desk
 +=========================================================================+
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:          Medium Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -203,5 +204,17 @@ origin of AFD-SU-020 (Vesper).
 
 NOTE 002:
 [STRUCTURAL DATA OMITTED]
+
++=========================================================================+
+                              FILE METADATA
++=========================================================================+
+
+FILE CREATED:        02/06/2021
+FILE LAST UPDATED:   02/06/2021
+FILE AUTHOR:         Object Containment Division
+REVIEWED BY:         Redwood Veil Command / Tactical Review Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-OB-312
 
 END OF FILE

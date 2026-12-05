@@ -23,7 +23,7 @@ DOSSIER STATUS: Open — controlled visual-exposure trials on file
 
 ## CATEGORY CONTENTS
 
-This dossier belongs to A.C.T Log Category IV — Experiment & Testing Dossier.
+This dossier belongs to A.C.T Log Category III — Experiment & Testing Dossier.
 AFD-IH-721 is a 10 cm cubic block that enforces "Absolute Descriptive
 Honesty": any sentient subject who visually perceives it becomes incapable of
 denying or lying about its physical properties.

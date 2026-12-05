@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | HANDLER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | MONITOR / HELP / COOPERATED / APPROPRIATE |
 | KNOWN LEADERSHIP | Table Keepers, Candle Clerks, Debt Witnesses, and route moderators; no central proprietor confirmed |

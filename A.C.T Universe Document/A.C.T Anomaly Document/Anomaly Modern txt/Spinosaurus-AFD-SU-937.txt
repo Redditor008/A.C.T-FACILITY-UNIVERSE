@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 3
 +==========================================================================+
 
 CONTAINMENT CLASS:   REACTIVE
+BOX CLASS:          Massive Box
 
 FRACTURE INDEX —
 CONTAINMENT:         NONE
@@ -185,5 +186,17 @@ rival predator's threat display.
 
 NOTE 002:
 [STRUCTURAL DATA OMITTED]
+
++==========================================================================+
+                              FILE METADATA
++==========================================================================+
+
+FILE CREATED:        20/06/2024
+FILE LAST UPDATED:   20/06/2024
+FILE AUTHOR:         Subject Care Division
+REVIEWED BY:         Verde Null Command / Bio-Subject Review Desk
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-SU-937
 
 END OF FILE

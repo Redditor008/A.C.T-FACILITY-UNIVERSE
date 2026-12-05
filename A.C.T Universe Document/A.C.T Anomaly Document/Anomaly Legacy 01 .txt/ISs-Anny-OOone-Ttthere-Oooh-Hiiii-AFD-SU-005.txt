@@ -20,6 +20,7 @@ CLEARANCE REQUIRED:  Level 3
 +===================================================================================+
 
 CONTAINMENT CLASS:   SPORADIC
+BOX CLASS:          Large Box
 
 FRACTURE INDEX —
 CONTAINMENT:         QUESTIONED
@@ -293,5 +294,17 @@ NOTE 004:
 AFD-SU-005 has not attempted violent escape. Two containment departures have
 occurred. In both cases, the subject was found outside the suite following
 maintenance personnel and asking whether the hallway had a name.
+
++===================================================================================+
+                                   FILE METADATA
++===================================================================================+
+
+FILE CREATED:        16/02/2016
+FILE LAST UPDATED:   21/03/2016
+FILE AUTHOR:         Subject Care Division / Artificial Cognition Review
+REVIEWED BY:         Artificial Cognition Review / Central Archive Administration
+FILE STATUS:         Active
+
+DESIGNATION HISTORY: AFD-SU-005
 
 END OF FILE

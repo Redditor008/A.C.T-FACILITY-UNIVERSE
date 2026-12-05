@@ -12,6 +12,7 @@
 | REACH CLASS | REGIONAL |
 | ANOMALOUS CAPABILITY | PRACTITIONER |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | LEAKING |
 | A.C.T POSTURE | MONITOR / HELP / COOPERATED |
 | KNOWN LEADERSHIP | House Mothers, Shed Fathers, and Molt Witnesses; no central prophet confirmed |

@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 4 / O5-Restricted
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -172,5 +173,15 @@ NOTE 002:
 Staff are reminded that the name "Terra" is an approximation of
 the mural's first glyph. The subject does not respond to it, but
 appears to tolerate it more than "Subject 952."
+
+## FILE METADATA
+
+FILE CREATED: 12/05/2024
+FILE LAST UPDATED: 12/05/2024
+FILE AUTHOR: Subject Care Division
+REVIEWED BY: Verde Null Command / Narrative Hazard Desk
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-952
 
 END OF FILE

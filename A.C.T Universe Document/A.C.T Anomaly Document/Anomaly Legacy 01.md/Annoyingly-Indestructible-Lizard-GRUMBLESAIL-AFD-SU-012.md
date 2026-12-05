@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: SPORADIC
+BOX CLASS: Medium Box
 
 FRACTURE INDEX —
 CONTAINMENT: ABSURD
@@ -269,5 +270,15 @@ trained by the subject.
 NOTE 004:
 A sign outside the enclosure reads: DO NOT TEST THE LIZARD. The sign exists
 because personnel kept testing the lizard.
+
+## FILE METADATA
+
+FILE CREATED: 20/07/2022
+FILE LAST UPDATED: 20/07/2022
+FILE AUTHOR: Low-Threat Biological Subject Desk
+REVIEWED BY: Subject Care Division / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-012
 
 END OF FILE

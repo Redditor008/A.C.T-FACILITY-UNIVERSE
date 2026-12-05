@@ -134,7 +134,7 @@ it is "Sharp." It is a fundamental disagreement of states.
 
 If you bring morality into a lab, you are projecting a human narrative onto
 a non-human break in reality. This creates
-a "Narrative Feedback Loop" (Reference: AFD-SU-442, Dramaturgy). Once you believe the subject is a
+a "Narrative Feedback Loop" (Reference: A.C.T Orientation Handbook). Once you believe the subject is a
 "Villain," the
 subject will begin to act like one. You are literally scripting your own death.
 

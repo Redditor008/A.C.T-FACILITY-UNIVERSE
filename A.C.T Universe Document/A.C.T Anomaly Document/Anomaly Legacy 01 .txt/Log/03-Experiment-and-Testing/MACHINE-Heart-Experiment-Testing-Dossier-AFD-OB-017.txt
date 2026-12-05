@@ -28,7 +28,7 @@ DOSSIER STATUS:      Open — delayed-feed observation only
                            CATEGORY CONTENTS
 +============================================================================+
 
-This dossier belongs to A.C.T Log Category IV — Experiment & Testing Dossier.
+This dossier belongs to A.C.T Log Category III — Experiment & Testing Dossier.
 AFD-OB-017 is an 8 m tall metal golem-like machine whose torso core holds a
 slot that accepts only a Heart-Signal: an anomalous red-gold heart-shaped
 energy imprint created during activation. Under no circumstance is a

@@ -21,6 +21,7 @@ CLEARANCE REQUIRED:  O5 Access
 +===================================================================================================================+
 
 CONTAINMENT CLASS:   TIAMAT
+BOX CLASS:          Unclose
 
 FRACTURE INDEX —
 CONTAINMENT:         ABSURD

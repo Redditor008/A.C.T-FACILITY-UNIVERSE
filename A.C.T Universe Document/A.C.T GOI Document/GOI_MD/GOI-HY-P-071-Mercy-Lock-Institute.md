@@ -12,6 +12,7 @@
 | REACH CLASS | TRANSNATIONAL |
 | ANOMALOUS CAPABILITY | CONTAINMENT |
 | THREAT LEVEL | 3 |
+| THREAT SCALE IN USE | GOI Threat Level 0-5 |
 | SECRECY RISK | VEILED |
 | A.C.T POSTURE | COOPERATED / HELP / MONITOR / APPROPRIATE |
 | KNOWN LEADERSHIP | Ward Governors, Lock Physicians, Quiet Engineers, Patient Advocates, and custody chaplains |

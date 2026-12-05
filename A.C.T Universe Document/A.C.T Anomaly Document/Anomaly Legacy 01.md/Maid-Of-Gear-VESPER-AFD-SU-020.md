@@ -19,6 +19,7 @@ CLEARANCE REQUIRED: Level 4
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -327,5 +328,15 @@ an active command state.
 NOTE 004:
 When asked why her defensive mode did not activate during recovery, AFD-SU-020
 replied: "You were scared. Not hunting."
+
+## FILE METADATA
+
+FILE CREATED: 14/06/2026
+FILE LAST UPDATED: 14/06/2026
+FILE AUTHOR: Subject Care Division / Future Technology Assessment Desk
+REVIEWED BY: Temporal Displacement Review / Anomalous Machinery Review
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-020
 
 END OF FILE

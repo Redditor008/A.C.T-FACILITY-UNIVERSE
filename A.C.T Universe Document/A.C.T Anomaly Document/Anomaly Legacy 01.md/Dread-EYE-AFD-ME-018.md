@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 3
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INTANGIBLE
+BOX CLASS: Non-Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -202,5 +203,15 @@ while formatting a presentation.
 NOTE 002:
 One affected subject described the exposure as: "It was not looking at me. It
 was looking past me, and then I understood why it was scared."
+
+## FILE METADATA
+
+FILE CREATED: 02/02/2017
+FILE LAST UPDATED: 02/02/2017
+FILE AUTHOR: Memetic Hazard Review / Archiver Division
+REVIEWED BY: Memetic Hazard Review / Central Archive Administration
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-ME-018
 
 END OF FILE

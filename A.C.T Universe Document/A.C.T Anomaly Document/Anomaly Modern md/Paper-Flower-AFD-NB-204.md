@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 2
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: INERT
+BOX CLASS: Medium Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -174,5 +175,15 @@ approved for the next bloom cycle.
 During the bloom of 2021, the rainbow colors matched the specific
 favorite colors of the handler on duty. Investigation into whether the
 flower possesses low-level telepathic empathy is ongoing.
+
+## FILE METADATA
+
+FILE CREATED: 25/06/2019
+FILE LAST UPDATED: 25/06/2019
+FILE AUTHOR: Biological Containment Division / Botanical Desk
+REVIEWED BY: Verde Null Command / Subject Care Division
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-NB-204
 
 END OF FILE

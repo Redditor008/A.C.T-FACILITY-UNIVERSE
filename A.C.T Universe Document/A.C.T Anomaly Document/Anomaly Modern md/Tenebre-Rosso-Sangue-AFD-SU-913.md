@@ -18,6 +18,7 @@ CLEARANCE REQUIRED: Level 4
 ## CLASSIFICATION
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Large Box
 
 FRACTURE INDEX —
 CONTAINMENT: NONE
@@ -163,5 +164,15 @@ NOTE 002:
 During the "Coin Test" of 2024, the subject demonstrated the ability
 to strike a tossed currency-disk in mid-air to redirect the kinetic
 energy of a laser. Testing was suspended for safety.
+
+## FILE METADATA
+
+FILE CREATED: 18/11/2022
+FILE LAST UPDATED: 18/11/2022
+FILE AUTHOR: Subject Containment Division
+REVIEWED BY: Combat-Anomaly Review / O5 Oversight
+FILE STATUS: Active
+
+DESIGNATION HISTORY: AFD-SU-913
 
 END OF FILE
