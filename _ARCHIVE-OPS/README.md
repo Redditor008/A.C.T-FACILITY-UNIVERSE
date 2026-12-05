@@ -13,3 +13,28 @@ the gate audit, the paragraph re-flow and the batch bootstrap. [PATCH SAVER/](PA
 
 Anything a report quotes must be measurable by [corpus_numbers.py](tools/corpus_numbers.py). A figure that script
 cannot produce is not a figure the archive may state.
+
+## Working practice: push at the end of every pass
+
+The owner's standing instruction: **push, do not wait.** A pass ends with its work committed and pushed, not
+held in the worktree for a later session and not left for someone else to ask about. Work that has not been
+pushed is work that can be lost, and the loss is invisible until somebody reads the remote.
+
+Two rules go with it.
+
+**Sync before you start.** The clone drifts from its own branch. The branch may carry no upstream at all, in
+which case `git status -sb` shows nothing about how far behind it is and `git rev-list HEAD..@{u}` fails. Ask
+the remote directly instead:
+
+```
+git fetch origin <branch>
+git rev-parse HEAD origin/<branch>
+```
+
+If the two differ, the local clone is behind. `git reset --mixed origin/<branch>` moves the branch pointer and
+the index and leaves the worktree byte-identical, which is the safe way to catch up — verify that by hashing
+the worktree before and after, not by assuming it.
+
+**Push only to the session branch, and only after the gates pass.** `ci_check.py` reads 46 defect keys and
+`gate_audit.py` reads 47 gates. A branch tip that reads zero on both is the thing worth pushing. A pass that
+leaves them failing should be fixed before it is pushed, not after.
