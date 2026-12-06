@@ -8,7 +8,7 @@ Working tools for the A.C.T archive. Not fiction, not canon.
 | [build_tech_crosswalk.py](build_tech_crosswalk.py) | Builds the technology index crosswalk: every record block in both technology READMEs carries a link to both editions |
 | [build_master_index_crosswalk.py](build_master_index_crosswalk.py) | Builds the Master Index 50 crosswalk: every entry carries a link to both editions in both files |
 | [validate_crosswalk_links.py](validate_crosswalk_links.py) | Resolves every link in the five crosswalked index files against the working tree |
-| [measure_review_findings.py](measure_review_findings.py) | Measures all 68 findings of Review 1, Review 2, Review 3, the 2026-12-06 proofreading preview and the 2026-12-06 fresh review of `42a8054` against the working tree, one line per finding, with a fixed set of statuses |
+| [measure_review_findings.py](measure_review_findings.py) | Measures all 70 findings of Review 1, Review 2, Review 3, the 2026-12-06 proofreading preview, the 2026-12-06 fresh review of `42a8054` and the 2026-12-07 site and floor review against the working tree, one line per finding, with a fixed set of statuses |
 | [normalize_list_markers.py](normalize_list_markers.py) | Gives every list one marker, so a list that opened with a hyphen bullet and continued with em dashes renders as a list. Reports with `--check`, repairs with `--fix` |
 | [adjudicate_markers.py](adjudicate_markers.py) | Checks the marker sweep against the repository's own history: every converted line is looked up by its text in the tree of the session base commit, and the verdict says whether the sweep restored the author's marker or whether the line has to be read by hand |
 

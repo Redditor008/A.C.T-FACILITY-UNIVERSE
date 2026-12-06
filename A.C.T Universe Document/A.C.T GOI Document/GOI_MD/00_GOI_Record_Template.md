@@ -25,7 +25,7 @@
 | ANOMALY CROSS-REFERENCE | [RESTRICTED LIST / NONE CONFIRMED / SEE CASE CHAINS] |
 | CURRENT STATUS | [ACTIVE / DORMANT / FRAGMENTED / CONTAINED / UNKNOWN / OTHER] |
 | PRIMARY FILE AUTHORITY | [DIVISION / DESK / CENTRAL ARCHIVE] |
-| SITE JURISDICTION | [PRIMARY SITE, SUB-SITE, OR CENTRAL REVIEW] |
+| SITE JURISDICTION | [PARENT SITE, SUB-SITE, OR CENTRAL REVIEW] |
 | CLEARANCE REQUIRED | [LEVEL AND DISTRIBUTION LIMIT] |
 
 | REGISTRY FIELD | CURRENT VALUE |
@@ -133,7 +133,7 @@ shared interest, or source of conflict.]
 
 ### Responsible Jurisdiction
 
-[Name the primary SITE, SUB-SITE, or Central review body. Explain why the jurisdiction follows established Site
+[Name the parent SITE, SUB-SITE, or Central review body. Explain why the jurisdiction follows established Site
 doctrine and include cross-site roles where required.]
 
 ### Posture Implementation

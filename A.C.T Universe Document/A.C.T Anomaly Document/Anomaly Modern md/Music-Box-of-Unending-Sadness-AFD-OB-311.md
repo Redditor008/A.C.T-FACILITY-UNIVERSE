@@ -117,7 +117,7 @@ effect can trigger deep depressive episodes in susceptible minds.
 acoustic-dampening band during transport.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Memetic and Audio Archive
+SITE TYPE: Regional Site / Memetic and Audio Archive
 JURISDICTIONAL
 AUTHORITY: Kurokawa Site Command / Memetic Hazard Desk
 CONTAINING DIVISION: Object Containment Division

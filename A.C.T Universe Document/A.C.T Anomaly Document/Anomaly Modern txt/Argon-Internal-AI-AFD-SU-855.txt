@@ -147,7 +147,7 @@ AFD-SU-855 is housed in an air-gapped "Social Sandbox" at Site-03.
    hand using non-anomalous spare parts from the archival supply.
 
 CONTAINMENT SITE:        ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE:               Primary Site / Memetic and Artificial Sentience
+SITE TYPE:               Regional Site / Memetic and Artificial Sentience
 JURISDICTIONAL
 AUTHORITY:               Kurokawa Command / Artificial Cognition Desk
 CONTAINING DIVISION:     Subject Care Division

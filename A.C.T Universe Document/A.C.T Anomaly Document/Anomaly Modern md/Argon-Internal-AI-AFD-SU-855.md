@@ -137,7 +137,7 @@ new hardware. Maintenance of the 2006 laptop must be performed by
 hand using non-anomalous spare parts from the archival supply.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Memetic and Artificial Sentience
+SITE TYPE: Regional Site / Memetic and Artificial Sentience
 JURISDICTIONAL
 AUTHORITY: Kurokawa Command / Artificial Cognition Desk
 CONTAINING DIVISION: Subject Care Division

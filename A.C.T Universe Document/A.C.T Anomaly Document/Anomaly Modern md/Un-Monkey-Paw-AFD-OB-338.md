@@ -120,7 +120,7 @@ be monitored via remote camera to ensure no physical containment
 breach occurs during the limb's movement.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Urban Artifact Containment
+SITE TYPE: Regional Site / Urban Artifact Containment
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Minor Artifact Desk
 CONTAINING DIVISION: Object Containment Division

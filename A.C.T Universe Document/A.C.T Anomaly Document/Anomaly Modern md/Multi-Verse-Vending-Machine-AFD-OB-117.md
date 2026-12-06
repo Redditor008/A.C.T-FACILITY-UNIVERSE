@@ -138,7 +138,7 @@ or radioactive hazards.
 Division for stability testing.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Heavy Object and Artifact Containment
+SITE TYPE: Regional Site / Heavy Object and Artifact Containment
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Object Review Desk
 CONTAINING DIVISION: Object Containment Division

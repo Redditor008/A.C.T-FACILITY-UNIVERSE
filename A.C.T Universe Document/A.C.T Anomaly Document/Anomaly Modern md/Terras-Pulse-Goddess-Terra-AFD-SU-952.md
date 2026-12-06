@@ -133,7 +133,7 @@ automatic lockdown and sedative release.
 the Site-04 Archive. Any attempt to "Complete the Translation"
 
 CONTAINMENT SITE: ACT-SITE-04-BR-C — Verde Null Bio-Reserve
-SITE TYPE: Primary Site / Biological and Flora-Fauna Enclosure
+SITE TYPE: Regional Site / Biological and Flora-Fauna Enclosure
 JURISDICTIONAL
 AUTHORITY: Verde Null Command / Narrative Hazard Desk
 CONTAINING DIVISION: Subject Care Division

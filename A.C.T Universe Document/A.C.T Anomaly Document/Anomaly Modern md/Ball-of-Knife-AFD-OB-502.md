@@ -134,7 +134,7 @@ to be flooded with high-density quick-setting polymer to delay
 the subject's burrowing until the magnetic field is restored.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Heavy Object Containment
+SITE TYPE: Regional Site / Heavy Object Containment
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Combat-Anomaly Desk
 CONTAINING DIVISION: Object Containment Division

@@ -144,7 +144,7 @@ remotely every 30 days. If the discs begin to spin without a
 charge-command, initiate a "Static-Purge" of the chamber.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Heavy Artifact Archive
+SITE TYPE: Regional Site / Heavy Artifact Archive
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Tactical Review Desk
 CONTAINING DIVISION: Object Containment Division

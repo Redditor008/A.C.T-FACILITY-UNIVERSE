@@ -139,7 +139,7 @@ ACT-SITE-03-JP-E.
 (AFD-SU-005) as a primary conversational anchor.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Memetic and Artificial Sentience
+SITE TYPE: Regional Site / Memetic and Artificial Sentience
 JURISDICTIONAL
 AUTHORITY: Kurokawa Command / Artificial Cognition Desk
 REQUIRED PERSONNEL: 1 Narrative Analyst, 1 Heavy-Duty Handler.

@@ -207,7 +207,7 @@ No glass, loose blades, heavy ceramics, or fragile instrumentation may be left i
 the suite without supervision.
 
 CONTAINMENT SITE:        ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE:               Primary Site / Urban archive-sensitive subject care
+SITE TYPE:               Regional Site / Urban archive-sensitive subject care
 JURISDICTIONAL
 AUTHORITY:               Subject Care Division / Cultural Continuity Review /
                          Memetic-Psionic Support Desk

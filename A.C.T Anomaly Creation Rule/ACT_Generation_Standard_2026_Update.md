@@ -61,13 +61,17 @@ All future anomaly files and logs must utilize the **Master Catalog of Operation
 
 ## 4. SITE & SIDE-ARCHIVE PROTOCOLS
 
-#### Primary Site Network:
+#### Parent Site Network:
 *   `Primary Facility` (Abyss Floor)
 *   `ACT-SITE-01-US-W` (Redwood Veil)
 *   `ACT-SITE-02-RU-N` (White Grave)
 *   `ACT-SITE-03-JP-E` (Kurokawa Node)
 *   `ACT-SITE-04-BR-C` (Verde Null)
 *   `ACT-SITE-05-ID-C` (Nusantara Relay)
+
+Every installation on this list is a parent SITE. Each one holds exactly one exclusive
+registry class, and the five numbered installations are Regional Sites: an anomaly held
+at one of them carries `SITE TYPE: Regional Site`.
 
 #### Side-Archive Rule:
 For anomalies that are "side stories" and not part of the main canonical anchors,

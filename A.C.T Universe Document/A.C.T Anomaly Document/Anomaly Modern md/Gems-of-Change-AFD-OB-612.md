@@ -123,7 +123,7 @@ Site-04 (Bio-Reserve) for long-term integration or continued
 Facility service under their new profile.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Heavy Artifact Archive
+SITE TYPE: Regional Site / Heavy Artifact Archive
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Bio-Hazard Desk
 CONTAINING DIVISION: Object Containment Division

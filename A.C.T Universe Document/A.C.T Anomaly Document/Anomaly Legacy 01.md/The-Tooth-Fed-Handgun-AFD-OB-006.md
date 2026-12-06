@@ -165,7 +165,7 @@ trials may be conducted only to reduce hostile aim behavior and improve safe
 handling response.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Urban artifact and weapons containment
+SITE TYPE: Regional Site / Urban artifact and weapons containment
 JURISDICTIONAL
 AUTHORITY: Object Containment Division / Biohazard Review Support
 CONTAINING DIVISION: Object Containment Division / Anomalous Weapons Review

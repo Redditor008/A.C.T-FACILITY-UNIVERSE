@@ -133,7 +133,7 @@ restricted to Vesper-Pattern Tactical AI (Item 40)
 simulations to avoid personnel fatalities.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Heavy Artifact Archive
+SITE TYPE: Regional Site / Heavy Artifact Archive
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Tactical Review Desk
 CONTAINING DIVISION: Object Containment Division

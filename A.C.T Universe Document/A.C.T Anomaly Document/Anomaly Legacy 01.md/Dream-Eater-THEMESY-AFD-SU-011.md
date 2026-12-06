@@ -176,7 +176,7 @@ conditions. Prior forced-awakening tests caused severe disorientation and three
 weeks of dream absence.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Oneiric and memetic-adjacent subject care
+SITE TYPE: Regional Site / Oneiric and memetic-adjacent subject care
 JURISDICTIONAL
 AUTHORITY: Oneiric Phenomena Review / Central Archive Administration
 CONTAINING DIVISION: Subject Care Division / Sleep-State Anomaly Desk

@@ -133,7 +133,7 @@ a state of "Fiber-Stiffness," significantly slowing the subject's
 reaction time.
 
 CONTAINMENT SITE: ACT-SITE-02-RU-N — White Grave Station
-SITE TYPE: Primary Site / Biological and Hazardous Isolation
+SITE TYPE: Regional Site / Biological and Hazardous Isolation
 JURISDICTIONAL
 AUTHORITY: White Grave Command / Bio-Subject Review
 CONTAINING DIVISION: Biological Containment Division

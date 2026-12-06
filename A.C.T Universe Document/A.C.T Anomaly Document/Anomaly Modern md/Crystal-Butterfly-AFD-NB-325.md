@@ -137,7 +137,7 @@ Molecular Leak Sensors (Item 39) to detect the presence of
 crystalline particulates.
 
 CONTAINMENT SITE: ACT-SITE-04-BR-C — Verde Null Bio-Reserve
-SITE TYPE: Primary Site / Biological and Flora-Fauna Enclosure
+SITE TYPE: Regional Site / Biological and Flora-Fauna Enclosure
 JURISDICTIONAL
 AUTHORITY: Verde Null Command / Bio-Subject Review
 CONTAINING DIVISION: Biological Containment Division

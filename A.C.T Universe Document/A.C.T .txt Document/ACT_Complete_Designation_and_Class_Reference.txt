@@ -1689,10 +1689,10 @@ PART III — SITE, SUB-SITE, AND FLOOR DESIGNATIONS
 
 III-1 Site Designation Anatomy
 
-Permanent A.C.T installations are designated under ACT-SITE-XX-##-# (primary sites) or ACT-SUB-XX-##-# (sub-sites):
+Permanent A.C.T installations are designated under ACT-SITE-XX-##-# (parent sites) or ACT-SUB-XX-##-# (sub-sites):
 
 - ACT — A.C.T Facility registration;
-- SITE / SUB — the installation class (primary site vs sub-site);
+- SITE / SUB — the installation class (site vs sub-site);
 - XX — the site number;
 - ## — the country abbreviation;
 - # — the regional area code.
@@ -1754,7 +1754,11 @@ or covert logistical continuity.
 
 Do not confuse with. Site Type is about command class; Site Type is not
 the same field as a site's codename,
-containment profile, or jurisdiction.
+containment profile, or jurisdiction. An installation holds one Site Type, and the
+classes are exclusive: a Regional Site is not a Primary Site. Where the archive writes
+"primary SITE" it means a parent installation of the SITE series, not the Primary Site
+class. The five numbered installations are parent SITES, and their Site Type is
+Regional Site.
 
 III-5 Floor Designations (F-1 to F-N)
 
@@ -1765,7 +1769,9 @@ Reading rule. F-1 is always the deepest numbered floor of an installation, not t
 first floor a visitor meets. The
 numbering is depth-first: F-2 sits above F-1, and F-N is the topmost (surface or
 transition) level. Below F-1 only the
-ABYSS access route continues.
+ABYSS access route continues, and that route belongs to the main Facility alone. A
+regional installation's F-1 is followed by its own local works — utility routing,
+geology, or monitoring infrastructure — and not by an ABYSS access route.
 
 Reading example. ACT-SITE-01-US-W-F-1 is The Hanging Vault, the deepest numbered floor of Redwood Veil;
 ACT-SITE-01-US-W-F-9 is its Surface Transition Level. A site with six floors runs F-1 (deepest) to F-6 (surface),
@@ -1785,7 +1791,7 @@ Floor dossier files carry a
 Dossier Number in the FLOOR-DOSSIER series and are named with the floor's full designation — for example
 ACT-SITE-01-US-W-F-2-The-Deep-Object-and-Memetic-Component-Vaults.
 
-Coverage rule. Floor dossiers are written for all five primary SITES and for the
+Coverage rule. Floor dossiers are written for all five numbered SITES and for the
 four SUB-SITES with numbered buried
 components (Glass Orchard Relay, Frost Hollow Depot, Silent Reed Annex, Ash Tide Watchpoint). ACT-SUB-04-BR-C, the
 Hollow Canopy Enclosure, is a concealed-perimeter installation rather than a building-dominant facility: it carries no
@@ -1793,7 +1799,7 @@ numbered floor register, and its operational architecture is documented through 
 stations rather than floor dossiers.
 
 Do not confuse with. The ABYSS. The F-series numbers only the main floors of
-an installation; the ABYSS is a deeper
+an installation; the ABYSS is the main Facility's deeper
 access route, not a numbered floor, and ABYSS records carry their own access restrictions.
 
 +--------------------------------------------------------------------------------------------------------------------+

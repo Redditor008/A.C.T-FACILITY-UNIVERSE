@@ -193,7 +193,7 @@ foam with embedded razors, aerosol sedatives, and directional ultrasonic
 saturation.
 
 CONTAINMENT SITE:        ACT-SITE-02-RU-N — White Grave Station
-SITE TYPE:               Primary Site / Cryogenic biological isolation
+SITE TYPE:               Regional Site / Cryogenic biological isolation
 JURISDICTIONAL
 AUTHORITY:               Biohazard Suppression Unit / Central Archive Administration
 CONTAINING DIVISION:     Biohazard Containment Division / Predatory Organism Desk

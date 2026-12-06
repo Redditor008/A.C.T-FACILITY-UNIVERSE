@@ -138,7 +138,7 @@ Facility Wi-Fi or external cellular networks. There is a risk the
 into the global cloud.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Memetic and Artificial Sentience
+SITE TYPE: Regional Site / Memetic and Artificial Sentience
 JURISDICTIONAL
 AUTHORITY: Kurokawa Site Command / Artificial Cognition Desk
 CONTAINING DIVISION: Subject Care Division

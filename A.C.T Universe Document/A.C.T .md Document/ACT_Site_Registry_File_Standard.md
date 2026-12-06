@@ -127,6 +127,9 @@ FILES:               [Related site files, anomaly files, GOI records,
 
 ## 4. Site Type Clarification
 
+An installation holds one Site Type, and the classes are exclusive: a Regional Site is not
+a Primary Site. The five numbered SITE installations are Regional Sites.
+
 ### Primary Site
 A major high-authority installation of broad strategic importance.
 

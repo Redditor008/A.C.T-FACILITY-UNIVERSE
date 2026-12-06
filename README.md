@@ -74,8 +74,9 @@ anomalies, ethics and mysteries.
   inheriting its cost.
 - **Sites are not interchangeable.** Each site and sub-site has regional purpose, floor
   logic, command function, containment profile and local narrative pressure.
-- **The ABYSS is below the floor system.** Floors run from `F-1` upward to surface level.
-  Below `F-1` only the ABYSS access route continues.
+- **The ABYSS is below the main Facility's floor system.** Floors run from `F-1` upward to
+  surface level. Below `F-1` only the ABYSS access route continues, and that route belongs
+  to the main Facility alone; every other installation has its own local sub-F-1 works.
 - **`[ BLANK ]` and `[BLANK]` are different things.** The spaced form is a redaction marker.
   The unspaced form is a containment class. They are never interchangeable.
 - **GOIs are not only enemies.** Groups of Interest may be governments, markets, cults,
@@ -182,9 +183,10 @@ A.C.T-FACILITY-UNIVERSE/
 - **Technology designation** is `TECH-ACT-000` or `TECH-GOI-000-0`.
 - **Site designation** is `ACT-SITE-01-US-W` or `ACT-SUB-01-US-W` style; regional codes are
   defined by the Global Site Registry.
-- **Floor canon**: `F-1` is the deepest numbered floor, running upward to surface level.
-  Below `F-1` only the ABYSS access route continues. `F-xxxx` is in-draft shorthand where
-  the precise floor is not declassified.
+- **Floor canon**: `F-1` is the deepest numbered floor of an installation, running upward to
+  surface level. Below `F-1` only the ABYSS access route continues, and that route belongs
+  to the main Facility alone; a regional installation has its own local sub-F-1 works.
+  `F-xxxx` is in-draft shorthand where the precise floor is not declassified.
 - **Where story and doctrine disagree**, `ACT MAIN STORY/05-ACT_Continuity_Policy.md` governs.
 
 ---

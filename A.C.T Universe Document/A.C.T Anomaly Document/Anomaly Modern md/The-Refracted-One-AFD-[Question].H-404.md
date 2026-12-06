@@ -122,7 +122,7 @@ indecision among staff can cause the subject to enter a
 types simultaneously.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Memetic and Causal Containment
+SITE TYPE: Regional Site / Memetic and Causal Containment
 JURISDICTIONAL
 AUTHORITY: Narrative Hazard Desk / Site-03 Command
 CONTAINING DIVISION: Subject Containment Division

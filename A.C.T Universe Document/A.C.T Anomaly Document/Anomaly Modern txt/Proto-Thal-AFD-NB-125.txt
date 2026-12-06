@@ -145,7 +145,7 @@ prevention of subject agitation.
    it is highly responsive to external stimuli.
 
 CONTAINMENT SITE:        ACT-SITE-05-ID-C — Nusantara Deep Relay
-SITE TYPE:               Primary Site / Maritime and Seismic Monitoring
+SITE TYPE:               Regional Site / Maritime and Seismic Monitoring
 JURISDICTIONAL
 AUTHORITY:               Nusantara Deep Relay Command / O5 Oversight
 CONTAINING DIVISION:     Containment Division / Maritime Observation Desk

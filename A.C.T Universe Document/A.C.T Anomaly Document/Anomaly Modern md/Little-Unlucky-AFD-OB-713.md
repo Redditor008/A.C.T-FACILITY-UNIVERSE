@@ -124,7 +124,7 @@ Excessive rolling increases the frequency of the "Singularity 1"
 result and increases the volume of the telepathic whispers.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Urban Artifact Containment
+SITE TYPE: Regional Site / Urban Artifact Containment
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Minor Artifact Desk
 CONTAINING DIVISION: Object Containment Division

@@ -138,7 +138,7 @@ AFD-OB-801-A without a Level 4 research authorization and full
 mechanical-restraint protocols.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Heavy Artifact Containment
+SITE TYPE: Regional Site / Heavy Artifact Containment
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Memetic Hazard Desk
 CONTAINING DIVISION: Object Containment Division

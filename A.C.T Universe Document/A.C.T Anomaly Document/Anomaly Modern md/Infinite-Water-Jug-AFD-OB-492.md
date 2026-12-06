@@ -121,7 +121,7 @@ staff or for the maintenance of high-value botanical anomalies
 (e.g., NEMNOLIA).
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Artifact Archive
+SITE TYPE: Regional Site / Artifact Archive
 JURISDICTIONAL
 AUTHORITY: Redwood Veil Command / Minor Artifact Desk
 CONTAINING DIVISION: Object Containment Division

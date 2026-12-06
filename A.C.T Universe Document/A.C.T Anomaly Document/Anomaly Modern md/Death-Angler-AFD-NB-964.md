@@ -127,7 +127,7 @@ During feeding, the room must be flooded with Banalist White-Noise
 (Item 24) to dampen the acoustic impact of the hunt-screech.
 
 CONTAINMENT SITE: ACT-SITE-05-ID-C — Nusantara Deep Relay
-SITE TYPE: Primary Site / Maritime and Abyssal Containment
+SITE TYPE: Regional Site / Maritime and Abyssal Containment
 JURISDICTIONAL
 AUTHORITY: Nusantara Site Command / Bio-Subject Review
 CONTAINING DIVISION: Containment Division / Maritime Observation Desk

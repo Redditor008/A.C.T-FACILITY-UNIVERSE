@@ -153,7 +153,9 @@ a **narrower institutional shape**.
 ---
 
 ## 6. Site Categories
-A.C.T recognizes multiple installation classes.
+A.C.T recognizes multiple installation classes. An installation holds one class, and the
+classes are exclusive: a Regional Site is not a Primary Site. The five numbered SITE
+installations are Regional Sites.
 
 ### 6.1 Primary Site
 A major central installation with broad authority, heavy divisional presence, and long-term strategic significance.

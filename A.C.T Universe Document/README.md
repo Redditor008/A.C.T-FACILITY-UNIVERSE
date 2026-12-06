@@ -41,7 +41,8 @@ ending in `_TXT` or `.txt` hold the plain-text mirrors.
 ## The floors
 
 Floor designations run from `F-1` upward to surface level. Below `F-1` there is no numbered
-floor — only the ABYSS access route.
+floor. At the main Facility that is where the ABYSS access route continues; a regional
+installation has its own local works beneath its F-1 instead.
 
 ## Where the backstage work lives
 

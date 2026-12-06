@@ -157,7 +157,7 @@ air supply. Suits must be thoroughly dry-cleaned before exiting the
 dimension to ensure no Blue Dirt residue remains.
 
 CONTAINMENT SITE: ACT-SITE-02-RU-N — White Grave Station
-SITE TYPE: Primary Site / Biological Isolation and Hazardous Containment
+SITE TYPE: Regional Site / Biological Isolation and Hazardous Containment
 JURISDICTIONAL
 AUTHORITY: White Grave Command / Dimensional Review Desk
 CONTAINING DIVISION: Containment Division / Exploration Division

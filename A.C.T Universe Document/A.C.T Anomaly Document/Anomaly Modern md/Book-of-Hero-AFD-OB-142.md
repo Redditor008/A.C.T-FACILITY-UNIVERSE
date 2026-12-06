@@ -115,7 +115,7 @@ stories as part of "Narrative Resilience" training, provided
 they report any recurring patterns involving A.C.T personnel.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Memetic and Informational Containment
+SITE TYPE: Regional Site / Memetic and Informational Containment
 JURISDICTIONAL
 AUTHORITY: Kurokawa Site Command / Archiver Division
 CONTAINING DIVISION: Archiver Division

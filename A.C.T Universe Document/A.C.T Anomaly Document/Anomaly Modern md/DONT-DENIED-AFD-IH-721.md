@@ -117,7 +117,7 @@ inventory, staff are encouraged to use tactile-only methods or
 Chrono-Stuttered Visors (Item 09) to avoid direct imprinting.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Info-Hazard and Memetic Storage
+SITE TYPE: Regional Site / Info-Hazard and Memetic Storage
 JURISDICTIONAL
 AUTHORITY: Kurokawa Command / Info-Hazard Desk
 CONTAINING DIVISION: Archiver Division

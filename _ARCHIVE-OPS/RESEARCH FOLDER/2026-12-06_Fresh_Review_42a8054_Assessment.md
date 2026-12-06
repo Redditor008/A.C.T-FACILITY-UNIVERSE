@@ -157,6 +157,11 @@ The four-review matrix in the Review 4 assessment becomes a five-review matrix. 
 | Stale | 0 | 1 | 0 | **1** |
 | **Total** | **48** | **15** | **5** | **68** |
 
+*Extended 2026-12-07.* The site and floor review of `1895c3b` adds a sixth review and two findings, both fixed, so
+the instrument now carries **70 findings across six reviews: 49 fixed, 16 open, 2 partial, 2 false, 1 stale**. The
+Review 4 assessment holds the extended matrix in place and its section 5.6 carries the two findings, so there is one
+authoritative matrix and not two. Its assessment is `2026-12-07_Site_and_Floor_Review_Assessment.md`.
+
 R5-05 was the one new open finding, and it has since been closed on the repository's own history; the Review 4
 assessment carries the repair in section 5.5. Every other change in this pass moved a finding from open to fixed, or
 corrected a figure that was quoted rather than measured.
@@ -193,7 +198,7 @@ which is the point.
 
 | Instrument | What it reads now |
 |---|---|
-| `measure_review_findings.py` | 68 findings measured: 47 fixed, 16 open, 2 partial, 2 false, 1 stale |
+| `measure_review_findings.py` | 70 findings measured: 49 fixed, 16 open, 2 partial, 2 false, 1 stale |
 | `ci_check.py` | 49 defect keys checked, all zero |
 | `gate_audit.py` | 50 gates tested, 50 fired, 0 blind |
 | `corpus_numbers.py` | `MIXED_LIST_MARKERS` 0, `STORY_INDEX_WORD_COUNTS` 0, `STORY_INDEX_LINKS` 0 |

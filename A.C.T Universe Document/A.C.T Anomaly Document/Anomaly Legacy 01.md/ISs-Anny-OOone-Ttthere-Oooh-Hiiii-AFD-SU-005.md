@@ -176,7 +176,7 @@ advanced synthetic nervous-system replication, or human mortality literature
 must be logged and redirected to approved educational material.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Artificial cognition and archive-sensitive
+SITE TYPE: Regional Site / Artificial cognition and archive-sensitive
 subject containment
 JURISDICTIONAL
 AUTHORITY: Artificial Cognition Review / Central Archive Administration

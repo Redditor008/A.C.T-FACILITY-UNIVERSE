@@ -133,7 +133,7 @@ Personnel should not ask affected subjects what they think is watching them
 until after panic response has declined.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Memetic and informational containment
+SITE TYPE: Regional Site / Memetic and informational containment
 JURISDICTIONAL
 AUTHORITY: Memetic Hazard Review / Central Archive Administration
 CONTAINING DIVISION: Memetic Hazard Review / Archiver Division

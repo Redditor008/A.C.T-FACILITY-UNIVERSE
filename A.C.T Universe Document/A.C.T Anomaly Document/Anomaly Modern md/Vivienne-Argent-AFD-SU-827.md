@@ -142,7 +142,7 @@ positively to respectful curiosity regarding her "skills" and
 tail with high precision for balance and reach.
 
 CONTAINMENT SITE: ACT-SITE-04-BR-C — Verde Null Bio-Reserve
-SITE TYPE: Primary Site / Biological Enclosure
+SITE TYPE: Regional Site / Biological Enclosure
 JURISDICTIONAL
 AUTHORITY: Verde Null Command / Subject Care Desk
 CONTAINING DIVISION: Subject Care Division

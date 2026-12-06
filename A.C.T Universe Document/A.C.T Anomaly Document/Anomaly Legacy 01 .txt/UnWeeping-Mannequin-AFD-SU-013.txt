@@ -184,7 +184,7 @@ at the subject while attempting intervention. Barriers and door closure are
 preferred over physical restraint.
 
 CONTAINMENT SITE:        ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE:               Primary Site / Low-to-mid threat humanoid object
+SITE TYPE:               Regional Site / Low-to-mid threat humanoid object
                          containment
 JURISDICTIONAL
 AUTHORITY:               Humanoid Subject Review / Central Archive Administration

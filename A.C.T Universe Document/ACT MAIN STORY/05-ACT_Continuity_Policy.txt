@@ -144,8 +144,8 @@ Floor Dossier collection, plain-text reading copies
 
 Site and floor canon governs local purpose, command role, containment profile, jurisdiction, and internal geography.
 Floor designations run from F-1 upward to surface level. Below F-1 only the ABYSS
-route continues unless later
-doctrine explicitly says otherwise.
+route continues at the main Facility; every other installation has its own local
+sub-F-1 works, unless later doctrine explicitly says otherwise.
 
 2.6 GOI Canon
 

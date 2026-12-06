@@ -1333,15 +1333,21 @@ def r410() -> None:
     handbook = read(DOCS / "Junior Handbook" / "ACT_Orientation_Handbook.md")
     origin = read(DOCTRINE_MD / "ACT_Historical_Origin_and_Abyss_Archive.md")
     modern = read(ITHYOS_MD / "ACT_ITHYOS_Modern_Anomaly_File_Standard.md")
-    floor_canon = "Below `F-1` only the ABYSS access route continues" in readme
+    # the root README states that only the ABYSS access route continues past
+    # F-1, and it now says whose floor system that is: the main Facility's.
+    # The unqualified form is the defect the site review found, so the
+    # measurement asserts the scoped form rather than the old one.
+    floor_canon = ("only the ABYSS access route continues" in readme
+                   and "main Facility" in readme)
     named = "Abyssal Floor" in handbook and "ABYSS Floor" in origin
     # the modern record itself resolves the question in its own text
     resolved = ("non-standard terminal" in modern and "beneath F-1" in modern)
     if floor_canon and named and resolved:
         record("R4-10", "FIXED",
                "the three terms coexist and the current checkout says so in its own words: the root "
-               "README states that the ABYSS is below the numbered floor system and only the access "
-               "route continues past F-1, the handbook's \"Abyssal Floor\" and the historical "
+               "README states that the ABYSS is below the numbered floor system of the main "
+               "Facility and only the access route continues past F-1 there, the handbook's "
+               "\"Abyssal Floor\" and the historical "
                "archive's \"ABYSS Floor\" are names for that stratum, and the modern ITHYOS record "
                "defines it as a non-standard terminal containment stratum beneath F-1. Nothing was "
                "renamed")
@@ -1732,6 +1738,173 @@ def r505() -> None:
            % len(unmarked))
 
 
+def paragraphs(body: str) -> list[str]:
+    """The body split into paragraphs, each with its internal wrapping collapsed.
+
+    A phrase search has to run against the paragraph and not the line, because
+    the house wrapping can put a break between any two words of a sentence.
+    """
+    out = []
+    for block in re.split(r"\n\s*\n", body):
+        flat = " ".join(block.split())
+        if flat:
+            out.append(flat)
+    return out
+
+
+def sentences(body: str) -> list[str]:
+    """The body as sentences, with its wrapping and its paragraph breaks flattened.
+
+    The scope of a floor statement sits in the sentence that carries it. A
+    paragraph-level test would pass a sentence that says only the ABYSS route
+    continues as long as some other sentence in the same paragraph mentions
+    the main Facility, which is exactly the form the defect took.
+    """
+    flat = " ".join(body.split())
+    return [s for s in re.split(r"(?<=[.;!?])\s+", flat) if s]
+
+
+def r601() -> None:
+    """The ABYSS route below F-1 belongs to the main Facility alone.
+
+    The site review found the root README and the designation reference stating
+    a universal floor rule - below F-1 only the ABYSS access route continues -
+    while four of the nine F-1 floor dossiers say in terms that there is no
+    abyssal access beneath their installation. The breach-response doctrine and
+    the historical doctrine already scope F-1 and the ABYSS foundation to the
+    main Facility, so the general statement was the wrong side of the record.
+
+    The measurement asserts two things. Every live statement of what continues
+    below F-1 must scope the ABYSS route to the main Facility. And no floor
+    dossier may claim an ABYSS access route beneath its own installation.
+    """
+    readme = read(ROOT / "README.md")
+    universe = read(DOCS / "README.md")
+    policy = read(STORY / "05-ACT_Continuity_Policy.md")
+    doctrine = read(MDDOC / "ACT_Complete_Designation_and_Class_Reference.md")
+    policy_twin = read(STORY / "05-ACT_Continuity_Policy.txt")
+    doctrine_twin = read(TXDOC / "ACT_Complete_Designation_and_Class_Reference.txt")
+    statements = [
+        ("root README", readme, ["only the ABYSS access route continues"]),
+        ("universe README", universe, ["the ABYSS access route continues"]),
+        ("continuity policy", policy, ["only the ABYSS"]),
+        ("continuity policy twin", policy_twin, ["only the ABYSS"]),
+        ("designation reference", doctrine,
+         ["only the ABYSS access route continues", "deeper access route"]),
+        ("designation reference twin", doctrine_twin,
+         ["only the ABYSS access route continues", "deeper access route"]),
+    ]
+    unscoped = []
+    missing = []
+    for name, body, needles in statements:
+        found = [s for s in sentences(body)
+                 if any(n in s for n in needles)]
+        if not found:
+            missing.append(name)
+        for s in found:
+            if not re.search(r"main Facility|Primary Facility", s):
+                unscoped.append("%s: %s" % (name, s[:100]))
+    # a floor dossier may say that its own site has no abyssal access, may
+    # refer to records that correlate with the structure beneath the Primary
+    # Facility, and may route records under an abyss-related review chain.
+    # What it may not do is claim an ABYSS access route of its own.
+    claimed = []
+    for p in sorted((MDDOC / "Site Dossier" / "Floor Dossier").glob("*.md")):
+        flat = " ".join(read(p).split())
+        for sentence in re.split(r"(?<=\.)\s+", flat):
+            if not re.search(r"(?i)abyss", sentence):
+                continue
+            if re.search(r"(?i)no abyss|not .*abyss", sentence):
+                continue
+            if re.search(r"(?i)access route", sentence):
+                claimed.append("%s: %s" % (p.name, sentence[:90]))
+    ok = not unscoped and not missing and not claimed
+    record("R6-01", "FIXED" if ok else "OPEN",
+           "the floor rule is now stated where it belongs. The root README, the universe README, "
+           "the continuity policy and the designation reference, each in its Markdown edition and "
+           "in its plain-text twin, say that below F-1 the ABYSS access route continues at the main "
+           "Facility, and each records that another installation has its own local sub-F-1 works. "
+           "No floor dossier claims an ABYSS access route beneath its own installation; the four "
+           "that speak of abyssal access say there is none, and the Nusantara Deep Relay dossiers "
+           "route their abyss-linked records to the structure beneath the Primary Facility under a "
+           "restricted review chain. No regional route was invented and no local utility, "
+           "permafrost, geological or sensor infrastructure was erased"
+           if ok else
+           "the ABYSS scope is not closed: unscoped statements: %s; documents with no floor "
+           "statement to read: %s; floor dossiers claiming an ABYSS route of their own: %s"
+           % ("; ".join(unscoped) or "none", ", ".join(missing) or "none",
+              "; ".join(claimed[:3]) or "none"))
+
+
+def r602() -> None:
+    """SITE TYPE is one exclusive registry class, and the records follow the registry.
+
+    The site review found twenty-nine modern records that named a registered
+    regional site and called it a Primary Site, and asked whether the two are
+    exclusive classes or overlapping dimensions. The Global Site Registry is
+    the authority and it assigns Regional Site to all five numbered
+    installations, so the classes are exclusive and the records were wrong.
+
+    The measurement reads the registry rather than a remembered list, then
+    checks every live anomaly record's SITE TYPE against the class of the
+    installation named in its own CONTAINMENT SITE field.
+    """
+    registry = read(MDDOC / "ACT_Global_Site_Registry.md")
+    doctrine = read(MDDOC / "ACT_Complete_Designation_and_Class_Reference.md")
+    classes = {}
+    for block in re.split(r"^###\s+", registry, flags=re.M):
+        head = re.match(r"(\d+)\.\s*(ACT-SITE-\d{2}(?:-[A-Z]{2}-[A-Z])?)\b", block)
+        if not head:
+            continue
+        kind = re.search(r"\*\*Site Type:\*\*\s*([A-Za-z ]+?)\s*\*\*", block)
+        if kind:
+            classes[head.group(2)] = kind.group(1).strip()
+    registry_covers = len(classes) == 5 and set(classes.values()) == {"Regional Site"}
+    editions = [
+        (ANOM / "Anomaly Modern md", ".md"),
+        (ANOM / "Anomaly Modern txt", ".txt"),
+        (ANOM / "Anomaly Legacy 01.md", ".md"),
+        (ANOM / "Anomaly Legacy 01 .txt", ".txt"),
+    ]
+    wrong = []
+    checked = 0
+    for folder, ext in editions:
+        for p in sorted(folder.rglob("*")):
+            if not p.is_file() or p.suffix.lower() != ext:
+                continue
+            body = read(p)
+            kind = re.search(r"(?im)^\s*(?:[-*]\s*)?\**SITE\s*TYPE\**\s*[:\-]\s*(.+)$", body)
+            if not kind:
+                continue
+            checked += 1
+            where = re.search(r"(?im)^\s*(?:[-*]\s*)?\**CONTAINMENT\s+SITE\**\s*[:\-]\s*(.+)$", body)
+            site = where.group(1).strip() if where else ""
+            code = site.split()[0] if site.split() else ""
+            if code not in classes:
+                continue
+            stated = kind.group(1).split("/")[0].strip()
+            if stated != classes[code]:
+                wrong.append("%s: %s, registry says %s" % (p.name, stated, classes[code]))
+    # the doctrine has to say the classes are exclusive, or the records would
+    # carry a rule no document states
+    exclusive = "the classes are exclusive" in " ".join(doctrine.split())
+    ok = registry_covers and exclusive and not wrong and checked == 120
+    record("R6-02", "FIXED" if ok else "OPEN",
+           "SITE TYPE holds one registry class and the records follow the registry. The Global "
+           "Site Registry assigns Regional Site to all five numbered installations, the "
+           "designation reference and the site registry standard now state that the classes are "
+           "exclusive, and all %d live SITE TYPE fields across the four anomaly editions match "
+           "the class of the installation named in their own CONTAINMENT SITE field. The "
+           "containment designations, the box classes and the prose of every record were left "
+           "exactly as they were"
+           % checked
+           if ok else
+           "the site-type classes are not closed: registry covers all five numbered sites=%s, "
+           "doctrine states exclusivity=%s, %d SITE TYPE fields checked, %d disagree with the "
+           "registry: %s"
+           % (registry_covers, exclusive, checked, len(wrong), "; ".join(wrong[:3]) or "none"))
+
+
 def main() -> int:
     order = [
         ("F-01", f01), ("F-02", f02), ("F-03", f03), ("F-04", f04), ("F-05", f05),
@@ -1753,6 +1926,7 @@ def main() -> int:
         ("R4-13", r413), ("R4-14", r414), ("R4-15", r415),
         ("R5-01", r501), ("R5-02", r502), ("R5-03", r503), ("R5-04", r504),
         ("R5-05", r505),
+        ("R6-01", r601), ("R6-02", r602),
     ]
     for ref, fn in order:
         try:

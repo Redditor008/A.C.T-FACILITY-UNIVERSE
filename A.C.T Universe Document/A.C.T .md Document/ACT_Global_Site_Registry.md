@@ -179,7 +179,7 @@ in the `SITE-DOSSIER` /
 `SUB-SITE-DOSSIER` series.
 
 #### Floor Dossier Reference
-Individual full dossiers for each numbered floor of the primary SITES and SUB-SITES —
+Individual full dossiers for each numbered floor of the numbered SITES and SUB-SITES —
 preserving the complete
 operational, architectural, systems, security, holdings, personnel, and incident
 record of every level, from the deepest numbered floor (F-1) to the surface-adjacent
@@ -190,7 +190,7 @@ floor (F-N) — are maintained as separate Floor Dossier files under:
 
 Each floor dossier follows the ACT Floor Record Standard and carries its own Dossier
 Number in the `FLOOR-DOSSIER`
-series. Floor dossiers are written for all five primary SITES and for the four
+series. Floor dossiers are written for all five numbered SITES and for the four
 SUB-SITES with numbered buried
 components (Glass Orchard Relay, Frost Hollow Depot, Silent Reed Annex, and Ash Tide Watchpoint). **ACT-SUB-04-BR-C,
 the Hollow Canopy Enclosure**, is a concealed-perimeter installation rather than a building-dominant facility: it

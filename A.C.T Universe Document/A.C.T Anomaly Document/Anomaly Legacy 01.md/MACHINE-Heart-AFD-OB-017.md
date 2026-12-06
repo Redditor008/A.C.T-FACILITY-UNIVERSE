@@ -208,7 +208,7 @@ arms may attempt Heart-Signal separation or slot occlusion after the anomaly is
 pinned by magnetic floor braces and overhead cable restraints.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Heavy object and anomalous machinery
+SITE TYPE: Regional Site / Heavy object and anomalous machinery
 containment
 JURISDICTIONAL
 AUTHORITY: Anomalous Machinery Review / Central Archive Administration

@@ -132,7 +132,7 @@ authorized. Damage to the "Origami" structure may result in
 permanent biological death of the subject.
 
 CONTAINMENT SITE: ACT-SITE-04-BR-C — Verde Null Bio-Reserve
-SITE TYPE: Primary Site / Biological and Flora-Fauna Enclosure
+SITE TYPE: Regional Site / Biological and Flora-Fauna Enclosure
 JURISDICTIONAL
 AUTHORITY: Verde Null Command / Subject Care Division
 CONTAINING DIVISION: Biological Containment Division / Botanical Desk

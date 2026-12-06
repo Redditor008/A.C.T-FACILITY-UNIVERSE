@@ -9,10 +9,11 @@ defect than it describes, and it missed two real defects that the same files con
 questions are left for the owner, because each of them would change canon hierarchy, archive drift, title authority or
 in-world voice.
 
-**The measurement:** **68 findings** across all five reviews — **47 fixed, 16 open, 2 partial, 2 false, 1 stale**. The
+**The measurement:** **70 findings** across all six reviews — **49 fixed, 16 open, 2 partial, 2 false, 1 stale**. The
 first 48 are Reviews 1, 2 and 3 and they did not move: 31 fixed, 13 open, 2 partial, 2 false. Review 4 adds 15
 findings: 11 fixed, 3 open, 1 stale. The fresh review of `42a8054` adds 5: 5 fixed, 0 open. Its assessment is
-`2026-12-06_Fresh_Review_42a8054_Assessment.md`.
+`2026-12-06_Fresh_Review_42a8054_Assessment.md`. The site and floor review of `1895c3b` adds 2: 2 fixed, 0 open. Its
+assessment is `2026-12-07_Site_and_Floor_Review_Assessment.md`.
 
 **Two of the five questions this memo originally put to the owner were not questions.** The corpus answered both, and
 the answers were sitting in files the preview never opened. That is recorded in section 2.7 rather than quietly
@@ -280,14 +281,14 @@ read the README. Section 2.7 records the correction.
 
 ### 5.1 The shape of it
 
-| Status | Reviews 1–3 | Review 4 | Fresh review | Total |
-|---|---|---|---|---|
-| Fixed | 31 | 11 | 5 | **47** |
-| Open | 13 | 3 | 0 | **16** |
-| Partial | 2 | 0 | 0 | **2** |
-| False | 2 | 0 | 0 | **2** |
-| Stale | 0 | 1 | 0 | **1** |
-| **Total** | **48** | **15** | **5** | **68** |
+| Status | Reviews 1–3 | Review 4 | Fresh review | Site review | Total |
+|---|---|---|---|---|---|
+| Fixed | 31 | 11 | 5 | 2 | **49** |
+| Open | 13 | 3 | 0 | 0 | **16** |
+| Partial | 2 | 0 | 0 | 0 | **2** |
+| False | 2 | 0 | 0 | 0 | **2** |
+| Stale | 0 | 1 | 0 | 0 | **1** |
+| **Total** | **48** | **15** | **5** | **2** | **70** |
 
 ### 5.2 Every open finding, and what each one would take
 
@@ -417,13 +418,62 @@ them, but it also finds headings that were once bullets, so the count is not a d
 finishing touch to this one: it is a separate pass with its own evidence, and the instances that were named here are
 the instances that were read.
 
+### 5.6 The site and floor review of `1895c3b` (R6-01, R6-02)
+
+A sixth review came in against `1895c3b`. It was a bounded pass over the five regional sites, the four numbered
+sub-sites, the 46 Markdown floor dossiers and the anomaly-to-site connections, and it reported two findings: a
+universal floor rule that contradicted the regional floor dossiers, and a repeated site-type label in the anomaly
+metadata. It was report-only and it stopped short of changing anything. Its assessment is
+`2026-12-07_Site_and_Floor_Review_Assessment.md`.
+
+**R6-01 — the ABYSS rule below F-1 belongs to the main Facility, and it now says so.** The root README and the
+designation reference stated that below `F-1` only the ABYSS access route continues, with no site-specific exception,
+while four of the nine F-1 floor dossiers say in terms that there is no abyssal access beneath their installation and
+describe permafrost, utility routing, island geology or deep-earth sensor arrays instead. The controlling doctrine
+had already settled the scope. The breach-response rule in the Anomaly Classification Manual defines F-1 as the
+deepest numbered floor of the main Facility, and the historical doctrine places the ABYSS foundation below the main
+Facility. The general statement was the wrong side of the record, and the review was right to refuse to decide the
+question from the dossiers alone.
+
+Four live statements were narrowed to the main Facility, each in its Markdown edition and in its plain-text twin: the
+root README, the universe README, the continuity policy and the designation reference. Each now says that below F-1
+the ABYSS access route continues at the main Facility, and that another installation has its own local sub-F-1 works.
+Nothing was added to the regional dossiers, no ABYSS route was invented beneath a numbered installation, and no local
+utility, permafrost, geological or sensor infrastructure was touched. The ITHYOS seismic dossier was left alone: it
+is a Primary Facility record and its ABYSS mentions are already correctly scoped.
+
+**R6-02 — `SITE TYPE` is one exclusive registry class, and the records now follow the registry.** The Global Site
+Registry assigns Regional Site to all five numbered installations, and no Primary Site installation is registered at
+all, so the classes are exclusive and a record's `SITE TYPE` is the class of the installation named in its own
+`CONTAINMENT SITE` field. Every live record that named a numbered regional site and called it a Primary Site was
+wrong: **29 modern records and 10 legacy records per edition, 78 records in all** across the four anomaly editions.
+Each was corrected to `Regional Site`, with its containment specialisation untouched and its containment designation,
+box class and prose left exactly as they were.
+
+The class definitions themselves were not rewritten, because the review did not put them in question. What was
+repaired was the prose that could mislead a later pass: the designation reference, the site doctrine, the site
+registry standard and the Global Site Registry now state that the classes are exclusive and that the five numbered
+installations are Regional Sites, and the passages that called the numbered sites "primary SITES" now say "numbered
+SITES" or "parent SITE". The anomaly-generation guide, which is where an AI writing a new record reads its
+vocabulary, now says that `SITE TYPE` holds one class, that it is the class of the installation named in
+`CONTAINMENT SITE`, and that a numbered SITE is never a Primary Site.
+
+**The instrumentation carries both, and both were proved to fire.** `R6-01` reads the four live floor statements
+sentence by sentence and fails if any of them states the ABYSS rule without the main Facility in the same sentence,
+and it fails if a floor dossier claims an ABYSS access route of its own. `R6-02` parses the registry rather than a
+remembered list, then checks every live `SITE TYPE` field against the class of the installation its own
+`CONTAINMENT SITE` names. Each was proved by reintroducing the defect it catches and watching the finding go back to
+`OPEN`.
+
+---
+
 ## 6. The verification run
 
 Every figure in this memo was measured on 2026-12-06 against the working tree.
 
 | Instrument | Result | Exit |
 |---|---|---|
-| `measure_review_findings.py` | 68 findings measured: 47 fixed, 16 open, 2 partial, 2 false, 1 stale | 0 |
+| `measure_review_findings.py` | 70 findings measured: 49 fixed, 16 open, 2 partial, 2 false, 1 stale | 0 |
 | `ci_check.py` | 49 defect keys checked, all read 0 | 0 |
 | `gate_audit.py` | 50 gates tested, 50 fired, 0 blind | 0 |
 | `validate_goi_register.py` | 30 register rows, 30 dossiers, 44 reserved numbers, 330 field comparisons, 0 problems | 0 |
@@ -443,6 +493,15 @@ the history ever stops holding those files.
 because the Part files are no longer in the tree and the proof had gone unmeasurable. It quotes the containment range
 it measures instead of a remembered one.
 
+*Extended 2026-12-07.* The site and floor review adds **2** measurements, `R6-01` and `R6-02`, and both read the
+corpus rather than a remembered list. `R6-01` reads the four live floor statements sentence by sentence and fails if
+any of them states the ABYSS rule without naming the main Facility in the same sentence, and it fails if any floor
+dossier claims an ABYSS access route beneath its own installation. `R6-02` parses the Global Site Registry for the
+class of each numbered installation and then checks every live `SITE TYPE` field against the class of the
+installation named in that record's own `CONTAINMENT SITE` field. The measure of the ABYSS scope is at sentence
+level on purpose: at paragraph level a sentence that says only the ABYSS route continues would have passed as long
+as some other sentence in the same paragraph mentioned the main Facility, which is the form the defect took.
+
 **One scope rule was learned the hard way again.** The first version of the policy-path check treated every fenced
 block as a list of paths, and so reported the policy's prose fences — "Site Dossier collection, Central Archive" — as
 dead pointers. A fenced entry is a path only when it opens with a real root of the tree. The corrected check resolves
@@ -452,7 +511,7 @@ dead pointers. A fenced entry is a path only when it opens with a real root of t
 
 ## 7. Scope note — what this memo does not claim
 
-- It does **not** claim the corpus is now clean. Sixteen findings are open across the five reviews, three of them from
+- It does **not** claim the corpus is now clean. Sixteen findings are open across the six reviews, three of them from
   this preview.
 - It does **not** claim every question it put to the owner was a real question. Two of the five were answered by the
   corpus itself, in section 2.7, and the correction is recorded rather than dropped.

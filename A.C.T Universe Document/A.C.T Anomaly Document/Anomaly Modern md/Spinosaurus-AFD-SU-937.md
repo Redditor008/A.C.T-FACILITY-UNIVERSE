@@ -130,7 +130,7 @@ fortified with tungsten-catalyst minerals to support its
 anomalous bone density.
 
 CONTAINMENT SITE: ACT-SITE-04-BR-C — Verde Null Bio-Reserve
-SITE TYPE: Primary Site / Biological and Flora-Fauna Enclosure
+SITE TYPE: Regional Site / Biological and Flora-Fauna Enclosure
 JURISDICTIONAL
 AUTHORITY: Verde Null Command / Bio-Subject Review Desk
 CONTAINING DIVISION: Subject Care Division

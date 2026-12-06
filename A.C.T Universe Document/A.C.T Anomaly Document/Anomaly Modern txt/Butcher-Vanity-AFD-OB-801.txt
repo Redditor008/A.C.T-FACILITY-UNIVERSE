@@ -148,7 +148,7 @@ ACT-SITE-01-US-W.
    mechanical-restraint protocols.
 
 CONTAINMENT SITE:        ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE:               Primary Site / Heavy Artifact Containment
+SITE TYPE:               Regional Site / Heavy Artifact Containment
 JURISDICTIONAL
 AUTHORITY:               Redwood Veil Command / Memetic Hazard Desk
 CONTAINING DIVISION:     Object Containment Division

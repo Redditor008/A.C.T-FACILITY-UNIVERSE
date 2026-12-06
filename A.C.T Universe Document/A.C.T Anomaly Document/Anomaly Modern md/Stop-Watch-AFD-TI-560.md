@@ -116,7 +116,7 @@ Chrono-Stuttered Visors (Item 09) to avoid accidental
 imprinting by the Causal-Reactive Mercury.
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE: Primary Site / Chronometric and Memetic Archive
+SITE TYPE: Regional Site / Chronometric and Memetic Archive
 JURISDICTIONAL
 AUTHORITY: Kurokawa Site Command / O5 Oversight
 CONTAINING DIVISION: Object Containment Division

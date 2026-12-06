@@ -184,7 +184,7 @@ feeders, and supervised hallway walks after nonessential traffic has been
 cleared.
 
 CONTAINMENT SITE:        ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE:               Primary Site / Low-threat subject containment
+SITE TYPE:               Regional Site / Low-threat subject containment
 JURISDICTIONAL
 AUTHORITY:               Subject Care Division / Central Archive Administration
 CONTAINING DIVISION:     Low-Threat Biological Subject Desk

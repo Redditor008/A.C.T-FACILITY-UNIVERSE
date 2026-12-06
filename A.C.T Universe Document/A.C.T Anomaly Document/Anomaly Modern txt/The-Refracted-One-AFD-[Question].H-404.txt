@@ -132,7 +132,7 @@ AFD-?.H-404 is housed in a "Neutral Quorum" chamber at Site-03.
    types simultaneously.
 
 CONTAINMENT SITE:        ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE:               Primary Site / Memetic and Causal Containment
+SITE TYPE:               Regional Site / Memetic and Causal Containment
 JURISDICTIONAL
 AUTHORITY:               Narrative Hazard Desk / Site-03 Command
 CONTAINING DIVISION:     Subject Containment Division

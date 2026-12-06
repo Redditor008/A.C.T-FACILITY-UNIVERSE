@@ -171,7 +171,7 @@ writing during the terminal notation phase have failed and resulted in injury
 to assisting personnel.
 
 CONTAINMENT SITE:        ACT-SITE-03-JP-E — Kurokawa Archive Node
-SITE TYPE:               Primary Site / Archive-sensitive temporal containment
+SITE TYPE:               Regional Site / Archive-sensitive temporal containment
 JURISDICTIONAL
 AUTHORITY:               Chronometric Review Cell / Central Archive Administration
 CONTAINING DIVISION:     Object Containment Division / Chronometric Review Cell

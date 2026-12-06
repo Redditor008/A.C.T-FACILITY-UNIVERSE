@@ -402,6 +402,13 @@ Possible site type values include:
 - Mobile
 - In-Place
 
+**One value, one class.** `SITE TYPE` holds a single registry class, and the classes are
+exclusive. A record's `SITE TYPE` is the class of the installation named in its
+`CONTAINMENT SITE`: an anomaly held at `ACT-SITE-01` through `ACT-SITE-05` is
+**Regional Site**, and an anomaly held at a sub-site is **Sub-Site**. Never write
+"Primary Site" for a numbered SITE. The controlling definitions are in
+`ACT_Complete_Designation_and_Class_Reference.md` and the Global Site Registry.
+
 Current major recognized site network includes:
   **Primary Facility** — the original abyss-founded central body of A.C.T; jurisdiction type: central command, abyssal
   containment, doctrinal authority

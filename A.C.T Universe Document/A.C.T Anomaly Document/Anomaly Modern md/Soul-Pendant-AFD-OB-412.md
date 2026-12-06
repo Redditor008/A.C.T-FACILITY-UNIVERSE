@@ -129,7 +129,7 @@ interface with Researcher Thorne via the [ REDACTED ] acoustic
 bridge. All logs are to be filed under Category II.
 
 CONTAINMENT SITE: ACT-SITE-02-RU-N — White Grave Station
-SITE TYPE: Primary Site / Cryogenic and Biological Isolation
+SITE TYPE: Regional Site / Cryogenic and Biological Isolation
 JURISDICTIONAL
 AUTHORITY: White Grave Command / Bio-Subject Review Desk
 CONTAINING DIVISION: Medical Care Division / Subject Care Division

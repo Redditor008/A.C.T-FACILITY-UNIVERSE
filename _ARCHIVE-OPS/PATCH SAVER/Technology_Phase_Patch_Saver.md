@@ -11950,3 +11950,122 @@ jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, which 
 rule for imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 on pairing gates outside
 the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 and R3-08. None of them is a canon
 question this pass could have answered, and none was touched.
+
+## Prompt End Update — 2026-12-07, The Site and Floor Review: The ABYSS Rule Narrowed to the Main Facility and the Site Type Classes Made Exclusive: Seventy Findings, Forty-Nine Fixed, Sixteen Open, Two Partial, Two False, One Stale
+
+Owner ruling: answer the two open questions the site and floor review left, by the governing doctrine rather than by
+the review's reading of it, and push the pass without waiting to be asked.
+
+### The floor rule below F-1 belongs to the main Facility, and the corpus said so
+
+The review reported a universal floor rule against site-specific geography. The root README and the controlling
+designation reference stated that below F-1 only the ABYSS access route continues, with no site-specific exception,
+while four of the nine F-1 floor dossiers say in terms that there is no abyssal access beneath their installation.
+
+The governing doctrine was found before anything was edited, and it settled the question without needing an owner
+ruling. The Anomaly Classification Manual's breach-response rule defines F-1 as the deepest numbered floor of the
+main Facility. The historical doctrine places the ABYSS foundation below the main Facility and describes the site
+network growing out of it without severing from it. The archived classification manual carries the same
+main-Facility floor reference as the live one, word for word and only re-wrapped, so the archive copy already agreed
+with its source and was not edited.
+
+All nine F-1 dossiers were read, not sampled. Four state the negative outright. What lies below each is local: deep
+utility and emergency routing at Redwood Veil, permafrost and the station's deepest utility routing at White Grave,
+deep utility routing corridors at Kurokawa, deep utility routing at Verde Null, the relay's deep utility routing at
+Glass Orchard Relay, permafrost at Frost Hollow Depot, the annex's deep utility routing at Silent Reed Annex, and
+island geology with deep utility routing at Ash Tide Watchpoint. Nusantara Deep Relay is the case worth stating
+precisely, because it is the one installation that talks about the abyss at depth. It has no ABYSS access route; it
+has a review chain that routes deep-earth files which may correlate with the structure beneath the Primary Facility.
+A regional installation handling records about the main Facility's structure is not a regional installation with an
+ABYSS route of its own.
+
+So the general statement was the wrong side of the record, and the repair is a narrowing. Four live documents were
+corrected, each in its Markdown edition and in its plain-text twin, eight files in all: the root README's Core
+Identity bullet and Floor canon bullet, the universe README's floors section, the continuity policy's site and floor
+canon, and the designation reference's III-5 reading rule and III-6 note. Each now says that below F-1 the ABYSS
+access route continues at the main Facility, and that another installation has its own local sub-F-1 works.
+
+No floor dossier was touched. No regional ABYSS route was invented. No local utility, permafrost, geological or
+sensor infrastructure was erased. The ITHYOS seismic dossier was adjudicated and left alone, because it is a
+Primary Facility record and its ABYSS mentions are already correctly scoped. docs/index.html was left alone, because
+it has no F-1 or ABYSS wording.
+
+### SITE TYPE is one exclusive class, and seventy-eight records now follow the registry
+
+The review's second finding was a repeated label in the anomaly metadata, and it asked for the hierarchy to be
+checked before anything was changed. The Global Site Registry assigns Regional Site to all five numbered
+installations, and no Primary Site installation is registered at all, so the classes are exclusive and a record's
+SITE TYPE is the class of the installation named in its own CONTAINMENT SITE field.
+
+Every live record that named a numbered regional site and called it a Primary Site was corrected: twenty-nine in the
+modern shelf and ten in the legacy shelf, per edition, so thirty-nine per edition and seventy-eight across the four
+editions. The class word changed; the containment specialisation did not, and no designation, box class, threshold or
+narrative was touched. The Markdown and plain-text editions of each shelf were checked against each other after the
+sweep and agree on every value.
+
+The forty-two records left alone are the evidence that the field is one class with a wider vocabulary than the five
+registry classes: Sub-Site, Relay Site, Black Site, Primary Facility, Mobile manifestation, In-Place and their
+specialisations all appear, and each record carries exactly one of them.
+
+### The prose that could mislead a later pass
+
+The defect recurred because the site-network documents used primary SITE for the parent installation of the SITE
+series, and the class reference has a class called Primary Site. The designation reference, the Global Site Registry,
+the site doctrine, the site registry standard, the anomaly-generation guide, the generation standard and the GOI
+record template now say parent SITE or numbered SITE where they meant the series, and each of the four governing
+site documents states that an installation holds one Site Type and that the classes are exclusive. Every plain-text
+twin was changed in the same pass, in its own local style rather than by regeneration, because the designation
+reference's plain-text edition is hand-maintained and does not round-trip from its Markdown.
+
+The class definitions themselves were not rewritten, because the review did not put them in question, and the
+divergence between the designation reference, the site doctrine, the History BOOK and the anomaly-generation guide is
+recorded in the memo rather than closed. The metadata fix holds under either reading, since the registry classes all
+five numbered installations as Regional Site.
+
+### The instruments, and the proof that both new findings fire
+
+R4-10 had to change. It measured the root README's floor-canon sentence to decide whether the ABYSS naming was
+reconciled, and it asserted the old unqualified form, so leaving it alone would have left the instrument reporting the
+corpus as it was before the repair. It now asserts the scoped form.
+
+R6-01 and R6-02 were added. R6-01 reads the four live floor statements sentence by sentence and fails if any of them
+states the ABYSS rule without the main Facility in the same sentence, and fails if a floor dossier claims an ABYSS
+access route of its own. R6-02 parses the registry rather than a remembered list, then checks every live SITE TYPE
+field against the class of the installation its own CONTAINMENT SITE names. Both were proved to fire by reintroducing
+the defect each one catches, and both were then restored.
+
+The ABYSS scope is measured at sentence level on purpose. The first version measured at paragraph level and the
+defect passed, because the root README's bullet opens with a bold lead-in that names the main Facility and the
+unqualified sentence sat in the same paragraph. A paragraph that mentions the main Facility once is not a scoped
+statement.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-07_Site_and_Floor_Review_Assessment.md` carries the evidence for both findings,
+the decisions, what changed and what deliberately did not, the prose table, the recorded divergence, the instruments
+and the scope note. `_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-06_Review_4_Proofreading_Continuity_Assessment.md` carries
+the matrix extended to six reviews in place and its new section 5.6 carries the two findings, so there is one
+authoritative matrix and not two. `_ARCHIVE-OPS/tools/README.md` documents the instrument's new count.
+
+### The verification run
+
+`measure_review_findings.py` reads seventy findings: forty-nine fixed, sixteen open, two partial, two false, one
+stale. `ci_check.py` reads forty-nine defect keys at zero. `gate_audit.py` reads fifty gates tested, fifty fired,
+zero blind. `validate_goi_register.py` reads thirty register rows, thirty dossiers, forty-four reserved numbers, three
+hundred and thirty field comparisons, zero problems. `validate_crosswalk_links.py` reads five hundred and ninety-nine
+links checked, zero unresolved. `normalize_list_markers.py --check` reads zero mixed blocks and zero lines to fix.
+`restore_live_doctrines.py --check` exits zero and writes nothing, and all four restored live editions still equal
+`build_live` of their archived editions. `git diff --check` is clean.
+
+### Open
+
+The owner-gated items are unchanged: R4-06 on the production language in ninety-two archive notes, R4-09 on the water
+jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, which closes with OD-2, OD-1 on the dating
+rule for imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 on pairing gates outside
+the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 and R3-08. None of them is a canon
+question this pass could have answered, and none was touched.
+
+One new item is recorded rather than closed: the class definition of Primary Site is worded differently in the
+designation reference, the site doctrine, the History BOOK and the anomaly-generation guide, and the anomaly shelf
+carries Primary Facility as a separate value for the central body. The metadata fix does not depend on which reading
+is right, so the divergence is written down for the owner rather than settled here.

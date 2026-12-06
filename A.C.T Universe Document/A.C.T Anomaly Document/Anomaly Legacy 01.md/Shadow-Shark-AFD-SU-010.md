@@ -175,7 +175,7 @@ movement, activate diffuse floodlights, remove all feed sources, and seal nearby
 corridors until Intangible Hazard Review confirms recovery.
 
 CONTAINMENT SITE: ACT-SITE-01-US-W — Redwood Veil Complex
-SITE TYPE: Primary Site / Urban artifact and intangible organism
+SITE TYPE: Regional Site / Urban artifact and intangible organism
 containment
 JURISDICTIONAL
 AUTHORITY: Intangible Hazard Review / Central Archive Administration
