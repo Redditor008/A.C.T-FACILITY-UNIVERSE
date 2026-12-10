@@ -27,7 +27,7 @@ Pick the door that suits you. None of them require you to have read anything fir
 | [A.C.T .md Document/](A.C.T%20.md%20Document/) | Core doctrine in Markdown: site dossiers, floor dossiers, operational forms |
 | [A.C.T .txt Document/](A.C.T%20.txt%20Document/) | The plain-text twin of the above, plus two legacy-only records |
 | [Junior Handbook/](Junior%20Handbook/) | Orientation written for new junior staff; deliberately simplified |
-| `'A History of …' BOOK.md` | The in-universe history of A.C.T, Markdown only |
+| `A History of … BOOK.md` | The in-universe history of A.C.T, Markdown only |
 
 ## One convention worth knowing before you browse
 

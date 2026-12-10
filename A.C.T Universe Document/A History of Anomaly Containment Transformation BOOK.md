@@ -64,80 +64,84 @@ functions. This volume keeps those functions but gathers them into one continuou
 
 ## Table of Contents
 
-### Book I — The Facility and Its Burden
-1. The A.C.T Facility in Full View
-2. The Meaning of the Name
-3. The Main Goal
-4. Containment as First Duty
-5. Transformation as Long-Term Doctrine
-6. Research as the Deep Heart of A.C.T
-7. Secrecy as Structural Necessity
-8. The Site Network and Distributed Body of A.C.T
-9. Gray Morality and the Ethics of Survival
-10. The Motto and the Burden It Condenses
+- [Title Statement](#title-statement)
+- [Compiler’s Preface](#compilers-preface)
+- [Reader’s Orientation](#readers-orientation)
 
-### Book II — Structure, Command, and Buried Daily Life
-11. The Internal Structure of the Facility
-12. The Command Chain
-13. The Wings of the Facility
-14. Clearance and Survivable Knowledge
-15. The Facility as a Living System
-16. Recruitment, Internalization, and Daily Operation
-16A. Operational Culture and Division Function in Daily Practice
-17. E-Class, Discipline, and Psychological Attrition
-
-### Book III — Reality Doctrine and Anomaly Logic
-18. Anomalies as Breaks in the Law of Reality
-19. Structural Reality, Void Collapse, and Reality Reset
-20. Reality Bending as Hidden Nature
-21. Designation Systems and the Language of the Archive
-22. Official File Categories
-22A. The Standard Format — Full Field Structure
-22B. The RCT Format — Full Block Structure
-22C. File Saving Convention and Designation Reference
-23. Containment Classes
-24. Threat Level
-25. Fracture Index
-26. Transformation Viability
-26A. Transformation Authorization Protocol in Full
-27. Containment Procedure Writing and Breach Logic
-27A. Containment Structure Categories Explained
-28. Observation Restrictions, Breach States, and Information Suppression
-28A. The Twelve Anomaly Log Categories
-
-### Book IV — Sites, Jurisdiction, and the Hidden Global Lattice
-29. What a Site Is
-30. Site Registry Doctrine and Writing Standard
-31. Jurisdiction and Hidden Territorial Control
-32. The Global Site Registry
-33. The Supporting Sub-Sites in Full
-
-### Book V — External Powers, Rival Structures, and the Organized World Around the
-Anomalous
-34. What Qualifies as a GOI
-35. GOI Designation and Classification
-36. External Threat Doctrine
-37. Sample GOIs
-
-### Book VI — The Deep History of A.C.T and the ABYSS Origin
-38. Before the Facility Had a Name
-39. The First Signs
-40. First Deployment
-41. ENTITY-000 and the First Doctrine
-42. The Founding of A.C.T
-43. Construction of the ABYSS Floor
-44. The First Doctrine and the Birth of Modern A.C.T
-
-### Book VII — Representative Foundational Anomalies
-45. ITHYOS, The World-Sleeper
-46. NEMNOLIA, The Golden Veil / The Forgetting Bloom
-46A. The 004-Series Amnestic Compound Reference
-
-### Book VIII — Final Synthesis and Reference Aid
-47. What Makes A.C.T Distinct
-48. Glossary of Core Terms
-49. Quick Reference Index
-50. Closing Assessment
+- [Book I — The Facility and Its Burden](#book-i--the-facility-and-its-burden)
+  - [Chapter 1 — The A.C.T Facility in Full View](#chapter-1--the-act-facility-in-full-view)
+  - [Chapter 2 — The Meaning of the Name](#chapter-2--the-meaning-of-the-name)
+  - [Chapter 3 — The Main Goal](#chapter-3--the-main-goal)
+  - [Chapter 4 — Containment as First Duty](#chapter-4--containment-as-first-duty)
+  - [Chapter 5 — Transformation as Long-Term Doctrine](#chapter-5--transformation-as-long-term-doctrine)
+  - [Chapter 6 — Research as the Deep Heart of A.C.T](#chapter-6--research-as-the-deep-heart-of-act)
+  - [Chapter 7 — Secrecy as Structural Necessity](#chapter-7--secrecy-as-structural-necessity)
+  - [Chapter 8 — The Site Network and Distributed Body of A.C.T](#chapter-8--the-site-network-and-distributed-body-of-act)
+  - [Chapter 9 — Gray Morality and the Ethics of Survival](#chapter-9--gray-morality-and-the-ethics-of-survival)
+  - [Chapter 10 — The Motto and the Burden It Condenses](#chapter-10--the-motto-and-the-burden-it-condenses)
+- [Book II — Structure, Command, and Buried Daily Life](#book-ii--structure-command-and-buried-daily-life)
+  - [Chapter 11 — The Internal Structure of the Facility](#chapter-11--the-internal-structure-of-the-facility)
+  - [Chapter 12 — The Command Chain](#chapter-12--the-command-chain)
+  - [Chapter 13 — The Wings of the Facility](#chapter-13--the-wings-of-the-facility)
+  - [Chapter 14 — Clearance and Survivable Knowledge](#chapter-14--clearance-and-survivable-knowledge)
+  - [Chapter 15 — The Facility as a Living System](#chapter-15--the-facility-as-a-living-system)
+  - [Chapter 16 — Recruitment, Internalization, and Daily Operation](#chapter-16--recruitment-internalization-and-daily-operation)
+    - [16A. Operational Culture](#16a-operational-culture)
+    - [16B. Division Function in Daily Practice](#16b-division-function-in-daily-practice)
+  - [Chapter 17 — E-Class, Discipline, and Psychological Attrition](#chapter-17--e-class-discipline-and-psychological-attrition)
+- [Book III — Reality Doctrine and Anomaly Logic](#book-iii--reality-doctrine-and-anomaly-logic)
+  - [Chapter 18 — Anomalies as Breaks in the Law of Reality](#chapter-18--anomalies-as-breaks-in-the-law-of-reality)
+  - [Chapter 19 — Structural Reality, Void Collapse, and Reality Reset](#chapter-19--structural-reality-void-collapse-and-reality-reset)
+  - [Chapter 20 — Reality Bending as Hidden Nature](#chapter-20--reality-bending-as-hidden-nature)
+  - [Chapter 21 — Designation Systems and the Language of the Archive](#chapter-21--designation-systems-and-the-language-of-the-archive)
+  - [Chapter 22 — Official File Categories](#chapter-22--official-file-categories)
+    - [22A. The Standard Format — Full Field Structure](#22a-the-standard-format--full-field-structure)
+    - [22B. The RCT Format — Full Block Structure](#22b-the-rct-format--full-block-structure)
+    - [22C. File Saving Convention](#22c-file-saving-convention)
+    - [22D. Designation Format Reference](#22d-designation-format-reference)
+    - [22E. Field Type Code Reference](#22e-field-type-code-reference)
+  - [Chapter 23 — Containment Classes](#chapter-23--containment-classes)
+  - [Chapter 24 — Threat Level](#chapter-24--threat-level)
+  - [Chapter 25 — Fracture Index](#chapter-25--fracture-index)
+  - [Chapter 26 — Transformation Viability](#chapter-26--transformation-viability)
+    - [26A. Transformation Authorization](#26a-transformation-authorization)
+    - [26B. Transformation Prohibition Conditions](#26b-transformation-prohibition-conditions)
+    - [26C. Required Proof Before Transformation](#26c-required-proof-before-transformation)
+    - [26D. Unstable Asset Conditions](#26d-unstable-asset-conditions)
+    - [26E. Stabilized vs Repurposed — Key Distinction](#26e-stabilized-vs-repurposed--key-distinction)
+    - [26F. Inviolable — The Hard Limit](#26f-inviolable--the-hard-limit)
+  - [Chapter 27 — Containment Procedure Writing and Breach Logic](#chapter-27--containment-procedure-writing-and-breach-logic)
+    - [27A. Containment Structure Categories](#27a-containment-structure-categories)
+  - [Chapter 28 — Observation Restrictions, Breach States, and Information Suppression](#chapter-28--observation-restrictions-breach-states-and-information-suppression)
+  - [Chapter 28A — The Twelve Anomaly Log Categories](#chapter-28a--the-twelve-anomaly-log-categories)
+- [Book IV — Sites, Jurisdiction, and the Hidden Global Lattice](#book-iv--sites-jurisdiction-and-the-hidden-global-lattice)
+  - [Chapter 29 — What a Site Is](#chapter-29--what-a-site-is)
+  - [Chapter 30 — Site Registry Doctrine and Writing Standard](#chapter-30--site-registry-doctrine-and-writing-standard)
+  - [Chapter 31 — Jurisdiction and Hidden Territorial Control](#chapter-31--jurisdiction-and-hidden-territorial-control)
+  - [Chapter 32 — The Global Site Registry](#chapter-32--the-global-site-registry)
+  - [Chapter 33 — The Supporting Sub-Sites in Full](#chapter-33--the-supporting-sub-sites-in-full)
+- [Book V — External Powers, Rival Structures, and the Organized World Around the Anomalous](#book-v--external-powers-rival-structures-and-the-organized-world-around-the-anomalous)
+  - [Chapter 34 — What Qualifies as a GOI](#chapter-34--what-qualifies-as-a-goi)
+  - [Chapter 35 — GOI Designation and Classification](#chapter-35--goi-designation-and-classification)
+  - [Chapter 36 — External Threat Doctrine](#chapter-36--external-threat-doctrine)
+  - [Chapter 37 — Sample GOIs](#chapter-37--sample-gois)
+- [Book VI — The Deep History of A.C.T and the ABYSS Origin](#book-vi--the-deep-history-of-act-and-the-abyss-origin)
+  - [Chapter 38 — Before the Facility Had a Name](#chapter-38--before-the-facility-had-a-name)
+  - [Chapter 39 — The First Signs](#chapter-39--the-first-signs)
+  - [Chapter 40 — First Deployment](#chapter-40--first-deployment)
+  - [Chapter 41 — ENTITY-000 and the First Doctrine](#chapter-41--entity-000-and-the-first-doctrine)
+  - [Chapter 42 — The Founding of A.C.T](#chapter-42--the-founding-of-act)
+  - [Chapter 43 — Construction of the ABYSS Floor](#chapter-43--construction-of-the-abyss-floor)
+  - [Chapter 44 — The First Doctrine and the Birth of Modern A.C.T](#chapter-44--the-first-doctrine-and-the-birth-of-modern-act)
+- [Book VII — Representative Foundational Anomalies](#book-vii--representative-foundational-anomalies)
+  - [Chapter 45 — ITHYOS, The World-Sleeper](#chapter-45--ithyos-the-world-sleeper)
+  - [Chapter 46 — NEMNOLIA, The Golden Veil / The Forgetting Bloom](#chapter-46--nemnolia-the-golden-veil--the-forgetting-bloom)
+    - [46A. The 004-Series Amnestic Compound Reference](#46a-the-004-series-amnestic-compound-reference)
+- [Book VIII — Final Synthesis and Reference Aid](#book-viii--final-synthesis-and-reference-aid)
+  - [Chapter 47 — What Makes A.C.T Distinct](#chapter-47--what-makes-act-distinct)
+  - [Chapter 48 — Glossary of Core Terms](#chapter-48--glossary-of-core-terms)
+  - [Chapter 49 — Quick Reference Index](#chapter-49--quick-reference-index)
+  - [Chapter 50 — Closing Assessment](#chapter-50--closing-assessment)
 
 ---
 
@@ -610,7 +614,7 @@ associated with force, security, and direct engagement.
 
 - **Security Division**: Responsible for internal law enforcement, checkpoint control, armed containment support,
  personnel surveillance, and emergency lockdown implementation.
- **Recovery Division**: Tasked with locating, securing, retrieving, and transporting anomalies from the field before
+- **Recovery Division**: Tasked with locating, securing, retrieving, and transporting anomalies from the field before
  public normalcy is compromised.
 - **Containment Division**: Designs, maintains, and enforces the systems, chambers, rituals, technologies, and
  procedures required to keep anomalies isolated and controlled.
@@ -625,8 +629,8 @@ The **East Wings** represent information control, bureaucratic stability, and op
 
 - **Archiver Division**: Maintains documents, incident logs, access records, anomaly files, redactions, and restricted
  knowledge repositories.
- **Intelligence Division**: Handles surveillance, internal security monitoring, witness suppression planning, external
- observation, infiltration analysis, and information forecasting.
+- **Intelligence Division**: Handles surveillance, internal security monitoring, witness suppression planning,
+ external observation, infiltration analysis, and information forecasting.
 - **Task Management**: Coordinates personnel assignments, mission logistics, multi-division scheduling, response
  prioritization, and internal workflow across the site.
 
@@ -637,12 +641,12 @@ must be hidden, and how knowledge itself can be managed without becoming a threa
 #### South Wings
 The **South Wings** hold the highest administrative and covert strategic functions of the Facility.
 
- **O5 Headquarters**: The secure operational seat for the Overseer
- Five Council’s presence, communications, and restricted directives.
-— **Company Development**: The arm responsible for institutional growth, shell-company networks, black-budget
+- **O5 Headquarters**: The secure operational seat for the Overseer Five Council’s presence, communications, and
+ restricted directives.
+- **Company Development**: The arm responsible for institutional growth, shell-company networks, black-budget
  operations, acquisition planning, and the logistical evolution of A.C.T’s influence.
- **Civil Covert Division**: Handles public-facing manipulation from the shadows: cover identities, shell institutions,
- legal masking, quiet interference, narrative control, and infiltration of civilian structures.
+- **Civil Covert Division**: Handles public-facing manipulation from the shadows: cover identities, shell
+ institutions, legal masking, quiet interference, narrative control, and infiltration of civilian structures.
 
 The South side is the strategic rear body of the institution, where command continuity,
 funding invisibility, and
@@ -653,23 +657,23 @@ The **North Wings** are the scientific and medical heart of the A.C.T Facility.
 
 - **Researcher Division**: The primary body for anomaly study, theoretical analysis, experimentation, and scientific
  interpretation.
- **Transformation Division**: The branch dedicated to converting anomalies from unpredictable threats into stabilized,
- neutralized, repurposed, or integrated assets.
+- **Transformation Division**: The branch dedicated to converting anomalies from unpredictable threats into
+ stabilized, neutralized, repurposed, or integrated assets.
 - **Anomaly Lab Quarter**: A secured research district where controlled testing, specialized containment experiments,
  and high-risk scientific operations are performed.
- **Medical Care Division**: Treats conventional injuries, anomalous contamination, memetic trauma, biohazard exposure,
- neurological destabilization, and personnel compromised by contact with impossible phenomena.
+- **Medical Care Division**: Treats conventional injuries, anomalous contamination, memetic trauma, biohazard
+ exposure, neurological destabilization, and personnel compromised by contact with impossible phenomena.
 
 The North side is where the impossible is studied, translated, tested, and sometimes converted.
 
 #### Central
 The **Central** sector is the operational spine of the Facility. Everything else exists around it.
 
- **Anomaly Containment Elevator**: A vertical transport system used to move anomalous objects, secured entities,
+- **Anomaly Containment Elevator**: A vertical transport system used to move anomalous objects, secured entities,
  research cargo, and emergency response units between containment layers.
- **Surface Anomaly Containment**: A transitional containment layer for newly acquired or temporarily staged anomalies
+- **Surface Anomaly Containment**: A transitional containment layer for newly acquired or temporarily staged anomalies
  before permanent classification and relocation.
-— **Anomaly Document Research**: A restricted documentation nexus where recorded anomalous knowledge, case histories,
+- **Anomaly Document Research**: A restricted documentation nexus where recorded anomalous knowledge, case histories,
  and document-borne hazards are studied and preserved.
 
 The Central sector is the symbolic and literal core of A.C.T: where the hidden
@@ -800,9 +804,7 @@ Daily life inside A.C.T varies by division, but several constants remain:
 - every person lives under compartmentalized truth
 - every floor has access restrictions
 - every action is logged somewhere
- every staff member knows less than they want to know and more than
- they
- should know
+- every staff member knows less than they want to know and more than they should know
 - every shift assumes the impossible may become physical
 
 A normal day may include:
@@ -817,7 +819,7 @@ A normal day may include:
 
 In A.C.T, routine is the disguise worn by constant danger.
 
-#### Operational Culture
+#### 16A. Operational Culture
 
 A.C.T culture is built around several quiet assumptions:
 
@@ -835,7 +837,7 @@ suspicious, darkly practical, and permanently shaped by hidden dread.
 
 There are no truly ordinary employees in A.C.T. Only personnel at different distances from the truth.
 
-#### Division Function in Daily Practice
+#### 16B. Division Function in Daily Practice
 
 Beyond the structural overview of wings and divisions, it is worth
 understanding what each division actually does in daily operation.
@@ -975,9 +977,9 @@ stuff.” It is evidence that existence itself is vulnerable to interruption.
 **Structural Reality** is the balanced phase of existence in which the world remains coherent, habitable, and
 intelligible. A.C.T doctrine describes it as existing on a scale between two catastrophic extremes:
 
-**Void Collapse** — where reality loses coherence and falls into nullity,
-meaninglessness, or total dissolution. **Reality Reset** — where existence is
-forcibly overwritten, restarted, or reformatted, erasing continuity as it was known.
+- **Void Collapse** — where reality loses coherence and falls into nullity, meaninglessness, or total dissolution.
+- **Reality Reset** — where existence is forcibly overwritten, restarted, or reformatted, erasing continuity as it was
+ known.
 
 Human civilization survives only while Structural Reality remains balanced between those two outcomes.
 
@@ -1074,17 +1076,17 @@ MAINTAIN**
 
 Each step reflects the Facility’s worldview:
 
- **DETECT**: Locate the anomaly, trace its effects, and identify emergent signs of law-breaking behavior. **VERIFY**:
- Confirm anomalous status and distinguish true anomaly from hoax, malfunction, folklore, or hostile misinformation.
- **CONCEAL**: Suppress public exposure, remove evidence, isolate
- witnesses, and stabilize the narrative before panic can spread.
-— **CONTAIN**: Apply immediate control, restriction, transport, or isolation measures.
-— **ASSESS**: Determine type, threat level, containment class, spread pattern, and interaction risk. —
-**RESEARCH**: Study origin, behavior, cosmological significance, and transformation potential. **TRANSFORM**:
-Where viable, convert the anomaly into a stable, neutralized, repurposed, or integrated state.
- **MAINTAIN**: Preserve long-term stability through surveillance,
- maintenance, policy revision, and recurring doctrinal
- review.
+- **DETECT**: Locate the anomaly, trace its effects, and identify emergent signs of law-breaking behavior.
+- **VERIFY**: Confirm anomalous status and distinguish true anomaly from hoax, malfunction, folklore, or hostile
+ misinformation.
+- **CONCEAL**: Suppress public exposure, remove evidence, isolate witnesses, and stabilize the narrative before panic
+ can spread.
+- **CONTAIN**: Apply immediate control, restriction, transport, or isolation measures.
+- **ASSESS**: Determine type, threat level, containment class, spread pattern, and interaction risk. —
+- **RESEARCH**: Study origin, behavior, cosmological significance, and transformation potential.
+- **TRANSFORM**: Where viable, convert the anomaly into a stable, neutralized, repurposed, or integrated state.
+- **MAINTAIN**: Preserve long-term stability through surveillance, maintenance, policy revision, and recurring
+ doctrinal review.
 
 This doctrine reveals that A.C.T is not reactive alone — it is cyclical. An
 anomaly is never truly “finished”; it must
@@ -1169,7 +1171,7 @@ where an anomaly is held is part of containment logic, not optional location fla
 ---
 
 
-#### The Standard Format — Full Field Structure
+#### 22A. The Standard Format — Full Field Structure
 
 The Standard Format is the primary anomaly archive structure. Its field-by-field architecture is as follows:
 
@@ -1252,7 +1254,7 @@ detail. This block is the truth.
 
 ---
 
-#### The RCT Format — Full Block Structure
+#### 22B. The RCT Format — Full Block Structure
 
 The RCT Format organizes an anomaly file into three operational
 blocks, each answering a different operational question.
@@ -1338,7 +1340,7 @@ interpretations, ethical concerns, and institutional pressure with equal weight.
 
 ---
 
-#### File Saving Convention
+#### 22C. File Saving Convention
 
 When an anomaly file is saved for distribution, archive transfer, or direct download, the file name should place the
 anomaly title first, followed by the designation.
@@ -1355,13 +1357,14 @@ Example: I-AM-A-Test-AFD-OB-001, Archive Record
 
 ---
 
-#### Designation Format Reference
+#### 22D. Designation Format Reference
 
 An anomaly receives one of two designation prefixes depending on its verification status:
 
-**UFD-XX-###** — Unknown Field Designation. Provisional status. Assigned during DETECT/VERIFY phase before the anomaly
-has been confirmed as genuine and operationally logged. **AFD-XX-###** — Anomaly Field Designation. Verified status.
-Assigned once the anomaly has been validated, documented, and entered into the permanent A.C.T record.
+- **UFD-XX-###** — Unknown Field Designation. Provisional status. Assigned during DETECT/VERIFY phase before the
+ anomaly has been confirmed as genuine and operationally logged.
+- **AFD-XX-###** — Anomaly Field Designation. Verified status. Assigned once the anomaly has been validated,
+ documented, and entered into the permanent A.C.T record.
 
 The three-digit number is assigned sequentially. It does not reflect threat level, containment difficulty, or
 transformation viability. It is a filing number — nothing more.
@@ -1379,7 +1382,7 @@ Example designations:
 | `UFD-?.H-000` | Unverified shifting hazard #000 |
 | `AFD-ME-013` | Verified memetic anomaly #013 |
 
-#### Field Type Code Reference
+#### 22E. Field Type Code Reference
 
 | Code | Designation | Definition |
 |:---:|---|---|
@@ -1468,17 +1471,10 @@ Threat Level measures the scale of harm an anomaly may inflict if uncontained, m
 - **4** = *severe threat — lethal to multiple individuals, team-level response required*
 - **5** = *critical threat — city-wide danger, mass casualties if uncontained*
 - **6** = *regional threat — devastation spans across multiple cities or a province*
- **7** = *national threat — an entire country is at risk of collapse
- or
- destruction*
- **8** = *continental threat — the scale swallows whole regions and crosses borders
- effortlessly*
- **9** = *global threat — the entire planet and everything on it is
- at
- stake*
- **10** = *existential threat — reality, existence, and the very framework that holds
- it
- together — undone*
+- **7** = *national threat — an entire country is at risk of collapse or destruction*
+- **8** = *continental threat — the scale swallows whole regions and crosses borders effortlessly*
+- **9** = *global threat — the entire planet and everything on it is at stake*
+- **10** = *existential threat — reality, existence, and the very framework that holds it together — undone*
 
 Threat Level is not simply a warning scale. In A.C.T procedure, it dictates the
 size of the response, degree of
@@ -1494,30 +1490,20 @@ Not every anomaly threatens containment in a straightforward way. Some distort t
 contain, or assess them. For these cases, A.C.T maintains the **Fracture Index**, divided into two categories.
 
 #### Fracture Index — Containment
- **QUESTIONED** — *Did we even put it in the box — it's so
- passive
- you wonder if containment ever happened*
- **ABSURD** — *How the hell is it in the box — it shouldn't
- fit,
- shouldn't stay, but somehow it does*
-— **MUTATED** — *The box grew legs — containment itself became the anomaly*
- **UNAUTHORED** — *Who wrote this — the documentation is wrong, the procedure is
- wrong,
- something is rewriting the
+- **QUESTIONED** — *Did we even put it in the box — it's so passive you wonder if containment ever happened*
+- **ABSURD** — *How the hell is it in the box — it shouldn't fit, shouldn't stay, but somehow it does*
+- **MUTATED** — *The box grew legs — containment itself became the anomaly*
+- **UNAUTHORED** — *Who wrote this — the documentation is wrong, the procedure is wrong, something is rewriting the
  rules*
- **SCHRÖDINGER** — *It's in the box, but not in the box — simultaneously
- contained
- and not contained, and observation
+- **SCHRÖDINGER** — *It's in the box, but not in the box — simultaneously contained and not contained, and observation
  determines which*
 
 #### Fracture Index — Sub-Threat
-**HARMLESS** — *Did it even hurt anybody — no damage, no effect, no consequence
-to anyone* **BENEFICIAL** — *It healed
-someone — the anomaly actively improves or repairs, not harms* **REVERTED** — *Somehow it reverted back — the damage
-undoes itself, as if the threat never happened* **ABSENT** — *Where's the threat —
-the danger exists on paper but
-nowhere in reality* **NULLIFIED** — *It stopped — whatever it was doing, it ceased
-entirely on its own*
+- **HARMLESS** — *Did it even hurt anybody — no damage, no effect, no consequence to anyone*
+- **BENEFICIAL** — *It healed someone — the anomaly actively improves or repairs, not harms*
+- **REVERTED** — *Somehow it reverted back — the damage undoes itself, as if the threat never happened*
+- **ABSENT** — *Where's the threat — the danger exists on paper but nowhere in reality*
+- **NULLIFIED** — *It stopped — whatever it was doing, it ceased entirely on its own*
 
 
 
@@ -1525,9 +1511,10 @@ entirely on its own*
 When a fracture-sensitive designation is written in `ANM-XX-XX-####`
 form, the two letter segments abbreviate the Fracture Index:
 
-**QUESTIONED** (`QU`) / **ABSURD** (`AB`) / **MUTATED** (`MU`) / **UNAUTHORED** (`UA`) / **SCHRÖDINGER** (`SC`) — used
-in the **Fracture Containment Index** segment **HARMLESS** (`HM`) / **BENEFICIAL** (`BE`) / **REVERTED** (`RV`) /
-**ABSENT** (`AS`) / **NULLIFIED** (`NU`) — used in the **Fracture Sub-Threat Index** segment
+- **QUESTIONED** (`QU`) / **ABSURD** (`AB`) / **MUTATED** (`MU`) / **UNAUTHORED** (`UA`) / **SCHRÖDINGER** (`SC`) —
+ used in the **Fracture Containment Index** segment
+- **HARMLESS** (`HM`) / **BENEFICIAL** (`BE`) / **REVERTED** (`RV`) / **ABSENT** (`AS`) / **NULLIFIED** (`NU`) — used
+ in the **Fracture Sub-Threat Index** segment
 
 Under this rule, a designation such as `ANM-AB-HM-0002` is read as
 **ABSURD** containment, **HARMLESS** sub-threat, registry number 0002.
@@ -1575,33 +1562,29 @@ but as a permanent system component embedded within infrastructure, doctrine, or
 
 This scale also reinforces A.C.T’s gray morality: it does not merely survive anomalies; it seeks to use them.
 
-#### Transformation Authorization
+#### 26A. Transformation Authorization
 Transformation may only proceed through ascending authority:
 
 **Field Operating Chief > High Researcher > Site Director > Head Transformation > if
 High Threat Administrator > O5**
 
-#### Transformation Prohibition Conditions
+#### 26B. Transformation Prohibition Conditions
 Transformation is not allowed when the anomaly is marked:
 - **Content** — the anomaly is currently stable and any intervention risks destabilization
 - **Unstable** — the anomaly’s behavior is too volatile for controlled modification
 - **Don’t Touch** — direct interaction is prohibited by containment logic
 - **Don’t See** — observation alone may trigger escalation
- **Don’t Fix** — the anomaly’s current state, however undesirable, is preferable to any
- known
- alternative
+- **Don’t Fix** — the anomaly’s current state, however undesirable, is preferable to any known alternative
 
-#### Required Proof Before Transformation
+#### 26C. Required Proof Before Transformation
 The following must be demonstrated before any transformation attempt proceeds:
 - compatibility — the anomaly can interact with the proposed method without catastrophic reaction
 - application — a specific use or stabilization path has been identified
 - operational usefulness — the result would serve a defined Facility need
- improved control or Lower Projected Danger — the transformation would make the anomaly
- safer
- or more predictable
+- improved control or Lower Projected Danger — the transformation would make the anomaly safer or more predictable
 - high-need operational justification — the benefit outweighs the risk
 
-#### Unstable Asset Conditions
+#### 26D. Unstable Asset Conditions
 An anomaly is considered an **unstable asset** if:
 - it has failed transformation before
 - transformation changes its threat level
@@ -1612,12 +1595,12 @@ An anomaly is considered an **unstable asset** if:
 An unstable asset is not a failed resource. It is a warning that transformation
 has not yet produced a safe end state.
 
-#### Stabilized vs Repurposed — Key Distinction
-**Stabilized** = the anomaly is safer, more predictable, and in a lower-threat state than
-before, but has not yet been directed toward Facility use **Repurposed** = the anomaly
-has been converted into a specific Facility asset with a defined operational role
+#### 26E. Stabilized vs Repurposed — Key Distinction
+- **Stabilized** = the anomaly is safer, more predictable, and in a lower-threat state than before, but has not yet
+ been directed toward Facility use
+- **Repurposed** = the anomaly has been converted into a specific Facility asset with a defined operational role
 
-#### Inviolable — The Hard Limit
+#### 26F. Inviolable — The Hard Limit
 **Inviolable** indicates that attempting to change the anomaly’s structure or nature may itself trigger catastrophic
 harm. This is not a temporary assessment. It is a doctrinal wall. Attempting to
 transform an inviolable anomaly is
@@ -1661,7 +1644,7 @@ Movable anomalies must be transported using **Reality Stabilization Anchor / RSA
 — oversized anomalies use Facility Converted Aircraft
 — unmovable anomalies receive perimeter, enclosure, and support systems built around themselves
 
-#### Containment Structure Categories
+#### 27A. Containment Structure Categories
 Recognized structure categories include:
 - **Small Box**
 - **Medium Box**
@@ -1678,21 +1661,26 @@ Recognized structure categories include:
 These categories matter because in A.C.T, containment is not only about difficulty. It is also about what kind of
 structure reality will tolerate around the anomaly. Each category carries specific meaning:
 
-**Small Box** — used for compact anomalous objects, devices, samples, or low-volume materials requiring minimal secure
-enclosed storage **Medium Box** — used for larger objects or manageable contained anomalies needing modest chamber
-space **Large Box** — used for significant objects, active subjects, or anomalies requiring broad enclosure room
-**Massive Box** — used for oversized entities, large-scale hazards, or high-volume enclosures requiring heavy
-structural containment **Enclosure Box** — used when the anomaly requires a perimeter or territory-style enclosure
-rather than a simple chamber **Box-cass** — used when the anomaly is already effectively a box, shell, vessel, or
-self-contained container-state object **Monitoring Field** — used when the anomaly is best controlled through a
-monitored field, exclusion area, perimeter, or indirect watch-zone instead of a hard chamber **Blind Box** — used when
-direct observation is dangerous and the anomaly must be enclosed under visual-denial or sensory-restricted conditions
-**Eye Box** — used when active or continuous observation is itself part of containment
-and the anomaly must remain
-visible under controlled conditions **Non-Box** — used when the anomaly cannot be described by ordinary enclosure
-logic but may still be managed through procedure **Unclose** — used when the anomaly
-is too vast, too distributed, too
-abstract, or too structurally broad to enclose meaningfully at all
+- **Small Box** — used for compact anomalous objects, devices, samples, or low-volume materials requiring minimal
+ secure enclosed storage
+- **Medium Box** — used for larger objects or manageable contained anomalies needing modest chamber space
+- **Large Box** — used for significant objects, active subjects, or anomalies requiring broad enclosure room
+- **Massive Box** — used for oversized entities, large-scale hazards, or high-volume enclosures requiring heavy
+ structural containment
+- **Enclosure Box** — used when the anomaly requires a perimeter or territory-style enclosure rather than a simple
+ chamber
+- **Box-cass** — used when the anomaly is already effectively a box, shell, vessel, or self-contained container-state
+ object
+- **Monitoring Field** — used when the anomaly is best controlled through a monitored field, exclusion area,
+ perimeter, or indirect watch-zone instead of a hard chamber
+- **Blind Box** — used when direct observation is dangerous and the anomaly must be enclosed under visual-denial or
+ sensory-restricted conditions
+- **Eye Box** — used when active or continuous observation is itself part of containment and the anomaly must remain
+ visible under controlled conditions
+- **Non-Box** — used when the anomaly cannot be described by ordinary enclosure logic but may still be managed through
+ procedure
+- **Unclose** — used when the anomaly is too vast, too distributed, too abstract, or too structurally broad to enclose
+ meaningfully at all
 
 #### Breach Conditions
 An anomaly is considered to have breached not only when it physically escapes, but
@@ -1827,8 +1815,8 @@ Early A.C.T archive practice stored every log as an independent document. This c
 1. **Over-fragmentation** — one anomaly could generate dozens of small files.
 2. **Loss of sequence** — related events became separated across archive branches.
 3. **Command delay** — containment staff had to search multiple files during active incidents.
- **Contradictory review chains** — research, security, and archive divisions sometimes updated different logs without
- seeing each other's conclusions.
+4. **Contradictory review chains** — research, security, and archive divisions sometimes updated different logs
+ without seeing each other's conclusions.
 5. **Narrative contamination risk** — memory, archive, and record-sensitive anomalies could exploit scattered
  documentation.
 
@@ -2168,28 +2156,17 @@ the only evidence that survives alteration.
 Choose a category based on the main purpose of the supporting document:
 
 - If the document answers **how we found it** → Recovery & Discovery Dossier
- If it answers **what witnesses or the anomaly said** → Interview & Testimony
- Dossier
+- If it answers **what witnesses or the anomaly said** → Interview & Testimony Dossier
 - If it answers **what tests proved** → Experiment & Testing Dossier
 - If it answers **what went wrong** → Incident & Breach Dossier
- If it answers **what a place or route contains** → Exploration & Survey
- Dossier
+- If it answers **what a place or route contains** → Exploration & Survey Dossier
 - If it answers **what A.C.T thinks it means** → Research & Analysis Dossier
- If it preserves **a recovered file or artifact record** → Recovered Document &
- Archive
- Dossier
- If it answers **how the anomaly behaves over time** → Behavioral & Observation
- Dossier
- If it answers **whether A.C.T can use or change it** → Transformation &
- Utilization
- Dossier
- If it answers **what A.C.T staff argued, ordered, or approved** → Communication &
- Internal
- Correspondence Dossier
- If it preserves **footage, audio, sensor feeds, or timestamped recordings** → Audio /
- Video
- / Sensor Dossier
- If it preserves **private experience, journals, or personal writing** → Personal & Recovered Journal Dossier
+- If it preserves **a recovered file or artifact record** → Recovered Document & Archive Dossier
+- If it answers **how the anomaly behaves over time** → Behavioral & Observation Dossier
+- If it answers **whether A.C.T can use or change it** → Transformation & Utilization Dossier
+- If it answers **what A.C.T staff argued, ordered, or approved** → Communication & Internal Correspondence Dossier
+- If it preserves **footage, audio, sensor feeds, or timestamped recordings** → Audio / Video / Sensor Dossier
+- If it preserves **private experience, journals, or personal writing** → Personal & Recovered Journal Dossier
 
 #### Dossier Naming Standard
 
@@ -2320,13 +2297,15 @@ A SUB-SITE is therefore not a lesser concept in narrative importance. It is simp
 a narrower institutional shape.
 
 #### Site Categories
-**Primary Site** — a major central installation with broad authority, heavy divisional presence, and long-term
-strategic significance **Regional Site** — a major official installation responsible for one large region of a
-country, continent, or strategic anomaly zone **Sub-Site** — a secondary installation attached to a larger site or
-regional command structure **Relay Site** — a low-footprint support location used for archive transfer, secure
-movement, witness routing, or controlled logistical continuity **Black Site** — a highly restricted installation not
-broadly acknowledged even inside the Facility, usually associated with sealed projects, prohibited research, or
-politically dangerous operations
+- **Primary Site** — a major central installation with broad authority, heavy divisional presence, and long-term
+ strategic significance
+- **Regional Site** — a major official installation responsible for one large region of a country, continent, or
+ strategic anomaly zone
+- **Sub-Site** — a secondary installation attached to a larger site or regional command structure
+- **Relay Site** — a low-footprint support location used for archive transfer, secure movement, witness routing, or
+ controlled logistical continuity
+- **Black Site** — a highly restricted installation not broadly acknowledged even inside the Facility, usually
+ associated with sealed projects, prohibited research, or politically dangerous operations
 
 An installation holds one category, and the categories are exclusive. A Regional Site is not a Primary Site, and the
 two are never written together. The five numbered SITE installations are Regional Sites; the registry records no
@@ -2426,15 +2405,15 @@ zone for which that site is operationally
 accountable.
 
 #### Types of Jurisdiction
- **Geographic Jurisdiction** — normal regional responsibility based on
- country, border, coast, island network, inland zone, or urban corridor
- **Containment Jurisdiction** — authority to house, transfer, or reject an anomaly based on specialization
- **Recovery Jurisdiction** — authority to deploy first-response teams to locate, isolate, and retrieve anomalies
-— **Secrecy Jurisdiction** — authority to control cover stories, witness
-suppression, narrative containment, and public-facing resolution
-— **Support Jurisdiction** — responsibility to provide overflow,
-archive relay, medical stabilization, transport, or tactical support
-— **Overlap Jurisdiction** — condition in which more than one site may claim involvement
+- **Geographic Jurisdiction** — normal regional responsibility based on country, border, coast, island network, inland
+ zone, or urban corridor
+- **Containment Jurisdiction** — authority to house, transfer, or reject an anomaly based on specialization
+- **Recovery Jurisdiction** — authority to deploy first-response teams to locate, isolate, and retrieve anomalies
+- **Secrecy Jurisdiction** — authority to control cover stories, witness suppression, narrative containment, and
+ public-facing resolution
+- **Support Jurisdiction** — responsibility to provide overflow, archive relay, medical stabilization, transport, or
+ tactical support
+- **Overlap Jurisdiction** — condition in which more than one site may claim involvement
 
 #### Jurisdiction Priority Rule
 When multiple sites could claim an event, A.C.T resolves control according to the following order:
@@ -2443,7 +2422,7 @@ When multiple sites could claim an event, A.C.T resolves control according to th
 3. **Recovery speed** — which site can physically reach it first
 4. **Anomaly specialization** — which site is best suited to the anomaly profile
 5. **Command proximity** — which command chain is already active in the region
- **Cross-site review** — if conflict persists, Site Governance Review or higher authority resolves final assignment
+6. **Cross-site review** — if conflict persists, Site Governance Review or higher authority resolves final assignment
 
 The nearest site is not always the correct site.
 
@@ -2700,7 +2679,7 @@ appearance cannot be treated separately.
 
 ---
 
-## Book V — External Powers, Rival Structures, and the Organized World Around the
+## Book V — External Powers, Rival Structures, and the Organized World Around the Anomalous
 Anomalous
 
 ### Chapter 34 — What Qualifies as a GOI
@@ -3225,9 +3204,7 @@ As funding, secrecy, recruitment, and necessity increased:
 - the Central shaft was reinforced
 - the Facility grew upward
 - additional operational layers were constructed
- the wings were added over time as the demands of containment, research, security,
- intelligence,
- and medicine grew
+- the wings were added over time as the demands of containment, research, security, intelligence, and medicine grew
 
 In this sense, A.C.T was not built downward from an office.
 
@@ -3296,14 +3273,13 @@ been completely observed, and all measurements remain partial, inferred, or unce
 #### Primary Effects
 - minor dormant movement is sufficient to generate measurable earthquakes approximating magnitude 3.0
 - serpent-type organisms exposed to its presence, influence, or aura display submission behavior
- humans approaching too close experience intrusive visions
- that the entity is looking directly at them despite physical
- dormancy
+- humans approaching too close experience intrusive visions that the entity is looking directly at them despite
+ physical dormancy
 - weak or unstable minds frequently suffer immediate mental collapse
- exposed subjects often enter compulsive scribbling phases, transcribing
- unknown words, symbols, or script from an unidentified language
- approximately 24 hours after initial vision exposure, the
- subject dies of sudden cardiac arrest in many recorded cases
+- exposed subjects often enter compulsive scribbling phases, transcribing unknown words, symbols, or script from an
+ unidentified language
+- approximately 24 hours after initial vision exposure, the subject dies of sudden cardiac arrest in many recorded
+ cases
 
 #### Exposure Sequence
 The confirmed exposure sequence preserved in legacy and modern documentation is:
@@ -3366,7 +3342,7 @@ leaf system, and petal roots. During blooming cycles it emits a faint cold golde
 #### Effects
 - bloom mist produces mild cognitive disturbance, confusion, recent memory instability, and delayed recall
 - golden sap is the anomaly’s most dangerous property
- when consumed, introduced into the bloodstream, or improperly inhaled in concentrated form, the sap causes immediate
+- when consumed, introduced into the bloodstream, or improperly inhaled in concentrated form, the sap causes immediate
  and often irreversible memory erasure
 - subjects may remain conscious while losing recent or long-term memory structure
 - overexposure causes severe biological damage in addition to memory loss
@@ -3400,7 +3376,7 @@ institution’s most useful
 tools for preserving the lie of normalcy.
 
 
-#### The 004-Series Amnestic Compound Reference
+#### 46A. The 004-Series Amnestic Compound Reference
 
 This section records the officially recognized derivative amnestic compounds refined
 from the sap of AFD-NB-004. These compounds form the basis of A.C.T memory suppression,
@@ -3640,9 +3616,7 @@ groups that are themselves anomalous.
 - Research
 - Secrecy
 - Gray Morality
- Operational Sequence: DETECT > VERIFY > CONCEAL > CONTAIN > ASSESS > RESEARCH
- >
- TRANSFORM > MAINTAIN
+- Operational Sequence: DETECT > VERIFY > CONCEAL > CONTAIN > ASSESS > RESEARCH > TRANSFORM > MAINTAIN
 
 #### Highest Authorities
 - O5 Council
@@ -3669,17 +3643,13 @@ groups that are themselves anomalous.
 - AFD = Anomaly Field Designation
 - ANM = fracture-state designation
 - Standard Format = archival identity file (Classification, Discovery, Description, Anomalous Properties, Containment
- Procedures, Research Log, Transformation Status, Incident Log, Personnel
- Record, Reality Theory Notes, Additional Notes, File Metadata)
- RCT Format = containment / research / transformation live file (CO Block, RE
- Block,
- TR Block)
+ Procedures, Research Log, Transformation Status, Incident Log, Personnel Record, Reality Theory Notes, Additional
+ Notes, File Metadata)
+- RCT Format = containment / research / transformation live file (CO Block, RE Block, TR Block)
 - 004-Series = amnestic compound reference derived from AFD-NB-004
- 12 Log Categories = Recovery & Discovery, Interview & Testimony, Experiment & Testing,
- Incident
- & Breach, Exploration
- & Survey, Research & Analysis, Recovered Document, Behavioral & Observation, Transformation & Utilization,
- Communication & Correspondence, Audio/Video/Sensor, Personal & Recovered Journal
+- 12 Log Categories = Recovery & Discovery, Interview & Testimony, Experiment & Testing, Incident & Breach,
+ Exploration & Survey, Research & Analysis, Recovered Document, Behavioral & Observation, Transformation &
+ Utilization, Communication & Correspondence, Audio/Video/Sensor, Personal & Recovered Journal
 
 #### Major Installation Anchors
 - ACT-SITE-01-US-W = Redwood Veil Complex
@@ -3733,7 +3703,7 @@ What this book now contains:
 - Complete transformation viability scale with authorization protocol, prohibition conditions, required proof, and
  unstable asset conditions
 - Full containment procedure writing standard with all structure categories explained
- Full breach logic, breach response priority, Broken Masquerade Protocol, REGRESSION Protocol, and termination rule
+- Full breach logic, breach response priority, Broken Masquerade Protocol, REGRESSION Protocol, and termination rule
 - Observation restrictions and breach states
 - Information suppression and redaction format
 - Complete twelve-category anomaly log system with selection rules and naming standard
@@ -3743,21 +3713,15 @@ What this book now contains:
 - Full global site registry (5 major sites with complete registry entries)
 - Full supporting sub-site registry (5 sub-sites with complete entries)
 - Complete GOI doctrine (qualification, designation, classification stack, file standard, dual filing)
- Full sample GOIs (GAA, A-GA, Anstrall Market, Children of the Deep, DREAM .INC,
- Liberty
- Freedoms) with complete
+- Full sample GOIs (GAA, A-GA, Anstrall Market, Children of the Deep, DREAM .INC, Liberty Freedoms) with complete
  classification stacks
- Complete historical origin (ERE, first signs, first deployment, ENTITY-000, founding, ABYSS Floor construction, first
- doctrine, transition to modern A.C.T)
+- Complete historical origin (ERE, first signs, first deployment, ENTITY-000, founding, ABYSS Floor construction,
+ first doctrine, transition to modern A.C.T)
 - Foundational anomaly case study: ITHYOS, The World-Sleeper (ENTITY-000 / AFD-CH-000)
- Foundational anomaly case study: NEMNOLIA, The Golden Veil / The Forgetting Bloom (UFD-NB-004
- /
- AFD-NB-004)
+- Foundational anomaly case study: NEMNOLIA, The Golden Veil / The Forgetting Bloom (UFD-NB-004 / AFD-NB-004)
 - Complete 004-Series Amnestic Compound Reference (004-A through 004-H with composition, effects, failure risks,
  authorization, and medical warnings)
- Operational doctrine sequence (DETECT > VERIFY > CONCEAL > CONTAIN > ASSESS >
- RESEARCH >
- TRANSFORM > MAINTAIN)
+- Operational doctrine sequence (DETECT > VERIFY > CONCEAL > CONTAIN > ASSESS > RESEARCH > TRANSFORM > MAINTAIN)
 - Internal philosophy
 - Operational culture and division function in daily practice
 - Complete glossary of core terms

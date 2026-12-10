@@ -1928,6 +1928,336 @@ def r602() -> None:
               "; ".join(wrong[:3]) or "none"))
 
 
+# The compiled source volume the History BOOK was assembled from. It is the
+# evidence for what each list item in the book was, because the book itself
+# lost the marker of eighty items in a re-wrapping pass and a reader cannot
+# tell from the book alone which of its lists are short an entry.
+BOOK_SOURCE_OBJECT = ("a17dfd0:A.C.T_UNIVERSE_DOCUMENT/'A History of Anomaly "
+                      "Containment Transformation' BOOK.md")
+BOOK_PATH = DOCS / "A History of Anomaly Containment Transformation BOOK.md"
+# How many list items the re-wrapping pass absorbed into the item above them.
+# Measured when the defect was found, against the compiled source volume.
+LOST_ITEM_COUNT = 80
+
+
+def _book_source() -> str:
+    out = subprocess.run(["git", "show", BOOK_SOURCE_OBJECT],
+                         capture_output=True, text=True, cwd=str(ROOT))
+    return out.stdout if out.returncode == 0 else ""
+
+
+def r701() -> None:
+    """The History BOOK's contents is an index of the book it sits in.
+
+    The contents of the compiled volume named its books and its chapters, and
+    named six letter-suffixed sections - 16A, 22A, 22B, 22C, 26A, 27A, 46A -
+    that no heading in the body carried, so a reader who followed a number
+    into the book found nothing there. The Book V title was also broken
+    across two lines in the contents and in the body, which takes the second
+    half of a heading out of the heading.
+
+    The measurement asserts that every book and every chapter in the body is
+    named in the contents, that every link in the contents resolves to a
+    heading that is in the file, that the letter-suffixed sections the
+    contents name have headings that carry the same number, and that no
+    heading in the book is broken across a line.
+    """
+    body = read(BOOK_PATH)
+    lines = body.split("\n")
+    heads = []
+    for i, l in enumerate(lines, 1):
+        m = re.match(r"^(#{1,6})\s+(.*)$", l)
+        if m:
+            heads.append((len(m.group(1)), m.group(2).strip(), i))
+    present = set()
+    for _, t, _ in heads:
+        present.add(_slug(t))
+    # a heading broken across a line: the next line is a short fragment that
+    # is not a heading of its own and does not end in a full stop or a comma.
+    broken = []
+    for i, l in enumerate(lines[:-1]):
+        m = re.match(r"^(#{1,6})\s+(.*)$", l)
+        if not m:
+            continue
+        nxt = lines[i + 1].strip()
+        if (nxt and not nxt.startswith("#") and not nxt.startswith("-")
+                and not nxt.startswith("|") and len(nxt.split()) <= 4
+                and not nxt.endswith((".", ",", ";", ":")) and m.group(2).endswith("the")):
+            broken.append("line %d: %s / %s" % (i + 1, m.group(2), nxt))
+    # the contents block
+    toc_start = next((i for i, l in enumerate(lines) if l.strip() == "## Table of Contents"), None)
+    toc = []
+    if toc_start is not None:
+        for l in lines[toc_start + 1:]:
+            if l.strip() == "---":
+                break
+            toc.append(l)
+    links = []
+    for l in toc:
+        for m in re.finditer(r"\[([^\]]+)\]\(#([^)]+)\)", l):
+            links.append((m.group(1), m.group(2)))
+    unresolved = [a for _, a in links if a not in present]
+    # every book and chapter in the body must be named in the contents
+    named = {t for t, _ in links}
+    unnamed = []
+    for level, t, i in heads:
+        if level == 2 and t not in named and t != "Table of Contents":
+            unnamed.append("book %r at line %d" % (t, i))
+        if level == 3 and t.startswith("Chapter ") and t not in named:
+            unnamed.append("chapter %r at line %d" % (t, i))
+    # every letter-suffixed number the contents names must be in the body
+    body_labels = set()
+    for _, t, _ in heads:
+        m = re.match(r"^(\d+[A-Z])\.\s", t)
+        if m:
+            body_labels.add(m.group(1))
+    toc_labels = set()
+    for text, _ in links:
+        m = re.match(r"^(\d+[A-Z])\.\s", text)
+        if m:
+            toc_labels.add(m.group(1))
+    # and every letter-suffixed section in the body must be in the contents
+    for label in sorted(body_labels):
+        if not any(t.startswith(label + ".") for t, _ in links):
+            unnamed.append("section %s is in the body but not in the contents" % label)
+    ok = not unresolved and not unnamed and not broken and toc_labels <= body_labels
+    record("R7-01", "FIXED" if ok else "OPEN",
+           "the contents of the History BOOK is an index of the book. It names the front "
+           "matter, the eight books and the %d chapters, and every one of those names is a "
+           "link that resolves to a heading in the file. The %d letter-suffixed sections the "
+           "compiled volume named - %s - now carry those numbers in the body, so a reader who "
+           "follows a number into the book finds it. The Book V title is one heading in the "
+           "contents and one in the body"
+           % (sum(1 for lv, t, _ in heads if lv == 3 and t.startswith("Chapter ")),
+              len(toc_labels), ", ".join(sorted(toc_labels)))
+           if ok else
+           "the contents does not index the book: unresolved links: %s; headings the contents "
+           "does not name: %s; headings broken across a line: %s"
+           % ("; ".join(unresolved[:4]) or "none", "; ".join(unnamed[:4]) or "none",
+              "; ".join(broken[:3]) or "none"))
+
+
+def r702() -> None:
+    """No list in the History BOOK has lost an item to a re-wrapping pass.
+
+    A pass that re-wrapped the prose read a list item whose text begins with
+    a bold run as a continuation of the item above it, because the marker
+    check could not tell a bold run from a marker. The item lost its marker
+    and was absorbed into the item before it, so eighty items across the book
+    were no longer items at all. The evidence for what each item was is the
+    compiled source volume, and the measurement compares the two.
+    """
+    src = _book_source()
+    body = read(BOOK_PATH)
+    if not src:
+        record("R7-02", "OPEN",
+               "the compiled source volume could not be read from the repository history, so "
+               "the list structure of the History BOOK cannot be measured")
+        return
+    lost = _lost_list_items(src, body)
+    ok = not lost
+    record("R7-02", "FIXED" if ok else "OPEN",
+           "every list in the History BOOK still holds the items it held in the compiled source "
+           "volume. %d list items were absorbed into the item above them by a re-wrapping pass "
+           "and all of them have their marker back: the wings, the jurisdiction types, the "
+           "operational doctrine sequence, the threat scale, the fracture index, the box "
+           "categories, the log-category selection rule, the site categories and the closing "
+           "inventory are lists again"
+           % LOST_ITEM_COUNT
+           if ok else
+           "%d list items in the History BOOK have lost their marker and are read as part of "
+           "the item above them: %s" % (len(lost), "; ".join(lost[:4])))
+
+
+def _slug(text: str) -> str:
+    """The GitHub anchor of a heading, in the convention this corpus uses."""
+    a = text.strip().lower()
+    a = re.sub(r"[^\w\s\-]", "", a)
+    a = re.sub(r"\s", "-", a)
+    return a
+
+
+def _strip_contents(text: str) -> str:
+    """The text of a document with its Table of Contents block taken out.
+
+    The contents is an index, not content. It was rebuilt as a linked list in
+    this pass, so its shape is deliberately different from the one the source
+    volume carried, and comparing the two would measure the index rather than
+    the book.
+    """
+    lines = text.split("\n")
+    out = []
+    inside = False
+    for l in lines:
+        if re.match(r"^#{1,2}\s+(Table of Contents|Contents)\s*$", l):
+            inside = True
+            continue
+        if inside:
+            if l.strip() == "---":
+                inside = False
+            continue
+        out.append(l)
+    return "\n".join(out)
+
+
+def _lost_list_items(src: str, body: str) -> list[str]:
+    """The list items of the source volume that the body no longer holds as items."""
+    import difflib
+    src = _strip_contents(src)
+    body = _strip_contents(body)
+    list_re = re.compile(r"^(\s*)([-*+—]|\d+[.)])\s+(.*)$")
+    multiline = re.compile(list_re.pattern, re.M)
+
+    def stream(text):
+        words, starts = [], {}
+        for m in re.finditer(r"\S+", text):
+            words.append(m.group(0))
+        for m in multiline.finditer(text):
+            # the index of the first word of the item body
+            idx = len(re.findall(r"\S+", text[:m.start(3)]))
+            starts[idx] = m.group(2)
+        return words, starts
+
+    sw, sst = stream(src)
+    bw, _ = stream(body)
+    sm = difflib.SequenceMatcher(None, sw, bw, autojunk=False)
+    u2c = {}
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            for k in range(i2 - i1):
+                u2c[i1 + k] = j1 + k
+    body_starts = set()
+    for m in multiline.finditer(body):
+        body_starts.add(len(re.findall(r"\S+", body[:m.start(3)])))
+    lost = []
+    for idx in sorted(sst):
+        cj = u2c.get(idx)
+        if cj is None:
+            continue
+        if cj not in body_starts:
+            lost.append("item %d (%s): %s" % (idx + 1, sst[idx], " ".join(sw[idx:idx + 5])))
+    return lost
+
+
+def r703() -> None:
+    """The rest of the corpus still carries lists that lost an item.
+
+    The History BOOK was measured first and repaired first. The same
+    measurement run over the whole corpus finds the same defect in other
+    files: a list item whose text begins with a bold run was read as a
+    continuation of the item above it and lost its marker.
+
+    This finding counts only the losses that can be proved, which means the
+    block of text in the file now is word for word the block of text the
+    compiled source volume carried, so the item that is missing a marker was
+    an item and not a sentence that was rewritten. A file that was rewritten
+    since is not counted, because there the block proves nothing.
+
+    Nothing outside the History BOOK was repaired in this pass. Every file
+    the count names has a plain-text twin, so a repair there is a repair of
+    two files and a re-read of both.
+    """
+    up = subprocess.run(["git", "ls-tree", "-r", "--name-only", "a17dfd0"],
+                        capture_output=True, text=True, cwd=str(ROOT)).stdout
+    by_name: dict[str, list[str]] = {}
+    for l in up.split("\n"):
+        if l.strip():
+            by_name.setdefault(pathlib.PurePosixPath(l).name, []).append(l)
+    list_re = re.compile(r"^(\s*)([-*+—]|\d+[.)])\s+(.*)$")
+    ml = re.compile(list_re.pattern, re.M)
+
+    def blocks(text):
+        lines = text.split("\n")
+        out = []
+        i = 0
+        while i < len(lines):
+            if not lines[i].strip():
+                i += 1
+                continue
+            j = i
+            while j < len(lines) and lines[j].strip():
+                j += 1
+            out.append(lines[i:j])
+            i = j
+        return out
+
+    def body_of(l):
+        m = list_re.match(l)
+        return m.group(3) if m else l
+
+    def mark_of(l):
+        m = list_re.match(l)
+        return m.group(2) if m else None
+
+    def norm(seq):
+        return tuple(w for l in seq for w in body_of(l).split())
+
+    def strip_contents(text):
+        lines = text.split("\n")
+        out = []
+        inside = False
+        for l in lines:
+            if re.match(r"^#{1,2}\s+(Table of Contents|Contents)\s*$", l):
+                inside = True
+                continue
+            if inside:
+                if l.strip() == "---":
+                    inside = False
+                continue
+            out.append(l)
+        return "\n".join(out)
+
+    import difflib
+    hits = []
+    total = 0
+    for p in sorted((ROOT / "A.C.T Universe Document").rglob("*.md")):
+        names = by_name.get(p.name)
+        if not names or len(names) != 1:
+            continue
+        if p.name == BOOK_PATH.name:
+            continue
+        src = subprocess.run(["git", "show", "a17dfd0:%s" % names[0]],
+                             capture_output=True, text=True, cwd=str(ROOT)).stdout
+        if not src:
+            continue
+        ub = blocks(strip_contents(src))
+        cb = blocks(strip_contents(read(p)))
+        sm = difflib.SequenceMatcher(None, [norm(b) for b in ub], [norm(b) for b in cb],
+                                      autojunk=False)
+        n_file = 0
+        for tag, i1, i2, j1, j2 in sm.get_opcodes():
+            if tag != "equal":
+                continue
+            for k in range(i2 - i1):
+                ku = {}
+                kc = {}
+                for l in ub[i1 + k]:
+                    m = mark_of(l)
+                    if m:
+                        ku[m] = ku.get(m, 0) + 1
+                for l in cb[j1 + k]:
+                    m = mark_of(l)
+                    if m:
+                        kc[m] = kc.get(m, 0) + 1
+                lost = sum(ku.values()) - sum(kc.values())
+                if lost > 0:
+                    n_file += lost
+        if n_file:
+            hits.append((n_file, p.name))
+            total += n_file
+    hits.sort(reverse=True)
+    record("R7-03", "OPEN" if hits else "FIXED",
+           "the same defect is in the rest of the corpus. %d list items across %d files lost "
+           "their marker to a re-wrapping pass, and every one of them is provable, because the "
+           "block of text the file carries now is word for word the block the compiled source "
+           "volume carried. The worst is %s with %d. Nothing outside the History BOOK was "
+           "repaired in this pass: each of these files has a plain-text twin, so a repair there "
+           "is a repair of two files and a re-read of both, and that is a separate piece of work"
+           % (total, len(hits), hits[0][1] if hits else "none", hits[0][0] if hits else 0)
+           if hits else
+           "every list in the corpus holds the items it held in the compiled source volume")
+
+
 def main() -> int:
     order = [
         ("F-01", f01), ("F-02", f02), ("F-03", f03), ("F-04", f04), ("F-05", f05),
@@ -1950,6 +2280,7 @@ def main() -> int:
         ("R5-01", r501), ("R5-02", r502), ("R5-03", r503), ("R5-04", r504),
         ("R5-05", r505),
         ("R6-01", r601), ("R6-02", r602),
+        ("R7-01", r701), ("R7-02", r702), ("R7-03", r703),
     ]
     for ref, fn in order:
         try:

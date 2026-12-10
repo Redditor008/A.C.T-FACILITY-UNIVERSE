@@ -121,7 +121,7 @@ A.C.T-FACILITY-UNIVERSE/
 │   │       └── Floor Dossier/      46 individual floor dossiers
 │   ├── A.C.T .txt Document/        plain-text twins of the doctrine
 │   ├── Junior Handbook/            orientation for new junior staff
-│   └── 'A History of …' BOOK.md    the in-universe history, md only
+│   └── A History of … BOOK.md      the in-universe history, md only
 │
 ├── A.C.T Anomaly Creation Rule/   in-world generation standards and canonical terms
 ├── AI OPERATIONS RULES/           rules and generation guides for AI agents

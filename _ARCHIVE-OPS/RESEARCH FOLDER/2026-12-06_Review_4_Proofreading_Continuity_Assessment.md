@@ -9,11 +9,12 @@ defect than it describes, and it missed two real defects that the same files con
 questions are left for the owner, because each of them would change canon hierarchy, archive drift, title authority or
 in-world voice.
 
-**The measurement:** **70 findings** across all six reviews — **49 fixed, 16 open, 2 partial, 2 false, 1 stale**. The
-first 48 are Reviews 1, 2 and 3 and they did not move: 31 fixed, 13 open, 2 partial, 2 false. Review 4 adds 15
+**The measurement:** **73 findings** across all seven reviews — **51 fixed, 17 open, 2 partial, 2 false, 1 stale**.
+The first 48 are Reviews 1, 2 and 3 and they did not move: 31 fixed, 13 open, 2 partial, 2 false. Review 4 adds 15
 findings: 11 fixed, 3 open, 1 stale. The fresh review of `42a8054` adds 5: 5 fixed, 0 open. Its assessment is
 `2026-12-06_Fresh_Review_42a8054_Assessment.md`. The site and floor review of `1895c3b` adds 2: 2 fixed, 0 open. Its
-assessment is `2026-12-07_Site_and_Floor_Review_Assessment.md`.
+assessment is `2026-12-07_Site_and_Floor_Review_Assessment.md`. The History BOOK layout pass adds 3: 2 fixed, 1 open.
+Its assessment is `2026-12-08_History_Book_Layout_Assessment.md`.
 
 **Two of the five questions this memo originally put to the owner were not questions.** The corpus answered both, and
 the answers were sitting in files the preview never opened. That is recorded in section 2.7 rather than quietly
@@ -429,18 +430,18 @@ metadata. It was report-only and it stopped short of changing anything. Its asse
 **R6-01 — the ABYSS rule below F-1 belongs to the main Facility, and it now says so.** The root README and the
 designation reference stated that below `F-1` only the ABYSS access route continues, with no site-specific exception,
 while four of the nine F-1 floor dossiers say in terms that there is no abyssal access beneath their installation and
-describe permafrost, utility routing, island geology or deep-earth sensor arrays instead. The controlling doctrine
-had already settled the scope. The breach-response rule in the Anomaly Classification Manual defines F-1 as the
-deepest numbered floor of the main Facility, and the historical doctrine places the ABYSS foundation below the main
-Facility. The general statement was the wrong side of the record, and the review was right to refuse to decide the
-question from the dossiers alone.
+describe permafrost, utility routing, island geology or deep-earth sensor arrays instead. The controlling doctrine had
+already settled the scope. The breach-response rule in the Anomaly Classification Manual defines F-1 as the deepest
+numbered floor of the main Facility, and the historical doctrine places the ABYSS foundation below the main Facility.
+The general statement was the wrong side of the record, and the review was right to refuse to decide the question from
+the dossiers alone.
 
 Four live statements were narrowed to the main Facility, each in its Markdown edition and in its plain-text twin: the
 root README, the universe README, the continuity policy and the designation reference. Each now says that below F-1
 the ABYSS access route continues at the main Facility, and that another installation has its own local sub-F-1 works.
 Nothing was added to the regional dossiers, no ABYSS route was invented beneath a numbered installation, and no local
-utility, permafrost, geological or sensor infrastructure was touched. The ITHYOS seismic dossier was left alone: it
-is a Primary Facility record and its ABYSS mentions are already correctly scoped.
+utility, permafrost, geological or sensor infrastructure was touched. The ITHYOS seismic dossier was left alone: it is
+a Primary Facility record and its ABYSS mentions are already correctly scoped.
 
 **R6-02 — `SITE TYPE` is one exclusive registry class, and the records now follow the registry.** The Global Site
 Registry assigns Regional Site to all five numbered installations, and no Primary Site installation is registered at
@@ -454,9 +455,9 @@ The class definitions themselves were not rewritten, because the review did not 
 repaired was the prose that could mislead a later pass: the designation reference, the site doctrine, the site
 registry standard and the Global Site Registry now state that the classes are exclusive and that the five numbered
 installations are Regional Sites, and the passages that called the numbered sites "primary SITES" now say "numbered
-SITES" or "parent SITE". The anomaly-generation guide, which is where an AI writing a new record reads its
-vocabulary, now says that `SITE TYPE` holds one class, that it is the class of the installation named in
-`CONTAINMENT SITE`, and that a numbered SITE is never a Primary Site.
+SITES" or "parent SITE". The anomaly-generation guide, which is where an AI writing a new record reads its vocabulary,
+now says that `SITE TYPE` holds one class, that it is the class of the installation named in `CONTAINMENT SITE`, and
+that a numbered SITE is never a Primary Site.
 
 **The instrumentation carries both, and both were proved to fire.** `R6-01` reads the four live floor statements
 sentence by sentence and fails if any of them states the ABYSS rule without the main Facility in the same sentence,
@@ -465,12 +466,48 @@ remembered list, then checks every live `SITE TYPE` field against the class of t
 `CONTAINMENT SITE` names. Each was proved by reintroducing the defect it catches and watching the finding go back to
 `OPEN`.
 
-**A second sweep closed the guard-rail gaps the first pass left.** The first pass repaired the documents that
-describe the site network. A follow-up sweep found five documents a record is actually written from that did not carry
-the single-class rule and could still produce the stale label: the Anomaly Classification Manual's section on site
-integration in anomaly files, both anomaly record templates, the site doctrine's Site Type field specification and
-the History BOOK's Site Categories section. All five now state it, each in its own vocabulary, and `R6-02` reads all
-five and fails if any of them stops. The archived classification manual was left alone, because it is evidence.
+**A second sweep closed the guard-rail gaps the first pass left.** The first pass repaired the documents that describe
+the site network. A follow-up sweep found five documents a record is actually written from that did not carry the
+single-class rule and could still produce the stale label: the Anomaly Classification Manual's section on site
+integration in anomaly files, both anomaly record templates, the site doctrine's Site Type field specification and the
+History BOOK's Site Categories section. All five now state it, each in its own vocabulary, and `R6-02` reads all five
+and fails if any of them stops. The archived classification manual was left alone, because it is evidence.
+
+### 5.7 The History BOOK, laid out as a book (R7-01, R7-02, R7-03)
+
+A seventh pass was asked to make the explicit `BOOK` file read as a book where that is supportable, and to repair
+three named defects in it: the Book V heading that was broken across two lines in the contents and in the body, the
+seven letter-suffixed numbers the contents named that no heading in the body carried, and the closing inventory that
+had lost five of its thirty-four bullets. Its assessment is `2026-12-08_History_Book_Layout_Assessment.md`.
+
+**The substance needed no work and did not get any.** The book was read end to end first: it already had a title
+statement, a compiler's preface, a reader's orientation, a contents, eight Books, fifty chapters and a closing
+assessment, and its doctrine is intact. The pass changed its arrangement. The root README's rule that the BOOK is
+Markdown-only was left exactly as it was, and no plain-text twin was created.
+
+**R7-01 — the contents is now an index of the book it sits in.** The Book V title is one heading in the contents and
+one in the body. The numbers the contents named are in the body: `16A` and `16B`, `22A` to `22E`, `26A` to `26F`,
+`27A` and `46A`, with `28A` already a chapter. Where one contents entry had named a group of headings, each heading in
+the group took the next number of the same series, because the book already numbers its subsections with letters. The
+contents was rebuilt as a linked, nested list, and every link resolves to a heading that is in the file.
+
+**R7-02 — no list in the book has lost an item.** Measuring the closing inventory turned up eighty list items across
+the book that had lost their marker to a re-wrapping pass and were read as continuation lines of the item above them.
+The wings, the jurisdiction types, the operational doctrine sequence, the threat scale, the fracture index, the box
+categories, the log-category selection rule, the site categories and the closing inventory are lists again. The
+evidence for what each item was is the compiled source volume held in the repository history, and every affected block
+of text in the book today is word for word the block that volume carried. The wording did not move: 24,094 words
+before the repair, 24,094 after, and the two sequences are identical once the markers are set aside.
+
+**R7-03 — the same defect is in the rest of the corpus, and it is measured rather than repaired.** The same
+measurement over the whole corpus finds 573 list items across 55 files that lost their marker, every one of them
+provable by the same test. Nothing outside the History BOOK was repaired in this pass: each of those files has a
+plain-text twin, so a repair there is a repair of two files and a re-read of both. That is a separate piece of work,
+and it is carried as an open finding rather than folded into a pass that was asked to lay out one book.
+
+**Both new guards were proved to fire.** A marker was stripped from the Recovery Division entry and `R7-02` named it;
+the Book V title was split across two lines again and `R7-01` named the heading and the link that stopped resolving.
+Both were restored.
 
 ---
 
@@ -480,7 +517,7 @@ Every figure in this memo was measured on 2026-12-06 against the working tree.
 
 | Instrument | Result | Exit |
 |---|---|---|
-| `measure_review_findings.py` | 70 findings measured: 49 fixed, 16 open, 2 partial, 2 false, 1 stale | 0 |
+| `measure_review_findings.py` | 73 findings measured: 51 fixed, 17 open, 2 partial, 2 false, 1 stale | 0 |
 | `ci_check.py` | 49 defect keys checked, all read 0 | 0 |
 | `gate_audit.py` | 50 gates tested, 50 fired, 0 blind | 0 |
 | `validate_goi_register.py` | 30 register rows, 30 dossiers, 44 reserved numbers, 330 field comparisons, 0 problems | 0 |
@@ -504,10 +541,10 @@ it measures instead of a remembered one.
 corpus rather than a remembered list. `R6-01` reads the four live floor statements sentence by sentence and fails if
 any of them states the ABYSS rule without naming the main Facility in the same sentence, and it fails if any floor
 dossier claims an ABYSS access route beneath its own installation. `R6-02` parses the Global Site Registry for the
-class of each numbered installation and then checks every live `SITE TYPE` field against the class of the
-installation named in that record's own `CONTAINMENT SITE` field. The measure of the ABYSS scope is at sentence
-level on purpose: at paragraph level a sentence that says only the ABYSS route continues would have passed as long
-as some other sentence in the same paragraph mentioned the main Facility, which is the form the defect took.
+class of each numbered installation and then checks every live `SITE TYPE` field against the class of the installation
+named in that record's own `CONTAINMENT SITE` field. The measure of the ABYSS scope is at sentence level on purpose:
+at paragraph level a sentence that says only the ABYSS route continues would have passed as long as some other
+sentence in the same paragraph mentioned the main Facility, which is the form the defect took.
 
 **One scope rule was learned the hard way again.** The first version of the policy-path check treated every fenced
 block as a list of paths, and so reported the policy's prose fences — "Site Dossier collection, Central Archive" — as
@@ -518,8 +555,8 @@ dead pointers. A fenced entry is a path only when it opens with a real root of t
 
 ## 7. Scope note — what this memo does not claim
 
-- It does **not** claim the corpus is now clean. Sixteen findings are open across the six reviews, three of them from
-  this preview.
+- It does **not** claim the corpus is now clean. Seventeen findings are open across the seven reviews, three of them
+  from this preview.
 - It does **not** claim every question it put to the owner was a real question. Two of the five were answered by the
   corpus itself, in section 2.7, and the correction is recorded rather than dropped.
 - It does **not** claim the preview is wrong about the corpus. Five of its six confirmed findings reproduce, and two

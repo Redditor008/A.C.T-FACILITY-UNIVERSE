@@ -12132,3 +12132,80 @@ the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 
 The site and floor review's own fifth handoff step is still open and was not started: extending the logic review to
 site parent-dossier floor listings, site-to-anomaly manifests, access and containment transfers, and the remaining
 records. The recorded divergence in the Primary Site class definition is still the owner's to settle.
+
+## Prompt End Update — 2026-12-08, The History BOOK Laid Out As A Book: The Contents Reconciled, The Lists Given Their Markers Back, And The Same Defect Measured In Fifty-Five Other Files: Seventy-Three Findings, Fifty-One Fixed, Seventeen Open, Two Partial, Two False, One Stale
+
+Owner ruling: make the explicit BOOK file's style and organization read as a genuine book where supportable, repair the
+broken Book V heading, the contents/body numbering mismatch and the malformed closing inventory, preserve all canon
+text and meaning, and do not create or require a plain-text twin for BOOK-style material.
+
+### The book was already a book in substance and was not one in arrangement
+
+The file was read end to end before anything was changed. It already had a title statement, a compiler's preface, a
+reader's orientation, a contents, eight Books, fifty chapters and a closing assessment, and its doctrine is intact. The
+pass changed its arrangement and not one word of its content. The root README's rule that the BOOK is Markdown-only was
+left exactly as it was, and no plain-text twin was created: a book is read as a book, and a second copy of a hundred
+and seventy-nine kilobyte volume is a second copy to keep in step with the first.
+
+### The three named defects
+
+The Book V title was broken across two lines in the contents and in the body, which takes the second half of a heading
+out of the heading. Both occurrences are now one line.
+
+The contents named eight letter-suffixed sections and the body carried one of them. The body takes the number now, and
+where one contents entry had covered a group of headings, each heading in that group took the next number of the same
+series, because the book already numbers its subsections with letters. Sixteen A and B, twenty-two A to E, twenty-six
+A to F, twenty-seven A and forty-six A. The contents was rebuilt as a linked, nested list and every link resolves.
+
+The closing inventory had lost five of its thirty-four bullets. They are bullets again.
+
+### The fourth defect, found while measuring the third
+
+Eighty list items across the book had lost their marker to a re-wrapping pass that read a list item beginning with a
+bold run as a continuation of the item above it. The wings, the jurisdiction types, the operational doctrine sequence,
+the threat scale, the fracture index, the box categories, the log-category selection rule, the site categories and
+the closing inventory are lists again.
+
+The evidence for what each item was is the compiled source volume held in the repository history, and every affected
+block of text in the book today is word for word the block that volume carried. The wording did not move: twenty-four
+thousand ninety-four words before the repair, twenty-four thousand ninety-four after, and the two sequences are
+identical once the markers are set aside.
+
+### The residual is measured and left alone
+
+The same measurement over the whole corpus finds five hundred and seventy-three list items across fifty-five files
+that lost their marker, every one of them provable by the same test. Nothing outside the History BOOK was repaired in
+this pass. Each of those files has a plain-text twin, so a repair there is a repair of two files and a re-read of both,
+and that is a separate piece of work with its own review. It is carried as R7-03, which reads open, so it is visible
+in the finding instrument rather than buried in a memo.
+
+### The guards are measured and were proved to fire
+
+R7-01 reads the contents and the headings and fails if a link does not resolve, if a Book or chapter is not named, if
+a letter-suffixed section is not named, or if a heading is broken across a line. R7-02 aligns the book with the
+compiled source volume and fails if any item the volume carried is no longer an item. A marker was stripped from the
+Recovery Division entry and R7-02 named it; the Book V title was split again and R7-01 named the heading and the link
+that stopped resolving. Both were restored.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-08_History_Book_Layout_Assessment.md` carries the pass in full, with the
+numbering table, the evidence for each repair and the scope note. The Review 4 assessment holds the extended matrix in
+place and its section 5.7 carries the three findings.
+
+### The verification run
+
+`measure_review_findings.py` reads seventy-three findings: fifty-one fixed, seventeen open, two partial, two false,
+one stale. `ci_check.py` reads forty-nine defect keys at zero. `gate_audit.py` reads fifty gates tested, fifty fired,
+zero blind. `validate_goi_register.py` reads thirty register rows, thirty dossiers, forty-four reserved numbers, three
+hundred and thirty field comparisons, zero problems. `validate_crosswalk_links.py` reads five hundred and ninety-nine
+links checked, zero unresolved. `MIXED_LIST_MARKERS` reads zero. `git diff --check` is clean.
+
+### Open
+
+The owner-gated items are unchanged: R4-06 on the production language in ninety-two archive notes, R4-09 on the water
+jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, which closes with OD-2, OD-1 on the dating
+rule for imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 on pairing gates outside
+the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 and R3-08. The one finding this pass
+adds is R7-03, and it is the largest of them: five hundred and seventy-three list items across fifty-five files that
+have lost an item each.
