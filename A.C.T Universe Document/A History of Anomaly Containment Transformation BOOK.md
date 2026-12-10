@@ -2328,6 +2328,11 @@ movement, witness routing, or controlled logistical continuity **Black Site** â€
 broadly acknowledged even inside the Facility, usually associated with sealed projects, prohibited research, or
 politically dangerous operations
 
+An installation holds one category, and the categories are exclusive. A Regional Site is not a Primary Site, and the
+two are never written together. The five numbered SITE installations are Regional Sites; the registry records no
+Primary Site installation at all, and "primary SITE" in older correspondence means a parent installation of the SITE
+series rather than the Primary Site category.
+
 #### Naming Logic
 Formal A.C.T site naming follows:
 - `ACT-SITE-XX-##-#`

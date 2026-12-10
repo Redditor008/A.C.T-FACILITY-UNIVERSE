@@ -227,11 +227,35 @@ Every one of these documents has a plain-text twin where the repository maintain
 the same pass, in its own local style rather than by regeneration. The designation reference's plain-text edition is
 hand-maintained and does not round-trip from its Markdown, so it was edited directly.
 
-The History BOOK's class definition was not changed. It defines Primary Site as "a major central installation with
+The History BOOK's class definition was not rewritten. It defines Primary Site as "a major central installation with
 broad authority, heavy divisional presence, and long-term strategic significance", which is the same definition the
-site doctrine carries, and it was not in dispute.
+site doctrine carries, and the definition itself was not in dispute.
 
-### 4.1 A divergence that is recorded rather than resolved
+### 4.1 A second sweep, because the rule has to live where a record is written
+
+The first sweep repaired the documents that *describe* the site network. A follow-up sweep checked the documents a
+record is actually **written from**, and found five places where the rule was missing. Every one of them could still
+produce the stale label, which is what the finding was about.
+
+| File | Passage | What it says now |
+|---|---|---|
+| `ACT_Anomaly_Classification_Manual.md` | 3.2.4 Site Integration in Anomaly Files | The doctrine that governs anomaly site metadata now states that Site Type holds one value and the classes are exclusive, that the value is the class the registry assigns to the installation named in Containment Site, and that a Regional Site is never written as a Primary Site |
+| `ACT_Anomaly_Standard_Format.md` | New SITE INTEGRATION NOTE section | The standard anomaly record template now carries the rule, in the same form the RCT template uses |
+| `ACT_Anomaly_RCT_Format.md` | SITE INTEGRATION NOTE | The RCT anomaly record template's note now carries the rule |
+| `ACT_Site_Doctrine_and_Installation_Structure.md` | Section 10, the Site Type field | The field specification now says one value, one class |
+| `A History of Anomaly Containment Transformation BOOK.md` | Site Categories | Now says an installation holds one category and the categories are exclusive, that the registry records no Primary Site installation, and that "primary SITE" in older correspondence means a parent installation of the SITE series |
+
+All five have a plain-text twin where the repository maintains one, and all five twins were changed in the same pass.
+
+**The archived classification manual was not touched.** It is the archive copy of the live manual and it is evidence.
+Its section on anomaly site metadata predates the rule and stays as it was filed, under policy 2.3, which treats
+unplanned drift between an archive copy and its source as a maintenance issue for Central Archive to declare rather
+than for a later pass to settle. The live edition is the source of record and now carries the rule.
+
+**The guard is measured, not asserted.** `R6-02` reads all five documents and fails if any of them stops stating the
+exclusivity, so the rule cannot quietly be dropped from the templates that generate the records.
+
+### 4.2 A divergence that is recorded rather than resolved
 
 The class definitions are not worded identically across the corpus, and this pass did not reconcile them because the
 review did not put them in question:
@@ -277,11 +301,14 @@ the main Facility, and the other two terms are checked as before.
   installation.
 - `R6-02` parses the Global Site Registry for the class of each numbered installation rather than trusting a
   remembered list, then checks every live `SITE TYPE` field against the class of the installation its own
-  `CONTAINMENT SITE` names, and fails if the doctrine does not state the exclusivity.
+  `CONTAINMENT SITE` names. It also fails if the doctrine, the anomaly classification manual, either anomaly record
+  template, the site doctrine or the History BOOK stops stating the exclusivity, so the rule cannot be dropped from
+  the documents a record is written from.
 
 Each was proved by reintroducing the defect it catches: the root README's unqualified sentence was restored and the
 Paper Flower record's class was put back, and the two findings went to `OPEN` with the exact sentence and the exact
-record named. Both were then restored.
+record named. Both were then restored. The guard check was proved the same way, by taking the rule out of the RCT
+template and watching `R6-02` name that document.
 
 **One measurement detail is worth keeping.** The ABYSS scope is measured at sentence level, and the first version of
 the measurement was at paragraph level. At paragraph level the defect passed, because the root README's Core Identity

@@ -251,6 +251,9 @@ The internal or operational codename used for shorthand reference.
 ### Site Type
 Primary Site / Regional Site / Sub-Site / Relay Site / Black Site
 
+One value, one class. The value is the class the Global Site Registry assigns to the installation, and the
+classes are exclusive: a Regional Site is not a Primary Site.
+
 ### Location
 Country and broad regional placement.
 

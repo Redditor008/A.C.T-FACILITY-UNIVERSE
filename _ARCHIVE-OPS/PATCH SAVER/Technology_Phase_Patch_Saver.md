@@ -12069,3 +12069,66 @@ One new item is recorded rather than closed: the class definition of Primary Sit
 designation reference, the site doctrine, the History BOOK and the anomaly-generation guide, and the anomaly shelf
 carries Primary Facility as a separate value for the central body. The metadata fix does not depend on which reading
 is right, so the divergence is written down for the owner rather than settled here.
+
+## Prompt End Update — 2026-12-07, The Second Sweep: The Site Type Rule Added To The Five Documents A Record Is Actually Written From: Seventy Findings, Forty-Nine Fixed, Sixteen Open, Two Partial, Two False, One Stale
+
+Owner ruling: sweep for anything the first pass left unfixed or unupdated, and finish it.
+
+### The rule was in the documents that describe the network and not in the documents that write the records
+
+The first pass repaired the site network's descriptive canon and corrected all seventy-eight stale metadata fields.
+A sweep of every live document that mentions Site Type found five more places where the single-class rule was
+missing, and every one of them could still produce the stale label. That is the same defect the finding was about,
+so it is not finished without them.
+
+The Anomaly Classification Manual is the doctrine that governs anomaly site metadata, and its section on site
+integration said only that records may include Containment Site, Site Type and Jurisdictional Authority fields. It
+now states that Site Type holds one value and the classes are exclusive, that the value is the class the registry
+assigns to the installation named in Containment Site, and that a Regional Site is never written as a Primary Site.
+The live edition and its plain-text twin were changed together.
+
+Both anomaly record templates now carry the rule. The RCT template's SITE INTEGRATION NOTE was extended, and the
+standard template gained the same section with a matching Contents entry. These are the forms a record is written
+from, so leaving them alone would have left the defect one form away from returning.
+
+The site doctrine's Site Type field specification and the History BOOK's Site Categories section now say the same
+thing in their own vocabulary. The BOOK calls the list categories rather than classes, which the measurement now
+accounts for.
+
+### The archive copy was left alone
+
+The archived classification manual is the archive copy of the live manual and it is evidence. Its section on anomaly
+site metadata predates the rule and stays as it was filed, under policy 2.3, which treats unplanned drift between an
+archive copy and its source as a maintenance issue for Central Archive to declare rather than for a later pass to
+settle. The live edition is the source of record.
+
+### The guard is measured
+
+R6-02 now reads all five documents and fails if any of them stops stating the exclusivity, so the rule cannot be
+dropped from the templates that generate the records. The guard check was proved by taking the rule out of the RCT
+template and watching R6-02 name that document, and it was then restored.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-07_Site_and_Floor_Review_Assessment.md` carries the second sweep as its new
+section 4.1, with the five-document table, the archive-copy decision and the guard.
+
+### The verification run
+
+`measure_review_findings.py` reads seventy findings: forty-nine fixed, sixteen open, two partial, two false, one
+stale. `ci_check.py` reads forty-nine defect keys at zero. `gate_audit.py` reads fifty gates tested, fifty fired,
+zero blind. `validate_goi_register.py` reads thirty register rows, thirty dossiers, forty-four reserved numbers, three
+hundred and thirty field comparisons, zero problems. `validate_crosswalk_links.py` reads five hundred and ninety-nine
+links checked, zero unresolved. `normalize_list_markers.py --check` reads zero mixed blocks and zero lines to fix.
+`restore_live_doctrines.py --check` exits zero and writes nothing. `git diff --check` is clean.
+
+### Open
+
+The owner-gated items are unchanged: R4-06 on the production language in ninety-two archive notes, R4-09 on the water
+jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, which closes with OD-2, OD-1 on the dating
+rule for imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 on pairing gates outside
+the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 and R3-08.
+
+The site and floor review's own fifth handoff step is still open and was not started: extending the logic review to
+site parent-dossier floor listings, site-to-anomaly manifests, access and containment transfers, and the remaining
+records. The recorded divergence in the Primary Site class definition is still the owner's to settle.

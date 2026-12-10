@@ -194,6 +194,12 @@ where within the A.C.T network it is housed, routed, or governed. For this reaso
 anomaly documentation may include Containment Site, Site Type, and Jurisdictional Authority fields. Site
 metadata is treated as containment-relevant archive logic rather than optional location flavor.
 
+Site Type holds one value, and the classes are exclusive. The value is the class the Global Site Registry assigns
+to the installation named in Containment Site. The five numbered SITE installations are Regional Sites, so an
+anomaly held at ACT-SITE-01 through ACT-SITE-05 is Regional Site, and an anomaly held at a sub-site is
+Sub-Site. A Regional Site is not a Primary Site, and the two are never written together. The controlling class
+definitions are in the Complete Designation and Class Reference.
+
 3.3 Designation Rules
 
 A.C.T uses three primary designation structures:

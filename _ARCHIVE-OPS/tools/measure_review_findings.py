@@ -1888,21 +1888,44 @@ def r602() -> None:
     # the doctrine has to say the classes are exclusive, or the records would
     # carry a rule no document states
     exclusive = "the classes are exclusive" in " ".join(doctrine.split())
-    ok = registry_covers and exclusive and not wrong and checked == 120
+    # and the same rule has to be stated everywhere a record is written, or a
+    # writer working from the archive's own templates could put the stale label
+    # back. These are the documents a record is actually written from.
+    guards = {
+        "anomaly classification manual":
+            read(MDDOC / "ACT_Anomaly_Classification_Manual.md"),
+        "anomaly standard format":
+            read(MDDOC / "ACT_Anomaly_Standard_Format.md"),
+        "anomaly RCT format":
+            read(MDDOC / "ACT_Anomaly_RCT_Format.md"),
+        "site doctrine":
+            read(MDDOC / "ACT_Site_Doctrine_and_Installation_Structure.md"),
+        "history BOOK":
+            read(DOCS / "A History of Anomaly Containment Transformation BOOK.md"),
+    }
+    # the History BOOK calls the same list "categories" rather than "classes",
+    # so the check reads the concept and not the word
+    unguarded = [name for name, body in guards.items()
+                 if not re.search(r"(?i)(classes|categories) are exclusive",
+                                  " ".join(body.split()))]
+    ok = registry_covers and exclusive and not unguarded and not wrong and checked == 120
     record("R6-02", "FIXED" if ok else "OPEN",
            "SITE TYPE holds one registry class and the records follow the registry. The Global "
            "Site Registry assigns Regional Site to all five numbered installations, the "
            "designation reference and the site registry standard now state that the classes are "
            "exclusive, and all %d live SITE TYPE fields across the four anomaly editions match "
            "the class of the installation named in their own CONTAINMENT SITE field. The "
-           "containment designations, the box classes and the prose of every record were left "
-           "exactly as they were"
+           "anomaly classification manual, both anomaly record templates, the site doctrine and the "
+           "History BOOK all state the same rule, so a writer working from the archive's own "
+           "documents cannot put the stale label back. The containment designations, the box classes "
+           "and the prose of every record were left exactly as they were"
            % checked
            if ok else
            "the site-type classes are not closed: registry covers all five numbered sites=%s, "
-           "doctrine states exclusivity=%s, %d SITE TYPE fields checked, %d disagree with the "
-           "registry: %s"
-           % (registry_covers, exclusive, checked, len(wrong), "; ".join(wrong[:3]) or "none"))
+           "doctrine states exclusivity=%s, documents that state it but do not: %s, %d SITE TYPE "
+           "fields checked, %d disagree with the registry: %s"
+           % (registry_covers, exclusive, ", ".join(unguarded) or "none", checked, len(wrong),
+              "; ".join(wrong[:3]) or "none"))
 
 
 def main() -> int:

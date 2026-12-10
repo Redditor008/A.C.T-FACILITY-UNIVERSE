@@ -346,6 +346,12 @@ RCT-format anomaly records should include the installation body responsible for 
 the exact site designation, the site type, and the jurisdictional authority overseeing containment. This keeps live
 Containment / Research / Transformation review aligned with wider A.C.T site doctrine.
 
+One value, one class. SITE TYPE holds a single registry class, and the classes are exclusive. The value is the
+class the Global Site Registry assigns to the installation named in CONTAINMENT SITE: an anomaly held at
+ACT-SITE-01 through ACT-SITE-05 is Regional Site, and an anomaly held at a sub-site is Sub-Site. Never
+write "Primary Site" for a numbered SITE. The controlling definitions are in
+ACT_Complete_Designation_and_Class_Reference.md and the Global Site Registry.
+
 +--------------------------------------------------------------------------------------------------------------------+
 
 BLOCK REFERENCE

@@ -304,6 +304,7 @@ DESIGNATION HISTORY: [UFD-XX-### → AFD-XX-###]
 - [FIELD TYPE CODE REFERENCE](#field-type-code-reference)
 - [DESIGNATION FORMAT](#designation-format)
 - [EXAMPLE TEST ANOMALY](#example-test-anomaly)
+- [SITE INTEGRATION NOTE](#site-integration-note)
 
 ## FILE SAVING CONVENTION
 
@@ -400,3 +401,14 @@ is the truth.*
 Reference example anomaly created for format testing:
 - I-AM-A-Test-AFD-OB-001, Archive Record
 - I AM A Test AFD OB 001, Archive Record
+
+## SITE INTEGRATION NOTE
+
+Standard-format anomaly records should identify the installation body responsible for the anomaly. Where applicable,
+list the exact site designation, the site type, and the jurisdictional authority overseeing containment.
+
+**One value, one class.** `SITE TYPE` holds a single registry class, and the classes are exclusive. The value is the
+class the Global Site Registry assigns to the installation named in `CONTAINMENT SITE`: an anomaly held at
+`ACT-SITE-01` through `ACT-SITE-05` is **Regional Site**, and an anomaly held at a sub-site is **Sub-Site**. Never
+write "Primary Site" for a numbered SITE. The controlling definitions are in
+`ACT_Complete_Designation_and_Class_Reference.md` and the Global Site Registry.

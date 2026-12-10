@@ -465,6 +465,13 @@ remembered list, then checks every live `SITE TYPE` field against the class of t
 `CONTAINMENT SITE` names. Each was proved by reintroducing the defect it catches and watching the finding go back to
 `OPEN`.
 
+**A second sweep closed the guard-rail gaps the first pass left.** The first pass repaired the documents that
+describe the site network. A follow-up sweep found five documents a record is actually written from that did not carry
+the single-class rule and could still produce the stale label: the Anomaly Classification Manual's section on site
+integration in anomaly files, both anomaly record templates, the site doctrine's Site Type field specification and
+the History BOOK's Site Categories section. All five now state it, each in its own vocabulary, and `R6-02` reads all
+five and fails if any of them stops. The archived classification manual was left alone, because it is evidence.
+
 ---
 
 ## 6. The verification run

@@ -205,6 +205,8 @@ Site Designation = official coded identifier
 Codename = internal or operational codename
 Site Type = Primary Site / Regional Site / Sub-Site / Relay Site /
 Black Site
+One value, one class. The value is the class the Global Site Registry assigns to the installation, and the
+classes are exclusive: a Regional Site is not a Primary Site.
 Location = country and broad regional placement
 Command Authority = who governs the site directly
 Primary Function = why the site exists
