@@ -124,7 +124,8 @@ A.C.T assessment identifies these functional layers:
 - signal rooms that preserve emergency calls, siren activation logs, and responder radio traffic;
 - family-notification clerks who keep relatives informed without exposing classified causes;
 - grey-tag teams who mark survivors requiring A.C.T review without treating them as prisoners;
- child extraction teams trained to remove minors from panic zones, shelters, schools, and flooded rooms.
+- child extraction teams trained to remove minors from panic zones, shelters, schools, and flooded
+ rooms.
 
 This structure makes the Directorate a real government GOI. It has
 command, law, personnel, public-facing authority, equipment, and doctrine.
@@ -400,14 +401,12 @@ apartment three blocks away.
 
 ### Confirmed Operational Facts
 
- Grey Harbor Civil Rescue Directorate is an outside government rescue authority and not
- an
+- Grey Harbor Civil Rescue Directorate is an outside government rescue authority and not an
  A.C.T branch.
-— The Directorate has repeatedly saved civilians during anomaly-adjacent disasters.
-— Its restricted procedures recognize abnormal route, shelter, casualty, and witness conditions.
-— Grey Harbor maintains casualty and survivor records that may contradict A.C.T public-cover narratives.
- The Directorate can cooperate with A.C.T while refusing orders it considers unsafe for
- civilians
+- The Directorate has repeatedly saved civilians during anomaly-adjacent disasters.
+- Its restricted procedures recognize abnormal route, shelter, casualty, and witness conditions.
+- Grey Harbor maintains casualty and survivor records that may contradict A.C.T public-cover narratives.
+- The Directorate can cooperate with A.C.T while refusing orders it considers unsafe for civilians
  in reach.
 
 ### Active Intelligence Assessment
@@ -426,13 +425,12 @@ wanting control over anomalies.
 
 - How many national officials know the Directorate's restricted anomalous-disaster function?
 - Are grey-tag kits anomalous, symbolic, or both?
- Who authorizes Grey Harbor responders to override ordinary road closure and shelter orders during A.C.T incidents?
+- Who authorizes Grey Harbor responders to override ordinary road closure and shelter orders during
+ A.C.T incidents?
 - Why do some siren tones reduce panic while increasing witness memory retention?
- Has Grey Harbor ever hidden a survivor from A.C.T after deciding that containment
- custody
+- Has Grey Harbor ever hidden a survivor from A.C.T after deciding that containment custody
  would be unsafe?
- Do some shelter registrars possess training from another outside GOI such as Cairn
- &
+- Do some shelter registrars possess training from another outside GOI such as Cairn &
  Lintel or Lullaby Works?
 - How many responder memory-care files contain unreported A.C.T operational failures?
 

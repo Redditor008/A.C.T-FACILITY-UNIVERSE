@@ -83,8 +83,8 @@ Observed operational functions include:
 - **Acquisition Cells:** obtain materials, stolen records, vehicles, access credentials, and mundane cover resources;
 - **Action Cells:** conduct raids, sabotage, abduction, demolition, or attempted elimination;
 - **Narrative Cells:** recruit through fear, grievance, leaked information, and simplified moral language;
-  **Transit Support:** move personnel and equipment across
-  jurisdictions while keeping local cells partially separated;
+- **Transit Support:** move personnel and equipment across jurisdictions while keeping local cells partially
+  separated;
 - **Residual Contacts:** former members, sympathetic contractors, frightened witnesses, and opportunists who assist
   without being fully initiated.
 
@@ -385,14 +385,13 @@ immediate safety, and control of the active threat.
 ### Site Responsibilities
 
 - **ACT-SITE-01-US-W / Redwood Veil Complex** maintains high-density urban interdiction capability, hostile
-  artifact-route review, and market-contact intelligence useful for tracing A-GA procurement. **ACT-SITE-02-RU-N
-  / White Grave Station** supports remote pursuit, severe-environment recovery, and investigation of
-  hidden caches or cold-zone transport routes.
+  artifact-route review, and market-contact intelligence useful for tracing A-GA procurement.
+- **ACT-SITE-02-RU-N / White Grave Station** supports remote pursuit, severe-environment recovery, and investigation
+  of hidden caches or cold-zone transport routes.
 - **ACT-SITE-03-JP-E / Kurokawa Archive Node** leads document contamination review, digital leak analysis, hostile
   narrative tracking, and archive-protection measures.
-  **ACT-SITE-04-BR-C / Verde Null Bio-Reserve** receives
-  biological, ecological, and quarantine-sensitive material where
-  an A-GA intervention may have destabilized a living or environmental condition.
+- **ACT-SITE-04-BR-C / Verde Null Bio-Reserve** receives biological, ecological, and quarantine-sensitive material
+  where an A-GA intervention may have destabilized a living or environmental condition.
 - **ACT-SITE-05-ID-C / Nusantara Deep Relay** coordinates maritime, seismic, coastal, and deep-transit cases where
   hostile destruction could produce regional secondary effects.
 
@@ -413,10 +412,12 @@ without understanding it, or may be unaware that a cell's equipment has affected
 
 Recovered material is to be split into three handling streams:
 
-**Immediate safety material** — devices, weapons, samples, and triggers requiring Containment and Engineering review;
-**Intelligence material** — maps, contact routes, procurement records, messages, and target notes requiring controlled
-archive intake; **Exposure material** — media, symbols, recordings, diagrams, or texts that may propagate hazardous
-information and require information-quarantine procedure.
+1. **Immediate safety material** — devices, weapons, samples, and triggers requiring Containment and Engineering
+  review;
+2. **Intelligence material** — maps, contact routes, procurement records, messages, and target notes requiring
+  controlled archive intake;
+3. **Exposure material** — media, symbols, recordings, diagrams, or texts that may propagate hazardous information
+  and require information-quarantine procedure.
 
 No recovered A-GA equipment is to be repurposed by Transformation Division without
 O5-level exception. The group's methods are built on unverified destruction logic,
@@ -476,26 +477,21 @@ and active interruption of the pathways by which fear becomes militant certainty
 - locate engineering mentors or repositories capable of distributing dangerous technical knowledge;
 - identify former staff, contractors, or state-interface personnel vulnerable to coercion or ideological recruitment;
 - distinguish false targets from live threats before concentrating Site resources;
-  determine whether a cell has selected a stabilizing anomaly whose loss would create
-  cascading
+- determine whether a cell has selected a stabilizing anomaly whose loss would create cascading
   risk.
 
 ### Unresolved Conditions
 
 - What level of coordination exists between dispersed A-GA engineering cells?
 - Which members understand that their destructive tools can worsen the conditions they target?
-  Does the network maintain an internal archive of failed eradication attempts, and if
-  so,
+- Does the network maintain an internal archive of failed eradication attempts, and if so,
   where is it protected?
-  How often do cells obtain anomaly intelligence from theft versus
-  observation, coercion, commercial purchase, or accidental leak?
-  Has any A-GA cell been knowingly redirected by another GOI toward a target
-  whose
+- How often do cells obtain anomaly intelligence from theft versus observation, coercion, commercial purchase,
+  or accidental leak?
+- Has any A-GA cell been knowingly redirected by another GOI toward a target whose
   removal benefits an outside actor?
-  Can the ideology be contained at its recruitment stage without creating a wider
-  public
-  confirmation of the hidden
-  world?
+- Can the ideology be contained at its recruitment stage without creating a wider public
+  confirmation of the hidden world?
 
 ### Standing Restriction Order
 

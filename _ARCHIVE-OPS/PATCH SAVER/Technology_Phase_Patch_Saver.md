@@ -12209,3 +12209,99 @@ rule for imported crossover files, OD-2 on whether archives are frozen or mirror
 the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 and R3-08. The one finding this pass
 adds is R7-03, and it is the largest of them: five hundred and seventy-three list items across fifty-five files that
 have lost an item each.
+
+## Prompt End Update — 2026-12-09, The Corpus List Markers Restored: The R7-03 Defect Repaired From The Compiled Source Volume Across Sixty-Two Markdown Files And Three Plain-Text Twins, Every Adjudication Recorded, And The Residual Measured And Left Alone: Seventy-Three Findings, Fifty-Two Fixed, Sixteen Open, Two Partial, Two False, One Stale
+
+Owner ruling: apply the corpus repair the History BOOK pass measured and carried as R7-03, repair it with the tool
+that pass left behind, read every plain-text twin the repair touches, record every judgment the tool cannot make on
+its own, and push the pass without waiting to be asked.
+
+### The scope, re-measured at item level
+
+The BOOK pass measured the defect by block equality and read it at five hundred and seventy-three items across
+fifty-five files. This pass re-measured it at item level, which asks of every item the compiled source volume
+carried whether it is still an item in the file, and the item-level test reads wider: sixty-nine Markdown files,
+each with its plain-text twin where one exists, sixty-five twins, one hundred and thirty-four files in all. The
+scope is frozen, path by path, in the assessment memo this pass was written up in, and the instrument that produced
+it is kept in the tools folder as `verify_source_items.py`. Over that scope the source volume carries eight
+thousand eight hundred and sixty-seven items; before the repair eight thousand and ninety-five of them were still
+items, and after it eight thousand and ninety-seven are.
+
+### The repair, in figures
+
+Seven hundred and sixty-two markers were put back across sixty-two Markdown files, in two hundred and fifty-one
+blocks over one thousand five hundred and twenty-six items, and nine across three plain-text twins. Two hundred and
+eight marker forms were renamed to the form the source volume wrote, and four marker words were dropped. The diff
+reads eight hundred and ninety-eight hyphens, forty-four stars and thirty-seven numbers added at line starts, two
+hundred and eight em-dash line leads removed in favour of the marker the source volume wrote, and not one hyphen,
+star or number deleted anywhere: added markers equal restorations plus renames exactly. The two items the earlier
+flawed state of the tool silently skipped - the merged LEAKING and EXPOSURE-ACTIVE entries in the designation
+reference, and the missing 5. in the personnel exposure doctrine - are items again, and they were the first two
+repairs the corrected tool was checked against.
+
+### Why the tool has the guards it has
+
+Four guards exist because the tool first ran without them and each failure was caught, reverted and paid for in a
+corpus reset. It refuses a block whose words the source volume no longer answers for, which is why the rewritten
+crosswalk lists, the register roadmaps and the technology index were not rebuilt. It refuses to read an em-dash
+line lead in the source volume as a lost list item, because a dash there is a sentence a wrap put a dash at the
+front of; six lines of that shape were briefly repaired by earlier revisions of the tool, twice, and both times the
+corpus was reset and the tool corrected before anything was accepted. It refuses tables and fenced code. And it
+assigns a source item to the block that holds most of its words rather than the block that holds its first word -
+the first revision of that assignment used the alignment map in the wrong direction and silently skipped the
+LEAKING and EXPOSURE-ACTIVE restorations, which is the failure the corrected run exists to answer for.
+
+### The four dropped marker words, read against the source
+
+The repair drops an unaligned marker token that sits at the end of an item, because a dash there is the marker of
+the item that follows, displaced onto the wrong line by the same re-wrapping that took the marker away. Each of the
+four was read against the source volume before it was accepted: the operational doctrine item in the internal
+structure archive, whose ASSESS item carried the RESEARCH item's marker after the words interaction risk; the
+witness continuance record, whose Some item was displaced after the words real operational effect; the Mysterious
+Guild record, whose A-separate item was displaced after the words vanguard-assassin; and the amnestic compound
+record, whose What item was displaced after the words record absence. In all four the following item regained its
+own marker, and no word of either item's text moved.
+
+### The renames, and the six lines that are not defects
+
+Every one of the two hundred and eight renames is an em-dash line lead where the source volume wrote a hyphen, a
+star or a number - a line lead the promotion pass of 2026-09-18 put on lines that are genuine list items of a
+source list - and the renames give each list one marker, in the marker the source wrote. Six lines the verifier
+reports are not defects and were left exactly as they are: in the Verde Null reserve, the Site-01 surface
+transition level, the Site-03 vaulting floor, the Sub-01 holding vault and the two Sub-05 levels, the compiled
+source volume itself wrapped a sentence with the dash at the front, the previous line runs into it, and Markdown
+reads no list into it. Three further items sit in blocks the repair must not rebuild - the roadmap filing steps,
+whose collection paths a later pass deliberately rewrote, and one line of the technology index head, which was
+deliberately restructured into GitHub links - and they stay measured rather than repaired. The technology README's
+numbering rule and active format rules are word for word the source volume's, and their four lost markers were
+restored; the GOI README's filing-step numbers and reading-copy links were restored, its rewritten paths untouched.
+
+### The verification run
+
+`verify_source_items.py` reads eight thousand eight hundred and sixty-seven source items: eight thousand and
+ninety-seven held, seven hundred and sixty-one held as text a later pass deliberately rewrote, nine reported, and
+all nine adjudicated in the memo. `measure_review_findings.py` reads seventy-three findings: fifty-two fixed,
+sixteen open, two partial, two false, one stale - R7-03 reads fixed. `ci_check.py` reads forty-nine defect keys at
+zero. `gate_audit.py` reads fifty gates tested, fifty fired, zero blind. `validate_goi_register.py` reads thirty
+register rows, thirty dossiers, forty-four reserved numbers, three hundred and thirty field comparisons, zero
+problems. `validate_crosswalk_links.py` reads five hundred and ninety-nine links checked, zero unresolved.
+`normalize_list_markers.py --check` reads zero mixed blocks and zero marker lines to fix. `git diff --check` is
+clean. A dry run of the repair over the frozen scope after the repair reads zero blocks, zero items, zero restored,
+zero renamed and zero dropped, so the repair is converged and a second run changes nothing.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-09_Corpus_List_Marker_Restoration_Assessment.md` carries the pass in full,
+with the frozen scope of sixty-nine Markdown files and sixty-five plain-text twins, the figures, the adjudications
+and the scope note. The Review 7 findings are measured by `measure_review_findings.py`, and R7-03 reads fixed in
+it.
+
+### Open
+
+The owner-gated items are unchanged: R4-06 on the production language in ninety-two archive notes, R4-09 on the
+water jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, which closes with OD-2, OD-1 on the
+dating rule for imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 on pairing gates
+outside the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06, R3-07 and R3-08. The one finding
+this pass closes is R7-03, and the residual it leaves - three items in blocks whose wording a later pass
+deliberately replaced, and six sentence leads the source volume itself wrote - is measured in the memo rather than
+counted as a finding, because none of the nine is a marker the source volume wrote on a list item.

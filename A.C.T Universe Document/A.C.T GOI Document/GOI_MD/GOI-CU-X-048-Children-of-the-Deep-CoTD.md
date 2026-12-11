@@ -246,15 +246,14 @@ toward wakefulness.
 
 The current working model identifies four forms of preparation:
 
-   **Narrative preparation:** recruiting people into a belief
-   system that reframes the target's awakening as sacred and
-   necessary.
+1. **Narrative preparation:** recruiting people into a belief system that reframes the target's awakening as
+  sacred and necessary.
 2. **Geographic preparation:** establishing inland mouths, mapping symbolic and logistical routes, and identifying
-   locations the group believes can influence or echo the deep-sea condition.
+  locations the group believes can influence or echo the deep-sea condition.
 3. **Technical preparation:** acquiring data, sound-capable equipment, pressure-related tools, transport access, and
-   other resources that may support target contact.
+  other resources that may support target contact.
 4. **Ritual preparation:** conducting repeated practices intended to establish attention, permission, resonance, or
-   release.
+  release.
 
 These forms can occur separately. Their convergence is the critical indicator. A single cult meeting may be monitored.
 A convergence of recruitment, equipment movement, target-specific data,
@@ -300,15 +299,15 @@ relevant to a deep-sea objective.
 The Midwestern operating environment offers CoTD several practical advantages:
 
 - wide distances between communities and a large number of plausible gathering locations;
-  river, canal, reservoir, agricultural, and municipal-water systems that provide both symbolic and logistical cover;
-  aging industrial and water-management infrastructure with spaces that can be entered, rented, repaired, or monitored
-  without immediately appearing anomalous;
-  interstate transport routes that allow people, equipment, and documents
-  to move between cells without establishing a visible central compound;
-  recurring severe-weather and flood concerns that let the cult frame preparation activity as ordinary caution;
-  communities where grief, economic pressure, displacement,
-  isolation, or prior disaster can be exploited as recruitment
-  openings.
+- river, canal, reservoir, agricultural, and municipal-water systems that provide both symbolic and logistical cover;
+- aging industrial and water-management infrastructure with spaces that can be entered, rented, repaired, or
+  monitored without immediately appearing anomalous;
+- interstate transport routes that allow people, equipment, and documents to move between cells without
+  establishing a visible central compound;
+- recurring severe-weather and flood concerns that let the cult frame preparation activity as ordinary
+  caution;
+- communities where grief, economic pressure, displacement, isolation, or prior disaster can be exploited as
+  recruitment openings.
 
 None of these features makes the region responsible for the target anomaly. They make
 it useful to an organization
@@ -324,18 +323,17 @@ The following indicators require
 review when they appear in combination:
 
 - repeated night access to water-control, drainage, or submerged industrial areas;
-  imported salt, marine material, pressure equipment, acoustic equipment,
-  or unusual sealed containers without a credible local purpose;
+- imported salt, marine material, pressure equipment, acoustic equipment, or unusual sealed containers without a
+  credible local purpose;
 - group movement timed to specific weather, water-level, or lunar conditions;
-  handwritten or digital maps that replace ordinary place names with depth, tide, mouth, or shore terminology;
-  private meetings involving strict silence, covered faces,
-  prohibited light, or enforced listening periods near water;
-  recruitment language that frames flood, loss, or drowning as a promise rather than
-  a
+- handwritten or digital maps that replace ordinary place names with depth, tide, mouth, or
+  shore terminology;
+- private meetings involving strict silence, covered faces, prohibited light, or enforced listening periods near
+  water;
+- recruitment language that frames flood, loss, or drowning as a promise rather than a
   tragedy;
-  unexplained attempts to obtain marine survey information,
-  shipping records, sonar data, or deep-water coordinates from
-  an inland base.
+- unexplained attempts to obtain marine survey information, shipping records, sonar data, or deep-water coordinates
+  from an inland base.
 
 An inland mouth may be a ritual site, a storage point, a contact location,
 a decoy, or simply a place where one cell
@@ -353,15 +351,15 @@ openly military. Current assessment identifies the following capabilities:
 - local meeting spaces that can be abandoned or reclassified quickly;
 - informal contribution systems that convert ordinary donations into travel, storage, equipment, and communication
   support;
-  maps, copied texts, recordings, and symbolic materials that allow doctrine to move without a single public archive;
-  members with ordinary professional access to water systems, repair work, transport, construction, education, health
+- maps, copied texts, recordings, and symbolic materials that allow doctrine to move without a
+  single public archive;
+- members with ordinary professional access to water systems, repair work, transport, construction, education, health
   support, and regional administration;
-  technical intermediaries capable of acquiring or interpreting
-  deep-water and pressure-related material without openly
-  identifying as cult personnel;
-  protected family, work, and grief networks that make recruitment appear personal
-  rather than organizational; a distributed language of inland mouths, shores, and
-  soundings that can hide operational meaning inside apparently devotional speech.
+- technical intermediaries capable of acquiring or interpreting deep-water and pressure-related material without
+  openly identifying as cult personnel;
+- protected family, work, and grief networks that make recruitment appear personal rather than organizational;
+- a distributed language of inland mouths, shores, and soundings that can hide operational meaning
+  inside apparently devotional speech.
 
 The group should not be assumed to possess every asset claimed by its members.
 CoTD often exaggerates its reach to
@@ -379,12 +377,14 @@ size of the wider network.
 
 Known or suspected holdings should be categorized before action:
 
-**Congregation sites** contain people, material, and recruitment activity but may have little
-target-specific value. **Custody sites** hold records, equipment, maps, or ritual materials and
-require controlled evidence handling. **Transit sites** support movement between cells and can
-reveal the broader network if monitored safely. **Mouth sites** are selected for doctrinal or ritual
-significance and may carry anomalous risk even when no leadership asset is present. **Decoy sites**
-are deliberately visible locations designed to draw attention away from a live preparation chain.
+- **Congregation sites** contain people, material, and recruitment activity but may have little target-specific value.
+- **Custody sites** hold records, equipment, maps, or ritual materials and require controlled evidence handling.
+- **Transit sites** support movement between cells and can reveal the broader network if monitored
+  safely.
+- **Mouth sites** are selected for doctrinal or ritual significance and may carry anomalous risk
+  even when no leadership asset is present.
+- **Decoy sites** are deliberately visible locations designed to draw attention away from a live
+  preparation chain.
 
 A.C.T response must not assume that the most theatrical location is the most important
 one. CoTD uses spectacle to
@@ -512,16 +512,14 @@ Immediate Level 5 escalation is required when any of the following conditions ar
 
 - a CoTD cell possesses verified target coordinates, wake-state data, or sealed anomaly material;
 - multiple inland mouth sites begin synchronized rites alongside technical equipment movement;
-  an unapproved party attempts travel toward the target anomaly or an associated restricted maritime zone;
+- an unapproved party attempts travel toward the target anomaly or an associated restricted maritime
+  zone;
 - acoustic, pressure, seismic, or marine indicators show a credible correlation with cult activity;
-  the Sounding Council activates a regional gathering under a shared date, signal, or
-  return
+- the Sounding Council activates a regional gathering under a shared date, signal, or return
   language;
-  a member claims direct contact and the claim is supported by a measurable
-  anomaly-related
+- a member claims direct contact and the claim is supported by a measurable anomaly-related
   effect;
-  a cult operation is likely to expose the target or create a public
-  chain
+- a cult operation is likely to expose the target or create a public chain
   of evidence that cannot be contained locally.
 
 At Level 5, preservation of the target sleep-state overrides evidence collection, negotiation, public narrative
@@ -603,17 +601,14 @@ protect a person while preserving the integrity of the wider operation.
 
 ### Confirmed Operational Facts
 
-  CoTD is a cultic organization worshipping a [REDACTED] anomaly sleeping in the deep
-  sea.
-— The group is actively attempting to awaken that anomaly.
-— The target anomaly is assessed as apocalyptic if awakened.
-— CoTD's primary active region is the Midwestern United States.
-  The cult uses distributed local activity, symbolic water
-  geography, and compartmented membership to support its objective.
-  The group is large enough that not all attached people can be assumed
-  to
-  hold the same knowledge, responsibility, or
-  capability.
+- CoTD is a cultic organization worshipping a [REDACTED] anomaly sleeping in the deep sea.
+- The group is actively attempting to awaken that anomaly.
+- The target anomaly is assessed as apocalyptic if awakened.
+- CoTD's primary active region is the Midwestern United States.
+- The cult uses distributed local activity, symbolic water geography, and compartmented membership to support
+  its objective.
+- The group is large enough that not all attached people can be assumed to
+  hold the same knowledge, responsibility, or capability.
 
 ### Active Intelligence Assessment
 
@@ -631,22 +626,18 @@ procurement, maritime information, and the Sounding Council can.
 
 ### Persistent Questions
 
-  Does the Sounding Council receive genuine target-related
-  information, or does it manufacture signs to preserve authority?
-  Which inland mouths have a measurable relationship to the sleeping anomaly, and which
-  exist
+- Does the Sounding Council receive genuine target-related information, or does it manufacture signs to
+  preserve authority?
+- Which inland mouths have a measurable relationship to the sleeping anomaly, and which exist
   only as cult symbolism?
-— How much deep-water data has CoTD already obtained, copied, or sold through intermediaries? Are
-any Dredgers working with an external GOI, commercial handler, or compromised government contact?
-  Can the cult's repeated sound and pressure practices affect the target directly, or
-  do
-  they primarily condition
-  members for a later action?
-  What event, signal, date, or perceived change would cause separate congregations to act in coordination?
-  How many members can be safely separated from the cult before they become
-  targets
-  of council-linked enforcement or
-  self-harm pressure?
+- How much deep-water data has CoTD already obtained, copied, or sold through intermediaries?
+- Are any Dredgers working with an external GOI, commercial handler, or compromised government contact?
+- Can the cult's repeated sound and pressure practices affect the target directly, or do
+  they primarily condition members for a later action?
+- What event, signal, date, or perceived change would cause separate congregations to act in
+  coordination?
+- How many members can be safely separated from the cult before they become targets
+  of council-linked enforcement or self-harm pressure?
 
 ### Intelligence Confidence
 
@@ -681,9 +672,9 @@ this dossier.
 - Site Map and Jurisdiction Doctrine — incident-led cross-site assignment;
 - Facility Divisions, Personnel Roles, and Operational Life — Intelligence, Recovery, Containment, Medical, Civil
   Covert, and Military responsibilities;
-  Anomaly Classification Manual Archive — separate filing of the sleeping target and recovered cult material;
-  History of A.C.T, First Deployment, and the ABYSS Origin — doctrine that sleep
-  may
+- Anomaly Classification Manual Archive — separate filing of the sleeping target and recovered cult
+  material;
+- History of A.C.T, First Deployment, and the ABYSS Origin — doctrine that sleep may
   itself be containment.
 
 ---

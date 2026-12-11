@@ -189,15 +189,19 @@ mundane participants can be used without receiving enough knowledge to identify 
 While no single Market transaction can be assumed to follow a fixed
 sequence, Intelligence Division recognizes a recurring cycle:
 
-**Introduction:** a seller, finder, or intermediary signals that an anomalous object may be available. **Claim
-Control:** a broker narrows the description, withholds verification detail, and manages the risk that the object is
-fraudulent, unsafe, or already sought by another actor. **Valuation:** the Market estimates commercial worth through
-rarity, perceived utility, danger, transport difficulty, buyer demand, and secrecy cost. **Access Management:**
-potential buyers receive partial evidence, indirect observation, or limited proof that protects the item and the
-seller from premature seizure. **Handling and Transit:** a custodian moves or retains the object under improvised
-rules until a payment condition is met. **Exchange:** payment, leverage, or another agreed value is transferred while
-contact between source, broker, handler, and buyer remains fragmented. **Dispersal:** participants separate, records
-are reduced or rerouted, and the object's next destination becomes harder to reconstruct.
+1. **Introduction:** a seller, finder, or intermediary signals that an anomalous object may be available.
+2. **Claim Control:** a broker narrows the description, withholds verification detail, and manages the risk
+  that the object is fraudulent, unsafe, or already sought by another actor.
+3. **Valuation:** the Market estimates commercial worth through rarity, perceived utility, danger, transport
+  difficulty, buyer demand, and secrecy cost.
+4. **Access Management:** potential buyers receive partial evidence, indirect observation, or limited proof that
+  protects the item and the seller from premature seizure.
+5. **Handling and Transit:** a custodian moves or retains the object under improvised rules until
+  a payment condition is met.
+6. **Exchange:** payment, leverage, or another agreed value is transferred while contact between source, broker,
+  handler, and buyer remains fragmented.
+7. **Dispersal:** participants separate, records are reduced or rerouted, and the object's next destination becomes
+  harder to reconstruct.
 
 This cycle is not harmless commerce. Every phase creates a containment failure possibility. A seller may mishandle the
 object during proof. A broker may circulate dangerous imagery. A buyer may insist on
@@ -282,10 +286,10 @@ visible headquarters is consistent with a market designed to survive seizures an
 When a holding is identified, the response must distinguish between three questions:
 
 1. Is an anomalous object present and in immediate need of recovery?
-   Does the location contain route, client, or leadership intelligence more valuable than a rapid visible closure?
-   Can the location be monitored without allowing the object to enter a civilian
-   or
-   hostile transfer chain?
+2. Does the location contain route, client, or leadership intelligence more valuable than a rapid
+  visible closure?
+3. Can the location be monitored without allowing the object to enter a civilian or
+  hostile transfer chain?
 
 The answer may require seizure, surveillance, controlled substitution, or a staged abandonment. A uniform response is
 not appropriate for every Market node.
@@ -366,12 +370,11 @@ the Market record, route comparison, and controlled interdiction planning.
 - Site 01 leads market-contact mapping, artifact recovery planning, and urban exchange disruption.
 - Site 02 receives remote, cold-zone, or isolated-route material requiring severe-environment recovery and containment
   support.
-  Site 03 manages digital traces, broker communications, dangerous
-  visual proof, document propagation, and archive isolation.
+- Site 03 manages digital traces, broker communications, dangerous visual proof, document propagation, and archive
+  isolation.
 - Site 04 receives biological or ecological items requiring bio-reserve handling and environmental containment.
-  Site 05 coordinates maritime, coastal, seismic, and deep-transit
-  routes where an exchange or shipment creates regional
-  hazard.
+- Site 05 coordinates maritime, coastal, seismic, and deep-transit routes where an exchange or shipment
+  creates regional hazard.
 
 Central Archive maintains the designation record. Intelligence Division determines
 whether an observed commercial contact is a genuine Market link, an unrelated
@@ -382,18 +385,15 @@ criminal operation, a hostile deception, or an A.C.T-controlled approach.
 Any approved controlled contact with the Market must comply with the following restrictions:
 
 - no personnel may promise A.C.T protection for a completed illegal sale;
-  no personnel may offer an anomaly, a person, a protected Site detail, or
-  a
+- no personnel may offer an anomaly, a person, a protected Site detail, or a
   classified record as payment;
-  no personnel may allow a hazardous object to reach a buyer merely to
-  preserve
+- no personnel may allow a hazardous object to reach a buyer merely to preserve
   an intelligence position;
-  no contact may reveal that a broker, handler, or client is under Facility
-  observation
-  unless exposure is operationally
-  necessary;
-  no representation may imply that A.C.T recognizes the Market as a legitimate authority over anomalous property;
-  all contact-derived materials must enter restricted archive review before being used by another division.
+- no contact may reveal that a broker, handler, or client is under Facility observation
+  unless exposure is operationally necessary;
+- no representation may imply that A.C.T recognizes the Market as a legitimate authority over
+  anomalous property;
+- all contact-derived materials must enter restricted archive review before being used by another division.
 
 A controlled contact may be terminated immediately if it creates a credible risk of
 public exposure, uncontrolled
@@ -417,7 +417,7 @@ Appropriated market materials must be separated into the following archive class
 - **Route Intelligence:** transit steps, storage points, contact intervals, and transport assets;
 - **Commercial Intelligence:** valuation notes, buyer demand, payment mechanisms, and broker relationships;
 - **Exposure Material:** recordings, catalogues, images, claims, or descriptions that may spread hazardous knowledge;
-  **Leadership Indicators:** references that may meaningfully identify, locate, or clarify the role of Anstrall.
+- **Leadership Indicators:** references that may meaningfully identify, locate, or clarify the role of Anstrall.
 
 No single recovered object should be treated as proof that the Market has been
 neutralized. The market economy
@@ -486,23 +486,19 @@ material as a government asset.
 
 ### Persistent Intelligence Questions
 
-  Is Anstrall a singular person, a protected succession identity,
-  or a commercial fiction maintained by multiple actors?
-  Which Market procedures are deliberate leadership policy and
-  which are informal practices copied by independent brokers?
-— What objects have been sold without any surviving A.C.T recovery lead?
-— Which buyers understand enough to become repeat clients rather than isolated purchasers?
-  Are any Market handlers using anomalous tools to protect routes, verify goods, or
-  enforce
+- Is Anstrall a singular person, a protected succession identity, or a commercial fiction maintained
+  by multiple actors?
+- Which Market procedures are deliberate leadership policy and which are informal practices copied by
+  independent brokers?
+- What objects have been sold without any surviving A.C.T recovery lead?
+- Which buyers understand enough to become repeat clients rather than isolated purchasers?
+- Are any Market handlers using anomalous tools to protect routes, verify goods, or enforce
   transactions?
-  When a broker disappears after a failed sale, is the removal internal discipline,
-  external
-  interference, or a planned
-  dispersal measure?
-  Can a Market node be retained under observation without allowing a dangerous object
-  to
+- When a broker disappears after a failed sale, is the removal internal discipline, external
+  interference, or a planned dispersal measure?
+- Can a Market node be retained under observation without allowing a dangerous object to
   remain in circulation?
-— What point of pressure would disrupt demand rather than merely relocate supply?
+- What point of pressure would disrupt demand rather than merely relocate supply?
 
 ### Standing Restriction Order
 
@@ -537,13 +533,12 @@ trade-structure analysis.
 
 ### Related A.C.T Records
 
-  GOI Registry and External Threat Doctrine Archive —
-  classification, trade alignment, and Monitor / Appropriate posture
-  authority;
-— ACT-SITE-01-US-W / Redwood Veil Complex — primary trade-interdiction jurisdiction;
-— Site Map and Jurisdiction Doctrine — transfer routing for regional recovery;
-— Anomaly Classification Manual Archive — object custody and classification requirements;
-— Anomaly Log Categories In-World Explanation — restricted transaction, recovery, and exposure record handling.
+- GOI Registry and External Threat Doctrine Archive — classification, trade alignment, and Monitor /
+  Appropriate posture authority;
+- ACT-SITE-01-US-W / Redwood Veil Complex — primary trade-interdiction jurisdiction;
+- Site Map and Jurisdiction Doctrine — transfer routing for regional recovery;
+- Anomaly Classification Manual Archive — object custody and classification requirements;
+- Anomaly Log Categories In-World Explanation — restricted transaction, recovery, and exposure record handling.
 ---
 
 ## FILE METADATA

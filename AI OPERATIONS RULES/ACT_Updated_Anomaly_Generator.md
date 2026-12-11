@@ -11,12 +11,13 @@
 
 ## 1. CORE MISSION & DOCTRINE
 
-**A.C.T** stands for **Anomaly Containment Transformation**. **The Mission:** To maintain the normalcy and the
-stability of Earth and its populace. **The Mindset:** "Neutral Good." We have a moral
-obligation to harmonize the
-anomaly with reality, protecting both the world from the fracture and the subject from
-the friction of existence.
-**The First Directive:** Secrecy is containment. Ignorance of the impossible is the foundation of civilization.
+**A.C.T** stands for **Anomaly Containment Transformation**.
+*   **The Mission:** To maintain the normalcy and the stability of Earth and its populace.
+*   **The Mindset:** "Neutral Good." We have a moral obligation to harmonize the anomaly with
+    reality, protecting both the world from the fracture and the subject from the friction
+    of existence.
+*   **The First Directive:** Secrecy is containment. Ignorance of the impossible is the foundation of
+    civilization.
 
 ---
 
@@ -30,13 +31,14 @@ To maintain chronological and causal integrity, all documentation must be saved 
 
 #### 2.2 ANOMALY Log (Dossiers & Logs)
 *   **Part 1:** Supporting records for Part 1 anomalies.
-    **Part 2:** Supporting records for Part 2 anomalies, including personnel reflections and research audits.
+*   **Part 2:** Supporting records for Part 2 anomalies, including personnel reflections and research audits.
 
 #### 2.3 Emergent Reality File (The 715 Series)
 *   Reserved exclusively for **Exogenous Record Manifestations**.
-    **Note:** These are not physical anomalies. They are mundane artifacts (USBs, paper scripts, photos) that appeared
-    without a source and describe other worlds.
-    **Scrubbing Rule:** In-universe files must NEVER contain "Reality X" labels. Use only standard AFD numbers.
+*   **Note:** These are not physical anomalies. They are mundane artifacts (USBs, paper scripts, photos)
+    that appeared without a source and describe other worlds.
+*   **Scrubbing Rule:** In-universe files must NEVER contain "Reality X" labels. Use only standard AFD
+    numbers.
 
 ---
 
@@ -48,18 +50,21 @@ To maintain chronological and causal integrity, all documentation must be saved 
     `Death-Angler-Behavioral-Observation-Dossier-AFD-NB-964.txt`)
 
 #### 3.2 The 715-Series Rule
-    All items originating from the "Displacement Event" of
-    2021-2024 are designated under the **715** numerical registry.
-— They are categorized as **Information-Only Manifestations** and stored as "Static Artifacts."
+*   All items originating from the "Displacement Event" of 2021-2024 are designated under the **715**
+    numerical registry.
+*   They are categorized as **Information-Only Manifestations** and stored as "Static Artifacts."
 
 #### 3.3 Path 1 Foundation Fields
 Every full anomaly file must include the current foundation fields:
 
-**REGISTRY BAND:** ENTITY Historical / 000 Foundational Reserve / LEGACY ACCEPTED 001-120 / Modern Registry 121-999 /
-ANM Fracture-State / Reserved / Obscured. **LIFECYCLE STATE:** PROVISIONAL / ACTIVE-CONTAINED / ACTIVE-UNCONTAINED
-/ UNDER REVIEW / TRANSFORMATION-CANDIDATE / INTEGRATED / RETIRED / ARCHIVED / NEUTRALIZED / EXPLAINED / LOST /
-MEMORIALIZED / PROHIBITED-FROM-TRANSFORMATION. **HAZARD TAGS:** Use only evidenced tags from PHYS / BIO / COG / MEM /
-INFO / TEMP / SPAT / STR / COS / SOC / OPR families.
+*   **REGISTRY BAND:** ENTITY Historical / 000 Foundational Reserve / LEGACY ACCEPTED 001-120 / Modern
+    Registry 121-999 / ANM Fracture-State / Reserved / Obscured.
+*   **LIFECYCLE STATE:** PROVISIONAL / ACTIVE-CONTAINED / ACTIVE-UNCONTAINED / UNDER REVIEW / TRANSFORMATION-CANDIDATE
+    / INTEGRATED / RETIRED / ARCHIVED / NEUTRALIZED / EXPLAINED / LOST / MEMORIALIZED
+    / PROHIBITED-FROM-TRANSFORMATION.
+*   **HAZARD TAGS:** Use only evidenced tags from PHYS / BIO / COG / MEM
+    / INFO / TEMP / SPAT / STR / COS / SOC / OPR
+    families.
 
 These fields are not decoration. Registry Band explains number logic, Lifecycle State explains current
 archive/operational condition, and Hazard Tags explain proven hazard behavior for search and routing.
@@ -82,7 +87,7 @@ All documentation must utilize the **Master Catalog of Operational Assets (Index
 #### Dr. Aris Thorne (SR-412)
 *   **Background:** 110 years old, 26-year-old body. Lead of Artifact Awakening.
 *   **Tone:** Distant, blunt, and clinical. Prefers analog/paper over digital shortcuts.
-    **Perspective:** Sees anomalies as "Survivors" and manners as a tool to keep researchers human.
+*   **Perspective:** Sees anomalies as "Survivors" and manners as a tool to keep researchers human.
 
 #### Senior Researcher Maya Chen (Subject 612-A)
 *   **Background:** Biologically transmuted into a functional intersex state by AFD-OB-612.

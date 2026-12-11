@@ -122,13 +122,12 @@ A.C.T assessment identifies these functional layers:
 - restoration theaters that perform high-risk surgical and anomalous reconstruction;
 - trauma wards that stabilize survivors before identity or classification review;
 - prosthetic studios that build living, remembered, or sensation-bearing replacement devices;
- consent advocates who document what a patient wants before amnestics, sedation, or custody transfer;
+- consent advocates who document what a patient wants before amnestics, sedation, or custody transfer;
 - mobile clinic routes that reach shelters, rural hospitals, and post-breach neighborhoods;
- cold ledger offices that preserve names of patients officially recorded as dead or
- missing;
+- cold ledger offices that preserve names of patients officially recorded as dead or missing;
 - refusal boards that deny procedures considered exploitative, cosmetic, coercive, or unsafe;
- donor and material channels that acquire tissue, glass, thread,
- bone substitute, nerve media, and unknown restoration compounds.
+- donor and material channels that acquire tissue, glass, thread, bone substitute, nerve media, and
+ unknown restoration compounds.
 
 This structure separates the Concern from a secret hospital. It is a corporate and
 charitable medical network with
@@ -194,8 +193,7 @@ Saint-Vera is assigned **Engineering** capability because it repeatedly produces
 procedures, and materials not explainable by ordinary medicine. Confirmed or strongly assessed capabilities include:
 
 - prosthetic limbs that restore sensation using memory-linked nerve media;
- voice grafts for patients whose original speech was consumed or forbidden by anomalous
- exposure;
+- voice grafts for patients whose original speech was consumed or forbidden by anomalous exposure;
 - glass ocular implants that filter hostile visual residues without full blindness;
 - skin-thread stabilization for symbol burns that reopen under spoken triggers;
 - scar locks that prevent transformation spread past a chosen boundary;
@@ -249,8 +247,8 @@ Known or assessed assets include:
 - rehabilitation houses for patients unable to return home immediately;
 - donor channels for rare tissue substitutes and unknown compounds;
 - sealed failure archives marked **DO NOT CALL THIS MERCY**;
- patient escorts trained to resist unlawful seizure by police,
- private collectors, hostile GOIs, and containment rivals.
+- patient escorts trained to resist unlawful seizure by police, private collectors, hostile GOIs, and
+ containment rivals.
 
 A.C.T has recovered small tool kits and incomplete patient cards but no full surgical
 manual. Medical Division warns
@@ -401,13 +399,14 @@ consent-screening method not yet understood by A.C.T.
 
 ### Confirmed Operational Facts
 
- Saint-Vera Restoration Concern is an outside corporate medical network and not an A.C.T medical division.
-— The Concern has repeatedly treated anomaly survivors across separate jurisdictions.
-— Its procedures produce restoration outcomes beyond conventional medical explanation.
- The group protects patient dignity and consent but withholds
- leadership, source materials, route maps, and full failure records.
- Several Saint-Vera interventions have obstructed A.C.T custody
- while preventing patient death or severe deterioration.
+- Saint-Vera Restoration Concern is an outside corporate medical network and not an A.C.T medical
+ division.
+- The Concern has repeatedly treated anomaly survivors across separate jurisdictions.
+- Its procedures produce restoration outcomes beyond conventional medical explanation.
+- The group protects patient dignity and consent but withholds leadership, source materials, route maps,
+ and full failure records.
+- Several Saint-Vera interventions have obstructed A.C.T custody while preventing patient death or severe
+ deterioration.
 
 ### Active Intelligence Assessment
 
@@ -424,13 +423,11 @@ to distinguish containment from care, custody from protection, and restoration f
 
 - Who or what is First Restorer?
 - What is the source of green-thread stabilizer and glass theatre lighting?
- How many patients listed in Saint-Vera cold ledgers are officially dead in civic
- systems?
+- How many patients listed in Saint-Vera cold ledgers are officially dead in civic systems?
 - Has the Concern ever restored a patient whose identity continuity A.C.T would reject?
- Does Saint-Vera refuse all coercive body alteration, or only cases that violate its
- own
+- Does Saint-Vera refuse all coercive body alteration, or only cases that violate its own
  doctrine?
- Are any donor channels linked to market GOIs, hostile containment institutions, or transformed-person communities?
+- Are any donor channels linked to market GOIs, hostile containment institutions, or transformed-person communities?
 - Why do some prosthetics remember movement the patient never learned before the incident?
 - How many Saint-Vera patients later enter Excommunicated Class review?
 

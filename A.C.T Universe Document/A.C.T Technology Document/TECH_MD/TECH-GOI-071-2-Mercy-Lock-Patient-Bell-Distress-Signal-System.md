@@ -281,8 +281,7 @@ wrong.
 - Which bells are mundane, and which use anomalous routing through ward distortion?
 - Does bell vibration communicate with gentle locks directly or only alert staff?
 - Can a bell remain patient-linked after memory, legal name, or body changes?
- What is the maximum safe staff response time before bell neglect becomes containment
- failure?
+- What is the maximum safe staff response time before bell neglect becomes containment failure?
 - Has Iron Meridian Authority copied patient bells into punitive restraint systems?
 - Can A.C.T build an equivalent without breaking Mercy Lock trust?
 

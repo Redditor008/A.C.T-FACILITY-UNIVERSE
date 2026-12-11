@@ -132,9 +132,9 @@ A.C.T assessment identifies these functional layers:
 - garment workers who adapt clothing, masks, gloves, braces, and concealment layers;
 - hunger stewards who manage new dietary needs without shame or public exposure;
 - quiet escorts who move members between clinics, shelters, chapels, and homes;
- red-bath reviewers who decide when a body condition is too dangerous for refuge
- alone;
- memory callers who help survivors keep names, pronouns, family ties, and preferred body language intact.
+- red-bath reviewers who decide when a body condition is too dangerous for refuge alone;
+- memory callers who help survivors keep names, pronouns, family ties, and preferred body language
+ intact.
 
 This structure distinguishes the Kindly Molt from a vague cult label. It is organized
 care, belief, and practical
@@ -412,14 +412,12 @@ and refusal to treat altered anatomy as automatic loss of personhood.
 
 ### Confirmed Operational Facts
 
- The Kindly Molt is an outside cultic survivor-care network and not an A.C.T
- program.
- The group maintains refuge houses, care roles, rites, body maps, skin ledgers, and
- altered-family
+- The Kindly Molt is an outside cultic survivor-care network and not an A.C.T program.
+- The group maintains refuge houses, care roles, rites, body maps, skin ledgers, and altered-family
  support practices.
-— Several interventions have reduced harm to transformed survivors.
-— The group can delay A.C.T custody, medical review, or containment transfer.
-— No confirmed evidence currently shows the group deliberately inducing transformation for recruitment.
+- Several interventions have reduced harm to transformed survivors.
+- The group can delay A.C.T custody, medical review, or containment transfer.
+- No confirmed evidence currently shows the group deliberately inducing transformation for recruitment.
 
 ### Active Intelligence Assessment
 
@@ -434,22 +432,19 @@ alternative body doctrine can become a major operational factor even when its pu
 
 ### Persistent Questions
 
- Did the Kindly Molt begin as a religious tradition, survivor network, medical refuge,
- or
- response to one catastrophic
- transformation event?
- Are House Mothers and Shed Fathers elected, inherited, trained, or chosen by successful care outcomes?
-— Which rites are psychologically supportive, and which produce measurable anomalous effects?
-— How many Molt houses exist outside current A.C.T awareness?
- Has the group ever sheltered a person who later caused a breach because
- A.C.T
+- Did the Kindly Molt begin as a religious tradition, survivor network, medical refuge, or
+ response to one catastrophic transformation event?
+- Are House Mothers and Shed Fathers elected, inherited, trained, or chosen by successful care
+ outcomes?
+- Which rites are psychologically supportive, and which produce measurable anomalous effects?
+- How many Molt houses exist outside current A.C.T awareness?
+- Has the group ever sheltered a person who later caused a breach because A.C.T
  was not notified?
- Do any members maintain contact with Saint-Vera Restoration
- Concern, Lullaby Works, or Office for Witness Continuance?
- What does the group do when a survivor wants reversal but the local
- house
+- Do any members maintain contact with Saint-Vera Restoration Concern, Lullaby Works, or Office for
+ Witness Continuance?
+- What does the group do when a survivor wants reversal but the local house
  believes the new body should remain?
-— Are altered children protected differently from altered adults inside Molt doctrine?
+- Are altered children protected differently from altered adults inside Molt doctrine?
 
 ### Intelligence Confidence
 

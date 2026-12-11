@@ -382,8 +382,7 @@ Daily life inside A.C.T varies by division, but several constants remain:
 - every person lives under compartmentalized truth
 - every floor has access restrictions
 - every action is logged somewhere
-  every staff member knows less than they want to know and more than
-  they
+- every staff member knows less than they want to know and more than they
   should know
 - every shift assumes the impossible may become physical
 

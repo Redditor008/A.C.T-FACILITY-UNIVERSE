@@ -68,10 +68,12 @@ fragile, or too politically exposed.
 FCA appears in five major roles:
 
 - oversized anomaly transport where RSA-equipped ground containers cannot maintain mass or geometry;
- high-priority biological material movement to and from White Grave, Verde Null, and other specialized sites;
- long-range recovery support when field teams must carry containment equipment into remote or unstable territory;
+- high-priority biological material movement to and from White Grave, Verde Null, and other specialized
+ sites;
+- long-range recovery support when field teams must carry containment equipment into remote or unstable
+ territory;
 - emergency evacuation of contained material from compromised facilities;
- covert trans-regional logistics where public aviation records, customs, or road routes would create exposure.
+- covert trans-regional logistics where public aviation records, customs, or road routes would create exposure.
 
 Core mission rule:
 
@@ -436,21 +438,18 @@ This file covers only the Facility Converted Aircraft System.
 
 ## OPEN ENGINEERING AND INTELLIGENCE QUESTIONS
 
- How much Cargo-Weight Stabilizer use changes landing consequence rather than true mass remains under study.
- Can hostile GOIs identify FCA routes by tracking impossible weather gaps or boring
- radar
+- How much Cargo-Weight Stabilizer use changes landing consequence rather than true mass remains under
+ study.
+- Can hostile GOIs identify FCA routes by tracking impossible weather gaps or boring radar
  behavior?
- What happens if ARM skin fails while RSA rails remain active over a
- populated
+- What happens if ARM skin fails while RSA rails remain active over a populated
  area?
- Can FCA safely move anomalies that define themselves by route, destination, or ownership chain?
+- Can FCA safely move anomalies that define themselves by route, destination, or ownership chain?
 - How many remote airfield nodes are still safe after repeated use?
 - Does biological cargo adapt to FCA climate if transfer takes longer than planned?
- Can QNB flight recorders preserve evidence if the aircraft arrives before it departed
- according
+- Can QNB flight recorders preserve evidence if the aircraft arrives before it departed according
  to public logs?
- Should A.C.T develop smaller FCA profiles, or does downscaling create too many visible
- flights?
+- Should A.C.T develop smaller FCA profiles, or does downscaling create too many visible flights?
 
 - What is the certified maximum takeoff mass, and what is the certified Magnetic
  RSA-Rail load for each

@@ -249,39 +249,36 @@ Not every anomaly threatens containment in a straightforward way. Some distort t
 contain, or assess them. For these cases, A.C.T maintains the **Fracture Index**, divided into two categories.
 
 ### 3.4.1 Fracture Index — Containment
-  **QUESTIONED** — *Did we even put it in the box — it's so
-  passive
+- **QUESTIONED** — *Did we even put it in the box — it's so passive
   you wonder if containment ever happened*
-  **ABSURD** — *How the hell is it in the box — it shouldn't
-  fit,
+- **ABSURD** — *How the hell is it in the box — it shouldn't fit,
   shouldn't stay, but somehow it does*
-— **MUTATED** — *The box grew legs — containment itself became the anomaly*
-  **UNAUTHORED** — *Who wrote this — the documentation is wrong, the procedure is
-  wrong,
-  something is rewriting the
-  rules*
-  **SCHRÖDINGER** — *It's in the box, but not in the box — simultaneously
-  contained
-  and not contained, and observation
-  determines which*
+- **MUTATED** — *The box grew legs — containment itself became the anomaly*
+- **UNAUTHORED** — *Who wrote this — the documentation is wrong, the procedure is wrong,
+  something is rewriting the rules*
+- **SCHRÖDINGER** — *It's in the box, but not in the box — simultaneously contained
+  and not contained, and observation determines which*
 
 ### 3.4.2 Fracture Index — Sub-Threat
-**HARMLESS** — *Did it even hurt anybody — no damage, no effect, no consequence
-to anyone* **BENEFICIAL** — *It healed
-someone — the anomaly actively improves or repairs, not harms* **REVERTED** — *Somehow it reverted back — the damage
-undoes itself, as if the threat never happened* **ABSENT** — *Where's the threat —
-the danger exists on paper but
-nowhere in reality* **NULLIFIED** — *It stopped — whatever it was doing, it ceased
-entirely on its own*
+- **HARMLESS** — *Did it even hurt anybody — no damage, no effect, no consequence
+  to anyone*
+- **BENEFICIAL** — *It healed someone — the anomaly actively improves or repairs, not harms*
+- **REVERTED** — *Somehow it reverted back — the damage undoes itself, as if the
+  threat never happened*
+- **ABSENT** — *Where's the threat — the danger exists on paper but nowhere in
+  reality*
+- **NULLIFIED** — *It stopped — whatever it was doing, it ceased entirely on its
+  own*
 
 
 ### Official Fracture Index Codes
 When a fracture-sensitive designation is written in `ANM-XX-XX-####`
 form, the two letter segments abbreviate the Fracture Index:
 
-**QUESTIONED** (`QU`) / **ABSURD** (`AB`) / **MUTATED** (`MU`) / **UNAUTHORED** (`UA`) / **SCHRÖDINGER** (`SC`) — used
-in the **Fracture Containment Index** segment **HARMLESS** (`HM`) / **BENEFICIAL** (`BE`) / **REVERTED** (`RV`) /
-**ABSENT** (`AS`) / **NULLIFIED** (`NU`) — used in the **Fracture Sub-Threat Index** segment
+- **QUESTIONED** (`QU`) / **ABSURD** (`AB`) / **MUTATED** (`MU`) / **UNAUTHORED** (`UA`) / **SCHRÖDINGER**
+  (`SC`) — used in the **Fracture Containment Index** segment
+- **HARMLESS** (`HM`) / **BENEFICIAL** (`BE`) / **REVERTED** (`RV`) / **ABSENT** (`AS`) / **NULLIFIED**
+  (`NU`) — used in the **Fracture Sub-Threat Index** segment
 
 Under this rule, a designation such as `ANM-AB-HM-0002` is read as
 **ABSURD** containment, **HARMLESS** sub-threat, registry number 0002.
@@ -326,26 +323,33 @@ Movable anomalies must be transported using **REALITY STABILIZATION ANCHOR / RSA
 
 - standard anomalies use RSA transport support
 - oversized anomalies use **Facility Converted Aircraft**
-  unmovable anomalies receive a Facility-built perimeter, enclosure, and support system around the anomaly itself
+- unmovable anomalies receive a Facility-built perimeter, enclosure, and support system around the anomaly itself
 
 ### 3.5.5 Containment Structure Category
 Recognized structure categories include:
 
-**Small Box** — used for compact anomalous objects, devices, samples, or low-volume materials requiring minimal secure
-enclosed storage **Medium Box** — used for larger objects or manageable contained anomalies needing modest chamber
-space **Large Box** — used for significant objects, active subjects, or anomalies requiring broad enclosure room
-**Massive Box** — used for oversized entities, large-scale hazards, or high-volume enclosures requiring heavy
-structural containment **Enclosure Box** — used when the anomaly requires a perimeter or territory-style enclosure
-rather than a simple chamber **Box-cass** — used when the anomaly is already effectively a box, shell, vessel, or
-self-contained container-state object **Monitoring Field** — used when the anomaly is best controlled through a
-monitored field, exclusion area, perimeter, or indirect watch-zone instead of a hard chamber **Blind Box** — used when
-direct observation is dangerous and the anomaly must be enclosed under visual-denial or sensory-restricted conditions
-**Eye Box** — used when active or continuous observation is itself part of containment
-and the anomaly must remain
-visible under controlled conditions **Non-Box** — used when the anomaly cannot be described by ordinary enclosure
-logic but may still be managed through procedure **Unclose** — used when the anomaly
-is too vast, too distributed, too
-abstract, or too structurally broad to enclose meaningfully at all
+- **Small Box** — used for compact anomalous objects, devices, samples, or low-volume materials requiring
+  minimal secure enclosed storage
+- **Medium Box** — used for larger objects or manageable contained anomalies needing modest chamber
+  space
+- **Large Box** — used for significant objects, active subjects, or anomalies requiring broad enclosure
+  room
+- **Massive Box** — used for oversized entities, large-scale hazards, or high-volume enclosures requiring heavy
+  structural containment
+- **Enclosure Box** — used when the anomaly requires a perimeter or territory-style enclosure rather
+  than a simple chamber
+- **Box-cass** — used when the anomaly is already effectively a box, shell, vessel, or
+  self-contained container-state object
+- **Monitoring Field** — used when the anomaly is best controlled through a monitored field,
+  exclusion area, perimeter, or indirect watch-zone instead of a hard chamber
+- **Blind Box** — used when direct observation is dangerous and the anomaly must be
+  enclosed under visual-denial or sensory-restricted conditions
+- **Eye Box** — used when active or continuous observation is itself part of containment
+  and the anomaly must remain visible under controlled conditions
+- **Non-Box** — used when the anomaly cannot be described by ordinary enclosure logic but
+  may still be managed through procedure
+- **Unclose** — used when the anomaly is too vast, too distributed, too abstract, or
+  too structurally broad to enclose meaningfully at all
 
 These categories matter because in A.C.T, containment is not only about difficulty. It is also about what kind of
 structure reality will tolerate around the anomaly.

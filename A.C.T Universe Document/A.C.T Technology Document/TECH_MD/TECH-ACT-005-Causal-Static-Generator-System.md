@@ -73,10 +73,10 @@ Causal Static appears in five major roles:
 
 - fixed containment support for narrative-scripting, song-based, legend-feeding, and role-assignment anomalies;
 - field suppression during recovery operations where events begin repeating dramatic beats;
- archive quarantine when documents, recordings, or testimony attempt to recruit readers into a story;
+- archive quarantine when documents, recordings, or testimony attempt to recruit readers into a story;
 - Civil Covert support when public narratives are becoming anomalously self-reinforcing;
- personnel protection when field teams need dull procedural
- interruption before panic, prophecy, or heroic fixation takes hold.
+- personnel protection when field teams need dull procedural interruption before panic, prophecy, or heroic
+ fixation takes hold.
 
 The system's field rule is:
 
@@ -421,10 +421,11 @@ The Causal Static Generator System interacts with, but is distinct from:
 
 - Anti Reality Mesh System, which manages attention and concealment;
 - Quantum Narrative Buffer System, which preserves records after or during narrative change;
- Banalist White-Noise Broadcast, a site-wide acoustic system that disrupts narrative scripting through manifest noise;
+- Banalist White-Noise Broadcast, a site-wide acoustic system that disrupts narrative scripting through manifest
+ noise;
 - Causal Static Earpieces, which provide individual issue protection during narrative-bleed events;
 - Spectral Vibration Sensors, which detect song or script leakage rather than suppress it;
- 004-Series Amnestics, which alter memory after exposure rather than disrupt narrative coherence during exposure.
+- 004-Series Amnestics, which alter memory after exposure rather than disrupt narrative coherence during exposure.
 
 Each system requires its own individual technology record. This file covers only the Causal Static Generator System.
 
@@ -434,15 +435,12 @@ Each system requires its own individual technology record. This file covers only
 
 - Can long-term low-level static exposure reduce staff ability to recognize real urgency?
 - Which anomalies feed on static itself rather than on narrative coherence?
- Can a hostile GOI counterfeit Causal Static to flatten A.C.T command response during
- a
+- Can a hostile GOI counterfeit Causal Static to flatten A.C.T command response during a
  breach?
 - Does repeated static use leave recognizable memory texture that witnesses can later identify?
- What failure mode appears when CSG-WHITE overlaps ARM-WHITE and QNB-WHITE during public narrative collapse?
- Can Causal Static safely protect children or trauma survivors, or does banality worsen
- dissociation?
- How often does boring filler become memorable enough to create a secondary public
- pattern?
+- What failure mode appears when CSG-WHITE overlaps ARM-WHITE and QNB-WHITE during public narrative collapse?
+- Can Causal Static safely protect children or trauma survivors, or does banality worsen dissociation?
+- How often does boring filler become memorable enough to create a secondary public pattern?
 - Can Causal Static suppress beneficial narratives, including survival rituals, evacuation trust, or stabilizing
  testimony?
 

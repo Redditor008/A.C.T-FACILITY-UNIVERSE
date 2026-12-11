@@ -119,18 +119,18 @@ Door Ledger offices.
 
 A.C.T identifies several recurring layers:
 
- threshold architects who design doors, stairwells, and exits able to remain coherent during abnormal spatial stress;
- stone crews who place cairn markers, anchor blocks, wall bones, and sealed corner
- weights;
-— shelter wardens who manage inhabited protected spaces and refuse unsafe entry;
- municipal contract handlers who acquire legal access to roads, schools, tunnels, hospitals, and housing blocks;
- emergency-key offices that issue keys, knock patterns, or route phrases for one incident only;
-— blueprint keepers who maintain paper plans that disagree with public records;
- old-work depots that store salvaged doors, hinges, lintels, stair railings, and bricks from prior anomaly sites;
- red-line reviewers who decide when a building must be closed, abandoned, hidden, or
- allowed
- to keep sheltering
- civilians.
+- threshold architects who design doors, stairwells, and exits able to remain coherent during abnormal
+ spatial stress;
+- stone crews who place cairn markers, anchor blocks, wall bones, and sealed corner weights;
+- shelter wardens who manage inhabited protected spaces and refuse unsafe entry;
+- municipal contract handlers who acquire legal access to roads, schools, tunnels, hospitals, and housing
+ blocks;
+- emergency-key offices that issue keys, knock patterns, or route phrases for one incident only;
+- blueprint keepers who maintain paper plans that disagree with public records;
+- old-work depots that store salvaged doors, hinges, lintels, stair railings, and bricks from prior
+ anomaly sites;
+- red-line reviewers who decide when a building must be closed, abandoned, hidden, or allowed
+ to keep sheltering civilians.
 
 This structure establishes the group as a real institution. A single impossible building would not be a GOI. A network
 able to alter civic architecture and emergency movement across jurisdictions is one.
@@ -205,8 +205,7 @@ with predictable abnormal properties. Confirmed or strongly assessed capabilitie
 - hospital corridors that preserve route continuity between operating rooms and exits;
 - service doors that open only when an authorized shelter count is incomplete;
 - wall sections that muffle predatory sound phenomena;
- school safe rooms that disappear from hostile pursuit but remain accessible to listed
- children;
+- school safe rooms that disappear from hostile pursuit but remain accessible to listed children;
 - tunnel markers that prevent rescue crews from returning to the entrance without evacuees.
 
 The group is not assessed as full Structural capability. It does not appear to
@@ -415,14 +414,13 @@ this view as general policy but allows case-by-case Subject Care review.
 
 ### Confirmed Operational Facts
 
- Cairn & Lintel is an outside corporate infrastructure network and not an A.C.T
- engineering
+- Cairn & Lintel is an outside corporate infrastructure network and not an A.C.T engineering
  program.
- The group has repeatedly produced or maintained structures that assisted
- evacuation, shelter, or route stability during abnormal incidents.
-— Its marks, contracts, and route instructions appear across separate jurisdictions.
-— The group possesses engineering knowledge sufficient to build localized anomalous structural protections.
-The group withholds complete plans, leadership identity, and the locations of some occupied shelters.
+- The group has repeatedly produced or maintained structures that assisted evacuation, shelter, or route
+ stability during abnormal incidents.
+- Its marks, contracts, and route instructions appear across separate jurisdictions.
+- The group possesses engineering knowledge sufficient to build localized anomalous structural protections.
+- The group withholds complete plans, leadership identity, and the locations of some occupied shelters.
 
 ### Active Intelligence Assessment
 
@@ -437,17 +435,16 @@ belief can save lives and still obstruct A.C.T command.
 
 ### Persistent Questions
 
- Who controls the central old-work depots, and how many contain materials recovered from prior anomaly sites?
- Can Cairn & Lintel predict which neighborhoods will require protected architecture, or does it respond to signs
- already present in the built environment?
-— Why do some lintels taken from demolished buildings retain route memory after relocation?
- Has the group ever built a shelter that refused entry to A.C.T personnel
- while
+- Who controls the central old-work depots, and how many contain materials recovered from prior
+ anomaly sites?
+- Can Cairn & Lintel predict which neighborhoods will require protected architecture, or does it
+ respond to signs already present in the built environment?
+- Why do some lintels taken from demolished buildings retain route memory after relocation?
+- Has the group ever built a shelter that refused entry to A.C.T personnel while
  accepting civilians?
-— What does the phrase **ROOM KEPT** mean in post-incident invoices?
-— Are some municipal officials aware that Cairn & Lintel contracts involve anomalous infrastructure?
- How many occupied shelters are currently hidden from A.C.T because the group considers
- disclosure
+- What does the phrase **ROOM KEPT** mean in post-incident invoices?
+- Are some municipal officials aware that Cairn & Lintel contracts involve anomalous infrastructure?
+- How many occupied shelters are currently hidden from A.C.T because the group considers disclosure
  unsafe?
 
 ### Intelligence Confidence

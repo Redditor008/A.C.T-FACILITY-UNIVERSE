@@ -122,7 +122,8 @@ A.C.T assessment identifies these functional layers:
 - reliquary abbots who supervise shrine rooms and approve opening conditions;
 - lamp-bearers who carry bone lamps during object movement and night watches;
 - bone notaries who record custody, offerings, injuries, refusals, and transfer language;
- offering clerks who prepare food, water, smoke, silence, heat, apology, music, or other required tending conditions;
+- offering clerks who prepare food, water, smoke, silence, heat, apology, music, or other required
+ tending conditions;
 - procession guards who protect movement routes and prevent spectators from touching covered carts;
 - shrine nurses who treat handlers, witnesses, and civilians affected by relic contact;
 - quiet auditors who inspect museums, estates, churches, and private collections for mistended relics;
@@ -387,13 +388,12 @@ The ledger fragment is retained because it records both ritual language and oper
 
 ### Confirmed Operational Facts
 
- Keepers of the Ninth Reliquary is an outside cultic relic-custody order and not
- an
+- Keepers of the Ninth Reliquary is an outside cultic relic-custody order and not an
  A.C.T body.
-— The order maintains reliquary rooms, ledgers, offerings, processions, and trained handlers.
-— Several Keeper practices have reduced hazardous relic activity during A.C.T cases.
-— The order withholds complete inventory, active site locations, and the Ninth Custodian's identity.
-— The order can obstruct A.C.T recovery when it believes seizure violates tending conditions.
+- The order maintains reliquary rooms, ledgers, offerings, processions, and trained handlers.
+- Several Keeper practices have reduced hazardous relic activity during A.C.T cases.
+- The order withholds complete inventory, active site locations, and the Ninth Custodian's identity.
+- The order can obstruct A.C.T recovery when it believes seizure violates tending conditions.
 
 ### Active Intelligence Assessment
 
@@ -410,19 +410,16 @@ may appear in the same relic dispute, but they are not the same institution.
 
 ### Persistent Questions
 
- What are the first eight reliquaries, and does the Ninth Reliquary imply a
- sequence,
- rank, catastrophe, or missing
- archive?
-— Is the Ninth Custodian a person, relic, office, room, or rotating condition?
-— Which offering practices are symbolically useful, and which produce measurable anomalous suppression?
-— How many child attendants exist, and what protections govern their participation?
- Has the order ever allowed a relic to harm an owner in order
- to
+- What are the first eight reliquaries, and does the Ninth Reliquary imply a sequence,
+ rank, catastrophe, or missing archive?
+- Is the Ninth Custodian a person, relic, office, room, or rotating condition?
+- Which offering practices are symbolically useful, and which produce measurable anomalous suppression?
+- How many child attendants exist, and what protections govern their participation?
+- Has the order ever allowed a relic to harm an owner in order to
  preserve broader dormancy?
-— Do any Keeper ledgers contain object histories predating A.C.T's earliest custody records?
-— Are market GOIs attempting to infiltrate reliquary sites for inventory intelligence?
-— Can A.C.T reproduce a Keeper tending condition without a trained Keeper present?
+- Do any Keeper ledgers contain object histories predating A.C.T's earliest custody records?
+- Are market GOIs attempting to infiltrate reliquary sites for inventory intelligence?
+- Can A.C.T reproduce a Keeper tending condition without a trained Keeper present?
 
 ### Intelligence Confidence
 

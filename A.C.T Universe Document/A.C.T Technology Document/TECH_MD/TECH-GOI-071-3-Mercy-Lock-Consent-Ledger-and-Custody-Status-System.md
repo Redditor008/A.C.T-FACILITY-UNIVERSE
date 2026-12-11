@@ -274,14 +274,12 @@ restraint will eventually treat that person as only the danger they produce.
 
 ## OPEN QUESTIONS
 
- Do Mercy Lock consent ledgers resist anomalous memory alteration or only ordinary bureaucratic loss?
- Does the First Key Table approve disputed custody, or only review it after
- harm
+- Do Mercy Lock consent ledgers resist anomalous memory alteration or only ordinary bureaucratic loss?
+- Does the First Key Table approve disputed custody, or only review it after harm
  occurs?
 - Can A.C.T use ledger status markers without importing Mercy Lock legal doctrine wholesale?
 - How often do forbidden names become containment triggers?
- Which ledger fields are safe to copy into A.C.T files without exposing ward
- locations?
+- Which ledger fields are safe to copy into A.C.T files without exposing ward locations?
 - Can hostile GOIs forge a consent ledger convincingly enough to hide private imprisonment?
 
 ### Intelligence Confidence

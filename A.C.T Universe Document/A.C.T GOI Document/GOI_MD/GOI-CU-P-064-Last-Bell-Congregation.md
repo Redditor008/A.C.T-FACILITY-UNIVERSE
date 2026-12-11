@@ -125,8 +125,7 @@ A.C.T assessment identifies these functional layers:
 - lay singers who teach evacuation hymns and counting songs;
 - reconciliation workers who encourage families to gather before a warning night;
 - false-alarm confessors who review failed predictions and publicly apologize inside the Congregation;
- child counters who make sure minors are not lost in panic or duplicated
- in
+- child counters who make sure minors are not lost in panic or duplicated in
  shelter records.
 
 This structure makes the Congregation a real group rather than a vague doomsday label.
@@ -196,8 +195,7 @@ repeatable warning or stabilizing effects beyond ordinary
 preparedness. Confirmed or strongly assessed practices include:
 
 - bells ringing before their ropes are pulled during verified incident approach;
- end calendars marking dates later linked to abnormal weather, route failure, or mass
- witness
+- end calendars marking dates later linked to abnormal weather, route failure, or mass witness
  events;
 - shelter hymns reducing panic during crowded evacuation;
 - counting songs preserving child rosters when shelter numbers fluctuate;
@@ -411,11 +409,11 @@ not treat every failed warning as proof of conspiracy.
 
 ### Confirmed Operational Facts
 
- Last Bell Congregation is an outside cultic apocalypse-warning network and not an A.C.T body.
- The Congregation maintains bell roles, shelters, calendars, route cards, food stores, and warning rites.
-— Several Last Bell warnings have preceded confirmed anomaly-adjacent disasters or local end-state events.
-— The group can reduce civilian casualties while increasing public awareness of hidden danger.
-— The Congregation's objective is survival preparation, not apocalypse creation.
+- Last Bell Congregation is an outside cultic apocalypse-warning network and not an A.C.T body.
+- The Congregation maintains bell roles, shelters, calendars, route cards, food stores, and warning rites.
+- Several Last Bell warnings have preceded confirmed anomaly-adjacent disasters or local end-state events.
+- The group can reduce civilian casualties while increasing public awareness of hidden danger.
+- The Congregation's objective is survival preparation, not apocalypse creation.
 
 ### Active Intelligence Assessment
 
@@ -431,20 +429,17 @@ indicators, with containment of hazardous bell tones or reckless public alarms.
 
 ### Persistent Questions
 
- Was the First Ringer a founder, a survivor of a local apocalypse, an
- anomalous
- bell, or a title for whoever first
- hears an active warning?
- Do true-bell tones predict danger, detect danger, or participate in causing the warning condition to stabilize?
-— Which end calendar entries are prophecy, pattern analysis, inherited memory, or post-event correction?
- How many shelters are structurally anomalous, and were any built by Cairn &
- Lintel
+- Was the First Ringer a founder, a survivor of a local apocalypse, an anomalous
+ bell, or a title for whoever first hears an active warning?
+- Do true-bell tones predict danger, detect danger, or participate in causing the warning condition
+ to stabilize?
+- Which end calendar entries are prophecy, pattern analysis, inherited memory, or post-event correction?
+- How many shelters are structurally anomalous, and were any built by Cairn & Lintel
  or another outside group?
-— Has Last Bell ever prevented a disaster that A.C.T therefore never detected?
-— Can hostile GOIs manipulate Last Bell warnings to move civilians into controlled routes?
-— Why do failed-warning confession rites appear to reduce false alarms in some cells?
- Are children hearing bells earlier than adults because of exposure, training, or an
- unresolved
+- Has Last Bell ever prevented a disaster that A.C.T therefore never detected?
+- Can hostile GOIs manipulate Last Bell warnings to move civilians into controlled routes?
+- Why do failed-warning confession rites appear to reduce false alarms in some cells?
+- Are children hearing bells earlier than adults because of exposure, training, or an unresolved
  anomaly condition?
 
 ### Intelligence Confidence

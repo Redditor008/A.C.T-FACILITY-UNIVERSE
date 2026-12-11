@@ -198,7 +198,7 @@ Status values:
 - **SENSITIVE** — operationally restricted but not anomalously hazardous;
 - **COGNITIVE REVIEW** — may affect thought, attention, dream, memory, identity, or compulsion;
 - **MEMETIC RESTRICTED** — may replicate, compel, recruit, or infect through perception or repetition;
-  **TECHNICAL QUARANTINE** — digital or machine-readable components may execute, call outward, rewrite, or sync;
+- **TECHNICAL QUARANTINE** — digital or machine-readable components may execute, call outward, rewrite, or sync;
 - **RITUAL QUARANTINE** — reading, recitation, performance, or copying may complete a ritual effect;
 - **SEALED** — no general reproduction authorized.
 
@@ -238,8 +238,7 @@ Rules:
 - mark removed hazardous content as `[ SEALED CONTENT OMITTED ]`;
 - mark uncertain translations as `[ APPROXIMATE TRANSLATION ]`;
 - do not repair grammar if the broken grammar is evidence;
-  do not make a hostile GOI sound like A.C.T unless the document itself
-  is
+- do not make a hostile GOI sound like A.C.T unless the document itself is
   impersonating A.C.T.
 
 ---

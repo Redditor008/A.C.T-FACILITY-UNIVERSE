@@ -123,17 +123,16 @@ Witness mark show stronger recruitment effect and are held at Level 5.
 
 A.C.T assessment identifies these functional layers:
 
- mercy readers who decide whether a crisis is classified by the sect as
- avoidable,
+- mercy readers who decide whether a crisis is classified by the sect as avoidable,
  delayable, or gentle-ending;
-— noon nurses who prepare teas, injections, wraps, and room conditions;
-— quiet cantors who lead sedation chants, breathing sequences, and surrender hymns;
-— sleep wardens who prevent frightened members from leaving before the rite ends;
-— curtain keepers who manage light, shadow, mirrors, and window exposure;
-— ledger mourners who record names of persons the sect believes spared from terror;
-— family softeners who convince relatives that rescue may be cruelty;
-— retreat drivers who move recruits to clinic-chapels and closed care homes;
-— after-sun cleaners who remove cups, bedding, identity papers, and failed-warning evidence.
+- noon nurses who prepare teas, injections, wraps, and room conditions;
+- quiet cantors who lead sedation chants, breathing sequences, and surrender hymns;
+- sleep wardens who prevent frightened members from leaving before the rite ends;
+- curtain keepers who manage light, shadow, mirrors, and window exposure;
+- ledger mourners who record names of persons the sect believes spared from terror;
+- family softeners who convince relatives that rescue may be cruelty;
+- retreat drivers who move recruits to clinic-chapels and closed care homes;
+- after-sun cleaners who remove cups, bedding, identity papers, and failed-warning evidence.
 
 This structure distinguishes Mercy of the Quiet Sun from a one-event death cult. It
 has roles, procedure, doctrine,
@@ -398,15 +397,13 @@ resentment toward rescue recovery.
 
 ### Confirmed Operational Facts
 
- Mercy of the Quiet Sun is an outside cultic apocalypse-mercy sect and not
- an
+- Mercy of the Quiet Sun is an outside cultic apocalypse-mercy sect and not an
  A.C.T body.
-— The sect operates through care, hospice, shelter, and retreat channels.
-— Its rites and substances can reduce panic while undermining evacuation and consent.
- The group has obstructed A.C.T, Grey Harbor, and other rescue efforts during active
- danger.
- The sect's operational relationship to A.C.T is negative because it
- encourages surrender where containment requires survival action.
+- The sect operates through care, hospice, shelter, and retreat channels.
+- Its rites and substances can reduce panic while undermining evacuation and consent.
+- The group has obstructed A.C.T, Grey Harbor, and other rescue efforts during active danger.
+- The sect's operational relationship to A.C.T is negative because it encourages surrender where containment
+ requires survival action.
 
 ### Active Intelligence Assessment
 
@@ -424,10 +421,10 @@ impossible. These are separate apocalypse relationships and must not be merged.
 ### Persistent Questions
 
 - Who or what is the Warm Witness?
- Are quieting effects produced primarily by substances, hymn
- cadence, room light, grief state, or combined ritual conditions?
+- Are quieting effects produced primarily by substances, hymn cadence, room light, grief state, or
+ combined ritual conditions?
 - How many clinic-chapels operate under legitimate hospice licenses?
- Has the sect ever correctly identified a truly nonrecoverable event before A.C.T confirmed it?
+- Has the sect ever correctly identified a truly nonrecoverable event before A.C.T confirmed it?
 - Do Noon Nurses have medical training, anomalous training, or both?
 - What happens to persons listed in mercy ledgers as fully quieted?
 - Has the sect infiltrated public disaster shelters through ordinary volunteer channels?

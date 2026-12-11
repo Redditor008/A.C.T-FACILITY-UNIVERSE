@@ -82,8 +82,8 @@ ARM appears in five major roles:
 - civilian perception management around A.C.T buildings, false companies, and restricted infrastructure;
 - surveillance dampening against ordinary cameras, map services, delivery systems, and casual drone observation;
 - emergency misdirection during breach response, transport arrival, or surface lockdown;
- post-incident normalcy support when an area must remain publicly
- boring long enough for Civil Covert to replace the story.
+- post-incident normalcy support when an area must remain publicly boring long enough for Civil
+ Covert to replace the story.
 
 ARM is therefore a normalcy technology as much as a site technology. It is
 one of the reasons A.C.T can exist inside a
@@ -462,21 +462,17 @@ Each system requires its own individual technology record. This file covers only
 
 ## OPEN ENGINEERING AND INTELLIGENCE QUESTIONS
 
- How much long-term ARM exposure changes staff expectations of public attention remains incompletely studied.
-— Can hostile GOIs map ARM edges by tracking what civilians do not photograph?
-— Do repeated ARM-WHITE activations create civilian memory scars similar to low-grade amnestic aftereffects?
- Can ARM and RSA overlap cause a location to remain physically stable while
- becoming
+- How much long-term ARM exposure changes staff expectations of public attention remains incompletely studied.
+- Can hostile GOIs map ARM edges by tracking what civilians do not photograph?
+- Do repeated ARM-WHITE activations create civilian memory scars similar to low-grade amnestic aftereffects?
+- Can ARM and RSA overlap cause a location to remain physically stable while becoming
  narratively suspicious?
- Are old estate boundary practices embedded in the Siena Alpha lineage still present
- in
+- Are old estate boundary practices embedded in the Siena Alpha lineage still present in
  modern node behavior?
-— How many current map-service anomalies are ARM artifacts rather than outside probes?
- Can social-media swarm behavior overload a local ARM field faster than Civil Covert
- can
+- How many current map-service anomalies are ARM artifacts rather than outside probes?
+- Can social-media swarm behavior overload a local ARM field faster than Civil Covert can
  redirect narrative?
- What happens if ARM attempts to make an already famous site unremarkable after
- exposure
+- What happens if ARM attempts to make an already famous site unremarkable after exposure
  has hardened?
 
 ---

@@ -68,11 +68,13 @@ Archive that change occurred rather than silently accepting the new version.
 
 QNB appears in five major roles:
 
- central archive hardening for anomaly files, GOI records, technology records, site logs, and command minutes;
- floor and site structural hardening, especially F-7 Central Archive and Site 03 Kurokawa Archive Node;
-— field evidence capture through portable or head-mounted buffers used in unstable locations;
-— recovered-document quarantine for texts that rewrite themselves or their readers' memory of them;
-— restoration review after temporal, causal, narrative, or public-record disturbance.
+- central archive hardening for anomaly files, GOI records, technology records, site logs, and command
+ minutes;
+- floor and site structural hardening, especially F-7 Central Archive and Site 03 Kurokawa Archive
+ Node;
+- field evidence capture through portable or head-mounted buffers used in unstable locations;
+- recovered-document quarantine for texts that rewrite themselves or their readers' memory of them;
+- restoration review after temporal, causal, narrative, or public-record disturbance.
 
 QNB is the reason A.C.T can compare before and after when before has been
 attacked.
@@ -442,22 +444,18 @@ Each system requires its own individual technology record. This file covers only
 
 ## OPEN ENGINEERING AND INTELLIGENCE QUESTIONS
 
- Can QNB preserve a record if the decision to write that record is
- erased
+- Can QNB preserve a record if the decision to write that record is erased
  before accession?
-— How many QNB-preserved contradictions represent hostile alteration rather than ordinary human error?
- Can hostile actors poison a buffer by inserting false records before a known
- reset?
- Do Ninefold Ark memory banks preserve continuity by similar means or by unrelated
- preservation
+- How many QNB-preserved contradictions represent hostile alteration rather than ordinary human error?
+- Can hostile actors poison a buffer by inserting false records before a known reset?
+- Do Ninefold Ark memory banks preserve continuity by similar means or by unrelated preservation
  doctrine?
-— Can prolonged reliance on QNB make staff distrust living witnesses too quickly?
- What combined failure mode appears when QNB restoration, ARM public dulling, RSA hard
- anchor,
- and NEMNOLIA-derived
- amnestic treatment overlap?
-— Are [BLANK] crystal canisters finite in supply, reusable, or slowly accumulating narrative fatigue? What
-does QNB-BLACK mean if both current history and preserved history contain matching evidence of tampering?
+- Can prolonged reliance on QNB make staff distrust living witnesses too quickly?
+- What combined failure mode appears when QNB restoration, ARM public dulling, RSA hard anchor,
+ and NEMNOLIA-derived amnestic treatment overlap?
+- Are [BLANK] crystal canisters finite in supply, reusable, or slowly accumulating narrative fatigue?
+- What does QNB-BLACK mean if both current history and preserved history contain matching evidence
+ of tampering?
 
 ---
 

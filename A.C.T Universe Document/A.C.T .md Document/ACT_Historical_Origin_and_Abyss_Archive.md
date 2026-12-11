@@ -92,18 +92,14 @@ age.
 These signs included:
 
 - folklore that should have remained only story, manifesting directly in front of witnesses
-  ghosts and dead presences that no longer remained in rumor, but appeared openly
-  to
+- ghosts and dead presences that no longer remained in rumor, but appeared openly to
   the living
 - the first known **Anomalous Earthquake**, whose origin was not natural in the slightest
-  a mysterious forest from which a person could vanish for years and emerge
-  physically
-  healthy, but confused and
-  temporally displaced
+- a mysterious forest from which a person could vanish for years and emerge physically
+  healthy, but confused and temporally displaced
 - contradictory events in recorded history that neither scientists nor historians could fully reconcile
-  reports of a living human being who had been alive since before the
-  year
-  **15xx** and had not meaningfully aged
+- reports of a living human being who had been alive since before the
+  year **15xx** and had not meaningfully aged
 
 These incidents were isolated at first, but to the members of ERE they suggested
 something horrifying: the world was
@@ -265,8 +261,7 @@ As funding, secrecy, recruitment, and necessity increased:
 - the Central shaft was reinforced
 - the Facility grew upward
 - additional operational layers were constructed
-  the wings were added over time as the demands of containment, research, security,
-  intelligence,
+- the wings were added over time as the demands of containment, research, security, intelligence,
   and medicine grew
 
 In this sense, A.C.T was not built downward from an office.

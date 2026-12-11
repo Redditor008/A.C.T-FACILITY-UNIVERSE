@@ -35,9 +35,8 @@ This doctrine exists to answer five standing questions:
 2. How is exposure tracked before harm becomes permanent?
 3. What rights remain after clearance is granted?
 4. What happens to personnel who are damaged but not dead?
-   When does A.C.T have to stop using a person, even if the mission
-   would
-   benefit?
+5. When does A.C.T have to stop using a person, even if the mission would
+  benefit?
 
 ---
 
@@ -115,18 +114,15 @@ discipline, loyalty, debt, memory alteration, and lack of civilian alternatives 
 
 For that reason:
 
-  E-Class assignment must be explained in task-specific language
-  when the individual is capable of understanding the assignment;
-  refusal must be recorded as evidence, even where refusal does not halt the
-  assignment;
-  refusal by an Excommunicated Class subject may trigger command review, not automatic escalation to cruelty;
-  high-risk exposure cannot be approved by the same officer who benefits from the
-  exposure
-  result unless a second
-  approving authority is present;
-— personnel who cannot remember consenting require immediate review before further use;
-  no file may imply that excommunication removes the fact that the subject is
-  still
+- E-Class assignment must be explained in task-specific language when the individual is capable of
+  understanding the assignment;
+- refusal must be recorded as evidence, even where refusal does not halt the assignment;
+- refusal by an Excommunicated Class subject may trigger command review, not automatic escalation to
+  cruelty;
+- high-risk exposure cannot be approved by the same officer who benefits from the exposure
+  result unless a second approving authority is present;
+- personnel who cannot remember consenting require immediate review before further use;
+- no file may imply that excommunication removes the fact that the subject is still
   a person.
 
 A.C.T does not call coerced obedience consent. A.C.T may still proceed under Excommunicated Class authority, but the
@@ -294,13 +290,11 @@ The following are prohibited under this doctrine:
 - using amnestics to pretend excommunication equals consent;
 - forcing a handler to continue because a subject prefers them;
 - classifying compassion as contamination without evidence;
-  pushing BRUISED E-Class personnel into high-risk duty to meet
-  schedule pressure without recording the institutional violation;
+- pushing BRUISED E-Class personnel into high-risk duty to meet schedule pressure without recording the
+  institutional violation;
 - keeping transformed personnel on payroll without identity review;
-  calling a person "asset" in medical-care files unless the person is no longer
-  legally
-  or cognitively addressable by
-  name and O5 has sealed the reason.
+- calling a person "asset" in medical-care files unless the person is no longer legally
+  or cognitively addressable by name and O5 has sealed the reason.
 
 ---
 

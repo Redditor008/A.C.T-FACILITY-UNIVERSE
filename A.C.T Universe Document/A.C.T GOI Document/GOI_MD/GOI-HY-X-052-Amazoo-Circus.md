@@ -288,8 +288,7 @@ A.C.T will not:
 - reproduce the chant used against the subject outside sealed analysis;
 - force the subject to sing for acoustic testing;
 - classify escaped child performers as hostile without individual evidence;
- accept a burned tent, abandoned cage, or dead animal as proof that Grand
- Master
+- accept a burned tent, abandoned cage, or dead animal as proof that Grand Master
  Amazoo is gone.
 
 Escalation is required if any traveling fairground advertises a "singing monster," "amazing gift," "silent song,"
@@ -339,13 +338,14 @@ A.C.T NOTE: This phrase is restricted from casual quotation around AFD-SU-507.
 
 ### Confirmed Operational Facts
 
- Amazoo Circus was named as an unregistered anomalous humanoid collective in AFD-SU-507's discovery record.
-— A.C.T raided the Circus under Operation BIG TOP and Broken Ring response framing.
-— AFD-SU-507 was recovered from a reinforced iron cage.
-— Grand Master Amazoo, POI-0507, remains uncaptured in the primary anomaly file.
- The subject's trauma triggers include crowds, command posture, loud noise, and memories of Grand Master Amazoo.
- Recovered diary material repeatedly references an absent partner, a tyrant figure, two young lions, chanting
- audiences, forced singing, and abandonment.
+- Amazoo Circus was named as an unregistered anomalous humanoid collective in AFD-SU-507's discovery record.
+- A.C.T raided the Circus under Operation BIG TOP and Broken Ring response framing.
+- AFD-SU-507 was recovered from a reinforced iron cage.
+- Grand Master Amazoo, POI-0507, remains uncaptured in the primary anomaly file.
+- The subject's trauma triggers include crowds, command posture, loud noise, and memories of Grand
+ Master Amazoo.
+- Recovered diary material repeatedly references an absent partner, a tyrant figure, two young lions,
+ chanting audiences, forced singing, and abandonment.
 
 ### Active Intelligence Assessment
 
@@ -360,25 +360,20 @@ its full performer inventory was never confirmed.
 - Is Grand Master Amazoo human, anomalous, transformed, title-bound, or replaced between shows?
 - Why was AFD-SU-507 selected as the singing monster?
 - Were her claws natural, surgically altered, anomalously gifted, or created by Amazoo?
- What does "The Amazing Gift" originally refer to: claws, partner, curse, stage name,
- or
+- What does "The Amazing Gift" originally refer to: claws, partner, curse, stage name, or
  augmentation?
 - Who was the person AFD-SU-507 says was "not here"?
- Did the missing partner escape, die, transform, betray her, or get sold to
- another
+- Did the missing partner escape, die, transform, betray her, or get sold to another
  act?
- Who is the "she" in the line "Why did she have to leave
- it
+- Who is the "she" in the line "Why did she have to leave it
  all alone?"
- Is the "he" in the diary Grand Master Amazoo, a handler, a replacement
- performer,
- a hallucinated authority, or a role
- played by multiple people?
+- Is the "he" in the diary Grand Master Amazoo, a handler, a replacement performer,
+ a hallucinated authority, or a role played by multiple people?
 - What happened to the two young lions?
- Were the lions ordinary animals, anomalous entities, transformed children, protective performers, or a failed act?
+- Were the lions ordinary animals, anomalous entities, transformed children, protective performers, or a failed
+ act?
 - Why did the lions "not obey" and who led them astray?
- Did Operation BIG TOP interrupt the Circus, or did the Circus allow the
- raid
+- Did Operation BIG TOP interrupt the Circus, or did the Circus allow the raid
  to discard unwanted evidence?
 - Why was AFD-SU-507 abandoned instead of moved with the others?
 - How many other cages were present before A.C.T arrived?
@@ -387,19 +382,17 @@ its full performer inventory was never confirmed.
 - Were audience members customers, victims, worshippers, batteries, or witnesses under influence?
 - Was the chant spontaneous cruelty or a controlled performance mechanism?
 - What did the emotional siphoning feed?
- Does the phrase "Time is dead and gone" indicate temporal anomaly, show motto,
- depression,
+- Does the phrase "Time is dead and gone" indicate temporal anomaly, show motto, depression,
  or a dead timekeeper act?
 - Why does the show have to go on after time is dead?
- Did Amazoo Circus use real circus routes, or did it appear where grief
- and
+- Did Amazoo Circus use real circus routes, or did it appear where grief and
  spectacle were already waiting?
- What happened to the Circus's money, tickets, animals, wagons, posters, and cages after public erasure?
+- What happened to the Circus's money, tickets, animals, wagons, posters, and cages after public
+ erasure?
 - Are there other Amazoo survivors misfiled as monsters in local folklore?
 - Has Grand Master Amazoo rebuilt under another name?
 - Would AFD-SU-507 recognize Amazoo's voice, or only the command posture?
- Is the Circus trying to reclaim her, silence her, or leave her as
- bait
+- Is the Circus trying to reclaim her, silence her, or leave her as bait
  for A.C.T?
 
 ### Intelligence Confidence

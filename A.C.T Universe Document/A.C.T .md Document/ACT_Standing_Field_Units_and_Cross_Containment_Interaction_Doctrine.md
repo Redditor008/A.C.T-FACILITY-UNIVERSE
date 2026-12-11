@@ -115,7 +115,8 @@ be treated as candidates for future full register entries:
 - **Recovery Team Alpha-9** — future-origin weapon recovery / AFD-OB-312 chain;
 - **Recovery Team Alpha-7** — combat-object recovery / Ball of Knife chain;
 - **Recovery Team Beta-2** — Site-03 archival recovery / Book of Hero chain;
-  **Recovery Team Gamma-6** — Tactical Containment raid unit / Circus Monster and Amazoo Circus chain;
+- **Recovery Team Gamma-6** — Tactical Containment raid unit / Circus Monster and Amazoo Circus
+  chain;
 - **Recovery Team Gamma-9** — dimensional/place recovery / Dark World Door chain;
 - **ERE Tactical Divers** — maritime recovery and hostile biological contact / Death-Angler chain;
 - **Chronometric Review Cell** — time-injury, loop, and clock anomaly review;

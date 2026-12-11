@@ -120,16 +120,14 @@ countries. Its supply chain demonstrates corporate continuity even when its shel
 A.C.T assessment identifies the following probable layers:
 
 - design rooms that create protective object forms around child psychology and domestic concealment;
- anomalous materials staff who work with thread, wax, paper,
- music, lullaby recordings, sleep residue, and unknown soft
- composites;
+- anomalous materials staff who work with thread, wax, paper, music, lullaby recordings, sleep residue,
+ and unknown soft composites;
 - child-trauma consultants or clinicians who shape products around real fear responses;
- donation coordinators who place items in hospitals, shelters, schools, and homes after abnormal events;
+- donation coordinators who place items in hospitals, shelters, schools, and homes after abnormal events;
 - warranty clerks who receive child drawings, broken toys, whispered reports, and caregiver letters;
 - recall teams who remove products after failure, misuse, or adult tampering;
 - repair van crews who arrive before public authorities can determine who requested them;
- ethics or safety reviewers whose rules are visible in warnings but whose identities
- remain
+- ethics or safety reviewers whose rules are visible in warnings but whose identities remain
  sealed.
 
 This structure separates Lullaby Works from a lone creator. It behaves like a company
@@ -402,13 +400,12 @@ understands misuse and unintended injury. Full failure files remain unrecovered.
 
 ### Confirmed Operational Facts
 
- Lullaby Works is an outside corporate network, not an A.C.T program or internal
- child-care
+- Lullaby Works is an outside corporate network, not an A.C.T program or internal child-care
  tool supplier.
-— Its products recur across separate jurisdictions under multiple public-facing brands and donation routes.
-— Several recovered items have protected minors during anomalous events or reduced post-incident harm.
-— The group possesses manufacturing or modification knowledge sufficient for repeatable protective anomalous objects.
-— The group withholds manufacturing source data, leadership identities, and full product-failure records.
+- Its products recur across separate jurisdictions under multiple public-facing brands and donation routes.
+- Several recovered items have protected minors during anomalous events or reduced post-incident harm.
+- The group possesses manufacturing or modification knowledge sufficient for repeatable protective anomalous objects.
+- The group withholds manufacturing source data, leadership identities, and full product-failure records.
 
 ### Active Intelligence Assessment
 
@@ -425,24 +422,18 @@ second trauma.
 
 ### Persistent Questions
 
- Who founded Lullaby Works, and was the founder a survivor, parent, clinician, anomaly,
- or
+- Who founded Lullaby Works, and was the founder a survivor, parent, clinician, anomaly, or
  former containment worker?
- How does the group identify children at risk before public reports or A.C.T
- detection
+- How does the group identify children at risk before public reports or A.C.T detection
  in some cases?
- What material source allows soft toys, paper goods, lamps, and blankets to respond
- to
+- What material source allows soft toys, paper goods, lamps, and blankets to respond to
  abnormal threats?
-— How many product failures exist in sealed Lullaby Works records?
- Does Lullaby Works ever refuse protection to a child, and if so, by
- what
+- How many product failures exist in sealed Lullaby Works records?
+- Does Lullaby Works ever refuse protection to a child, and if so, by what
  rule?
-— Are some items protecting children from threats created by earlier Lullaby Works products?
- Why do several lullaby recordings contain voices matching missing adults who have no
- known
- relation to the purchasing
- families?
+- Are some items protecting children from threats created by earlier Lullaby Works products?
+- Why do several lullaby recordings contain voices matching missing adults who have no known
+ relation to the purchasing families?
 
 ### Intelligence Confidence
 

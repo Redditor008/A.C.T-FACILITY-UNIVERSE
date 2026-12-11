@@ -1469,14 +1469,10 @@ Distributed Recording, and Synchronized Calendar Set / Sounding Texts
 ## Numbering Rule
 
 - A.C.T-origin technology uses one sequential technology number only: `TECH-ACT-001`, `TECH-ACT-002`, and onward.
-  GOI-linked technology uses the GOI registry number plus a dash-number for that GOI's
-  technology
-  sequence:
-  `TECH-GOI-071-1` means the first registered technology attached to GOI number 071.
-  The dash-number is the technology number from that GOI. The three-digit number before
-  the
-  dash is the GOI number, not
-  the technology sequence.
+- GOI-linked technology uses the GOI registry number plus a dash-number for that GOI's technology
+  sequence: `TECH-GOI-071-1` means the first registered technology attached to GOI number 071.
+- The dash-number is the technology number from that GOI. The three-digit number before the
+  dash is the GOI number, not the technology sequence.
 
 ## Active Format Rules
 
@@ -1484,11 +1480,9 @@ Distributed Recording, and Synchronized Calendar Set / Sounding Texts
 - Keep each document above 200 words.
 - Record concrete function, custody, operating limits, failure behavior, and handling rules.
 - Preserve unknowns where A.C.T has not recovered complete schematics or long-term data.
-  Do not flatten GOI technology into A.C.T ownership unless a file explicitly states
-  appropriation
+- Do not flatten GOI technology into A.C.T ownership unless a file explicitly states appropriation
   or licensing.
-  Do not use a technology record to replace anomaly, GOI, personnel, witness, medical,
-  or
+- Do not use a technology record to replace anomaly, GOI, personnel, witness, medical, or
   incident files.
 - Censor living patients, active facility coordinates, exploitable schematics, and hostile-use instructions.
 

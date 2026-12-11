@@ -76,7 +76,7 @@ The 004-series appears in five major roles:
 - medical and cognitive intervention where a remembered hazard continues to harm the person;
 - field personnel stabilization after exposure, with aftercare and repeated-use review;
 - containment of memetic, dream, temporal, identity, or recovered-document contamination;
- secrecy preservation when public knowledge would spread panic, hostile recruitment, or further anomaly activation.
+- secrecy preservation when public knowledge would spread panic, hostile recruitment, or further anomaly activation.
 
 004 use must be paired with aftercare. A.C.T doctrine states that amnestics are a
 normalcy tool, not a universal
@@ -432,7 +432,7 @@ The 004-series interacts with, but is distinct from:
 - Anti Reality Mesh System, which reduces attention before exposure hardens;
 - Reality Stabilization Anchor System, which stabilizes rooms and sites rather than memory;
 - Refined NEMNOLIA Sap, the active material lineage used inside the compound system;
- Neural Lacing Type 004-MOD, which provides an internal auto-forget filter rather than administered treatment;
+- Neural Lacing Type 004-MOD, which provides an internal auto-forget filter rather than administered treatment;
 - Banalist White-Noise Broadcast, which disrupts narrative scripting through acoustic systems.
 
 Each system requires its own individual technology record. This file covers the 004-Series Amnestic Compound System as
@@ -442,17 +442,17 @@ an A.C.T-controlled technology lineage.
 
 ## OPEN ENGINEERING, MEDICAL, AND ETHICS QUESTIONS
 
- Can any 004-grade be made safer without hiding the NEMNOLIA provenance that keeps
- staff
+- Can any 004-grade be made safer without hiding the NEMNOLIA provenance that keeps staff
  cautious?
-— How many repeated short-window administrations equal one severe continuity injury?
-— Can partial truth shards be standardized, or must every shard remain case-specific?
- Do QNB-preserved contradictions worsen distress in treated personnel who later read their own pre-treatment records?
-— Can 004 use aggravate Namewright-style identity instability or Missing 404 record absence? — What
-long-term biological cost exists for people exposed only to stabilized low-grade compounds? Is full
-reversal possible after 004-E or higher, or only reconstruction through records and testimony?
- What failure mode appears if 004 treatment occurs during ARM-WHITE public dulling and
- RSA-WHITE
+- How many repeated short-window administrations equal one severe continuity injury?
+- Can partial truth shards be standardized, or must every shard remain case-specific?
+- Do QNB-preserved contradictions worsen distress in treated personnel who later read their own pre-treatment
+ records?
+- Can 004 use aggravate Namewright-style identity instability or Missing 404 record absence?
+- What long-term biological cost exists for people exposed only to stabilized low-grade compounds?
+- Is full reversal possible after 004-E or higher, or only reconstruction through records and
+ testimony?
+- What failure mode appears if 004 treatment occurs during ARM-WHITE public dulling and RSA-WHITE
  hard anchoring?
 
 ---

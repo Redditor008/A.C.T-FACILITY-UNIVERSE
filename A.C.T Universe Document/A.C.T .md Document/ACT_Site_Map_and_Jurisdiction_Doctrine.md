@@ -103,7 +103,8 @@ When multiple sites could claim an event, A.C.T resolves control according to th
 3. **Recovery speed** — which site can physically reach it first
 4. **Anomaly specialization** — which site is best suited to the anomaly profile
 5. **Command proximity** — which command chain is already active in the region
-   **Cross-site review** — if conflict persists, Site Governance Review or higher authority resolves final assignment
+6. **Cross-site review** — if conflict persists, Site Governance Review or higher authority resolves final
+   assignment
 
 The nearest site is not always the correct site.
 

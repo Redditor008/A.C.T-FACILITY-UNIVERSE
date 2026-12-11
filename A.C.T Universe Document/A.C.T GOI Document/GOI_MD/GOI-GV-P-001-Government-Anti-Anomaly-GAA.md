@@ -317,16 +317,15 @@ or that GAA personnel are admitted into all operational matters. Cooperation is 
 
 The normal sequence is as follows:
 
-   A.C.T identifies an event requiring state-facing authority,
-   legal masking, protected logistics, or civil continuity support.
+1. A.C.T identifies an event requiring state-facing authority, legal masking, protected logistics, or civil continuity
+   support.
 2. Intelligence Division determines the smallest GAA interface capable of supporting the requirement.
-   The responsible Site command body confirms whether disclosure
-   of the operational need threatens containment, personnel
-   safety, or a protected archive boundary.
+3. The responsible Site command body confirms whether disclosure of the operational need threatens containment,
+   personnel safety, or a protected archive boundary.
 4. GAA receives a bounded task request rather than a full anomaly explanation.
 5. The action is documented through a restricted cross-reference chain.
-   Archive and Intelligence conduct a post-action review for leakage,
-   unauthorized retention, political overreach, and future dependency risk.
+6. Archive and Intelligence conduct a post-action review for leakage, unauthorized retention, political overreach, and
+   future dependency risk.
 
 The smallest possible disclosure is preferred. A larger briefing is not proof of trust;
 it is a risk condition that
@@ -338,17 +337,16 @@ GAA requests are not routed solely by national border. The responsible A.C.T SIT
 selected according to containment
 viability, secrecy urgency, recovery speed, specialization, and active command proximity.
 
-  **ACT-SITE-01-US-W / Redwood Veil Complex** supports
-  high-population urban continuity issues, artifact-routing cover,
-  and black-market-sensitive government interfaces.
-  **ACT-SITE-02-RU-N / White Grave Station** may require GAA assistance for remote cold-zone transport, quarantine
-  cover, or restricted infrastructure actions.
-  **ACT-SITE-03-JP-E / Kurokawa Archive Node** is consulted when a government records path, media channel, or digital
-  document chain becomes an information hazard.
-— **ACT-SITE-04-BR-C / Verde Null Bio-Reserve** may request restricted environmental, quarantine, or land-use support
-  where in-place biological containment affects civilian territory.
-  **ACT-SITE-05-ID-C / Nusantara Deep Relay** may require maritime, emergency, or coastal administrative cover during
-  sea-bound and seismic incidents.
+- **ACT-SITE-01-US-W / Redwood Veil Complex** supports high-population urban continuity issues, artifact-routing
+   cover, and black-market-sensitive government interfaces.
+- **ACT-SITE-02-RU-N / White Grave Station** may require GAA assistance for remote cold-zone transport, quarantine
+   cover, or restricted infrastructure actions.
+- **ACT-SITE-03-JP-E / Kurokawa Archive Node** is consulted when a government records path, media channel,
+   or digital document chain becomes an information hazard.
+- **ACT-SITE-04-BR-C / Verde Null Bio-Reserve** may request restricted environmental, quarantine, or land-use support
+   where in-place biological containment affects civilian territory.
+- **ACT-SITE-05-ID-C / Nusantara Deep Relay** may require maritime, emergency, or coastal administrative cover during
+   sea-bound and seismic incidents.
 
 Central command retains final interpretive authority when a GAA matter touches cross-site classification, foundational
 archive material, or a dispute between government consequence and containment necessity.
@@ -446,14 +444,16 @@ hold normalcy together, but incapable of independently defining what normalcy mu
 
 ### Unresolved Intelligence Questions
 
-Which GAA liaison channels remain dependent on historical arrangements that no current officer fully understands? How
-many state-facing personnel know the GAA by a function but not by its formal
-name? Which existing government
-continuity procedures were originally built for ordinary disaster management and have since become vulnerable to
-anomalous misuse? Can a hostile GOI obtain GAA authority by impersonation, coercion, or documentary compromise without
-ever learning the wider Facility structure? At what point does repeated reliance on GAA
-support create a dependency
-that weakens A.C.T operational independence?
+- Which GAA liaison channels remain dependent on historical arrangements that no current officer fully
+   understands?
+- How many state-facing personnel know the GAA by a function but not by its
+   formal name?
+- Which existing government continuity procedures were originally built for ordinary disaster management and have
+   since become vulnerable to anomalous misuse?
+- Can a hostile GOI obtain GAA authority by impersonation, coercion, or documentary compromise without
+   ever learning the wider Facility structure?
+- At what point does repeated reliance on GAA support create a dependency that weakens
+   A.C.T operational independence?
 
 ### Standing Restriction Order
 

@@ -499,17 +499,15 @@ file, rather than treating the scaffold list as a finished menu.
 
 The controlled production rule for new GOIs remains active:
 
-Central Archive issues a registry creation order for the GOI or GOIs. A selected
-GOI may come from an anomaly mention,
-a new approved name, or a rewritten scaffold slot; scaffold names are not assumed
-approved. Each selected new GOI
-receives one detailed Markdown dossier in `Group of Interest Registry
-collection, Central Archive` and one matching plain-text reading copy in
-`Group of Interest Registry collection, plain-text reading copies`. Each pair
-is checked for universal format, continuity, classification, originality, tone, and requested revisions. No extra
-unselected original GOI dossier pair is created from the scaffold list or from scan
-results without Central Archive
-approval.
+1. Central Archive issues a registry creation order for the GOI or GOIs. A selected
+  GOI may come from an anomaly mention, a new approved name, or a rewritten
+  scaffold slot; scaffold names are not assumed approved.
+2. Each selected new GOI receives one detailed Markdown dossier in
+  `Group of Interest Registry collection, Central Archive` and one matching plain-text reading copy in
+`Group of Interest Registry collection, plain-text reading copies`.
+3. Each pair is checked for universal format, continuity, classification, originality, tone, and requested revisions.
+4. No extra unselected original GOI dossier pair is created from the scaffold list or
+  from scan results without Central Archive approval.
 
 Expanding, correcting, or reviewing an existing source-registry dossier does not count as creating a new original GOI.
 
@@ -541,16 +539,18 @@ during that individual creation phase.
 
 Every future original GOI in this folder must remain an original A.C.T. core creation:
 
-It must use A.C.T.'s existing GOI classification stack: Nature Class, Alignment Class, Reach Class, Anomalous
-Capability, Threat Level, Secrecy Risk, and A.C.T. Posture. It must serve a distinct role around Structural Reality,
-secrecy, containment, Transformation, site jurisdiction, or the human cost of those systems. It must not duplicate the
-core role of GAA, A-GA, Anstrall Market, Children of the Deep, DREAM .INC, or
-Liberty Freedoms. It must not turn
-A.C.T. into an SCP derivative, a Project Moon crossover, or a generic clone of
-another fictional organization. It must
-not use source material, events, characters, assets, or lore from `A.C.T Universe Document/A.C.T Anomaly
-Document/Emergent Reality Anomaly/`, including all 715 material. It must not alter the First Lie, ERE, ITHYOS,
-NEMNOLIA, founder self-erasure, or protected main-story revelations without later explicit Central Archive direction.
+- It must use A.C.T.'s existing GOI classification stack: Nature Class, Alignment Class, Reach Class,
+  Anomalous Capability, Threat Level, Secrecy Risk, and A.C.T. Posture.
+- It must serve a distinct role around Structural Reality, secrecy, containment, Transformation, site jurisdiction,
+  or the human cost of those systems.
+- It must not duplicate the core role of GAA, A-GA, Anstrall Market, Children of
+  the Deep, DREAM .INC, or Liberty Freedoms.
+- It must not turn A.C.T. into an SCP derivative, a Project Moon crossover, or
+  a generic clone of another fictional organization.
+- It must not use source material, events, characters, assets, or lore from
+  `A.C.T Universe Document/A.C.T Anomaly Document/Emergent Reality Anomaly/`, including all 715 material.
+- It must not alter the First Lie, ERE, ITHYOS, NEMNOLIA, founder self-erasure, or protected
+  main-story revelations without later explicit Central Archive direction.
 
 ---
 

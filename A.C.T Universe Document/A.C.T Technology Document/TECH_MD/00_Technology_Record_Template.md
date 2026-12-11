@@ -24,16 +24,13 @@
 
 1. Archive Note — identify the technology and why it needs its own record.
 2. Function Summary — what the technology does in practical terms.
-   Origin and Custody — who built it, who controls it, who may use
-   it,
+3. Origin and Custody — who built it, who controls it, who may use it,
    and what ownership gaps remain.
 4. Physical or System Description — known components, materials, interfaces, signals, labels, and variants.
 5. Operating Procedure — authorized deployment and handling without exposing exploitable full schematics.
-   Known Limits — what it cannot do, when it fails, and what staff
-   must
+6. Known Limits — what it cannot do, when it fails, and what staff must
    not assume.
-   Failure History — at least one concrete failure, near miss, abuse case, or
-   unresolved
+7. Failure History — at least one concrete failure, near miss, abuse case, or unresolved
    incident.
 8. Division Use — how A.C.T divisions request, review, store, transfer, or deny use.
 9. Cross-References — linked GOI, anomaly, operational, medical, personnel, and incident files.

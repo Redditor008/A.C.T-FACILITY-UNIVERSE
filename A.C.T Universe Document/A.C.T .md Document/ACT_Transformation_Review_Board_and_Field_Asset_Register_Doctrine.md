@@ -140,10 +140,9 @@ The Board must ask:
 
 - Does the subject understand the proposed use?
 - Can refusal be meaningful inside containment?
-  Will the proposed asset require ongoing pain, fear, memory loss, obedience, or personality reduction?
+- Will the proposed asset require ongoing pain, fear, memory loss, obedience, or personality reduction?
 - Is A.C.T repeating the harm that created the anomaly?
-  Is the subject being called an asset because that word hurts less than
-  victim?
+- Is the subject being called an asset because that word hurts less than victim?
 
 If these cannot be answered, the proposal is denied or suspended.
 
@@ -279,7 +278,7 @@ The Board may not approve:
 - transformation that requires sentient agony as fuel;
 - transformation that permanently erases a subject's personhood for convenience;
 - weaponization of survivor trauma;
-  asset production from childlike subjects without O5 emergency seal and Subject Care dissent record;
+- asset production from childlike subjects without O5 emergency seal and Subject Care dissent record;
 - field use without maintenance and recall conditions;
 - secrecy arguments that hide internal harm from the archive;
 - repeating an enemy GOI's abuse under A.C.T vocabulary.

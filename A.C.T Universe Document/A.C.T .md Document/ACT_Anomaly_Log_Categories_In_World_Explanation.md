@@ -55,9 +55,8 @@ Early A.C.T archive practice stored every log as an independent document. This c
 1. **Over-fragmentation** — one anomaly could generate dozens of small files.
 2. **Loss of sequence** — related events became separated across archive branches.
 3. **Command delay** — containment staff had to search multiple files during active incidents.
-   **Contradictory review chains** — research, security, and
-   archive divisions sometimes updated different logs without
-   seeing each other's conclusions.
+4. **Contradictory review chains** — research, security, and archive divisions sometimes updated different logs
+   without seeing each other's conclusions.
 5. **Narrative contamination risk** — memory, archive, and record-sensitive anomalies could exploit scattered
    documentation.
 

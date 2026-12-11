@@ -111,7 +111,7 @@ A.C.T assessment divides the organization into several functional layers:
 
 - tower watchers who monitor visual, signal, and route anomalies;
 - dead-address clerks who preserve locations after public systems fail;
- absence cartographers who compare old maps, emergency routes, missing trail records, and impossible coordinates;
+- absence cartographers who compare old maps, emergency routes, missing trail records, and impossible coordinates;
 - signal keepers who preserve radio, phone, web, and emergency-call traces;
 - field relays who guide recovery crews without always entering the hazard area;
 - witness continuance officers who make sure missing persons remain legally and socially named;
@@ -363,13 +363,16 @@ verified death. Request granted with Level 4 restriction.
 
 ### Confirmed Operational Facts
 
-Missing 404 Watch Tower is an outside organization with repeated structured contact across separate missing-person,
-dead-address, and vanished-record cases. The group uses the phrase **Not found is not gone** as an operating rule
-across multiple recovered materials. The group has provided actionable location, signal, or record-preservation
-assistance in more than one A.C.T recovery case. The group is not an A.C.T
-internal division and does not accept A.C.T
-command authority. The group preserves names and records that may
-otherwise disappear from civic, digital, or internal lookup systems.
+- Missing 404 Watch Tower is an outside organization with repeated structured contact across separate
+ missing-person, dead-address, and vanished-record cases.
+- The group uses the phrase **Not found is not gone** as an operating rule
+ across multiple recovered materials.
+- The group has provided actionable location, signal, or record-preservation assistance in more than one
+ A.C.T recovery case.
+- The group is not an A.C.T internal division and does not accept A.C.T command
+ authority.
+- The group preserves names and records that may otherwise disappear from civic, digital, or
+ internal lookup systems.
 
 ### Active Intelligence Assessment
 
@@ -384,26 +387,17 @@ partner for cases where normal search, archive, and map logic fail.
 
 ### Persistent Questions
 
- Does Missing 404 Watch Tower possess one central archive, or do multiple towers
- share
- records through nonstandard
- signal exchange?
- Can the group prevent a person from being erased, or does it only
- notice
+- Does Missing 404 Watch Tower possess one central archive, or do multiple towers share
+ records through nonstandard signal exchange?
+- Can the group prevent a person from being erased, or does it only notice
  erasure early enough to respond?
- Why do bells, paper maps, carved signs, and analog photographs survive some Missing
- 404
- effects better than digital
- systems?
- Has the Tower ever hidden a recovered person from A.C.T to keep them
- from
- becoming administratively dead inside
- containment?
-— Are any Tower posts built inside places that are already missing?
- Does the phrase **404** originate from digital error language, an older tower code
- later
- mapped onto digital absence,
- or a coincidence exploited by the group?
+- Why do bells, paper maps, carved signs, and analog photographs survive some Missing 404
+ effects better than digital systems?
+- Has the Tower ever hidden a recovered person from A.C.T to keep them from
+ becoming administratively dead inside containment?
+- Are any Tower posts built inside places that are already missing?
+- Does the phrase **404** originate from digital error language, an older tower code later
+ mapped onto digital absence, or a coincidence exploited by the group?
 
 ### Intelligence Confidence
 

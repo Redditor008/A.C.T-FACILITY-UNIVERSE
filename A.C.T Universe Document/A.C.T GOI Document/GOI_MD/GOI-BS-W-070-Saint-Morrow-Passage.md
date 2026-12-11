@@ -124,7 +124,8 @@ A.C.T identifies these functional layers:
 - Ticket Saints who witness passenger acceptance and route debt;
 - White Clerks who write crossing ledgers and keep passenger lists separated by risk;
 - Route Readers who interpret maps, bells, weather, shadow direction, and checkpoint behavior;
- Last-Porter crews who handle late departures, bodies, objects, and people not fully recognized by the route;
+- Last-Porter crews who handle late departures, bodies, objects, and people not fully recognized by
+ the route;
 - Safe-Host operators who shelter passengers before and after crossing;
 - Border Speakers who train clients in phrases acceptable to abnormal checkpoints;
 - Cold Map custodians who preserve routes that cannot be photographed correctly;
@@ -196,8 +197,7 @@ practices that interact with abnormal travel conditions. Confirmed or strongly a
 - identifying roads that repeat, fold, age, misdeliver, or select passengers;
 - issuing ticket language that reduces passenger loss on certain thresholds;
 - maintaining cold maps that remain readable when ordinary maps update incorrectly;
- using route bells to test whether a vehicle still belongs to its departure
- point;
+- using route bells to test whether a vehicle still belongs to its departure point;
 - negotiating with nonstandard checkpoints through fixed phrases;
 - moving passengers who have partial identity damage, memory gaps, or false papers;
 - suspending routes after injuries, disappearances, or wrong arrivals;
@@ -404,7 +404,8 @@ The audit fragment indicates internal suspension thresholds and confirms that th
 ### Confirmed Operational Facts
 
 - Saint Morrow Passage is an outside passage market and not an A.C.T unit.
- The Passage sells and arranges abnormal transit through unstable roads, ferries, borders, and evacuation routes.
+- The Passage sells and arranges abnormal transit through unstable roads, ferries, borders, and evacuation
+ routes.
 - It has saved civilians and witnesses during route failures.
 - It has also broken quarantine and moved persons of interest.
 - Its tickets, bells, cold maps, and ledgers may have active anomalous relevance.
@@ -423,21 +424,17 @@ condition. A.C.T response must therefore be route-specific rather than ideologic
 
 ### Persistent Questions
 
- Was Saint Morrow a historical person, a route, a ferry, a saint-brand, or
- a
+- Was Saint Morrow a historical person, a route, a ferry, a saint-brand, or a
  threshold intelligence?
- Do Ticket Saints hold anomalous authority, or do routes respond to ticket language
- regardless
+- Do Ticket Saints hold anomalous authority, or do routes respond to ticket language regardless
  of speaker?
-— How many cold maps exist, and do they update when route injuries occur?
-— What happens if a passenger refuses to pay after arrival?
-— Are route debts enforceable through geography, social pressure, or both?
-— Has Namewright Bazaar purchased passage using stolen names?
- Does Anstrall Market hire Saint Morrow routes for object movement, or only imitate
- its
+- How many cold maps exist, and do they update when route injuries occur?
+- What happens if a passenger refuses to pay after arrival?
+- Are route debts enforceable through geography, social pressure, or both?
+- Has Namewright Bazaar purchased passage using stolen names?
+- Does Anstrall Market hire Saint Morrow routes for object movement, or only imitate its
  tickets?
- Can A.C.T build evacuation exits reliable enough to reduce civilian dependence on the
- Passage?
+- Can A.C.T build evacuation exits reliable enough to reduce civilian dependence on the Passage?
 
 ### Intelligence Confidence
 

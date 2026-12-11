@@ -88,17 +88,17 @@ effective layer of containment is **Manners.** As Senior Researcher Thorne (SR-4
 Anti Reality Mesh that doesn't require a power supply."*
 
 *   **Physical Containment:** Using "Boxes" (Small, Medium, Massive) to physically isolate an object.
-    **Perceptual Containment:** Using the **ARM (Anti Reality Mesh)** to hide our
-    Sites from the world. **Social Containment:** Using "Politeness Protocols" to
-    ensure that sentient subjects feel like guests rather than prisoners.
+*   **Perceptual Containment:** Using the **ARM (Anti Reality Mesh)** to hide our Sites from the
+    world.
+*   **Social Containment:** Using "Politeness Protocols" to ensure that sentient subjects feel like guests rather
+    than prisoners.
 
 #### 3. THE DUAL DUTY
 
 Every time we secure a lock or check a sensor, we are performing a
 dual duty:
 1.  **Protecting the World** from the anomaly's influence.
-    **Protecting the Anomaly** from the friction of a world that doesn't want it
-    to
+2.  **Protecting the Anomaly** from the friction of a world that doesn't want it to
     exist.
 
 We are the caretakers of the things that have no home. We provide the
@@ -150,27 +150,26 @@ to the Abyss.
 
 ##### III. THE RESEARCHER CADRE (HIGH, SENIOR, JUNIOR)
 Researchers are our eyes.
-— **High Researchers** bridge the gap between policy and science.
-    **Senior Researchers** (like Dr. Aris Thorne) are the frontline
-    masters of the anomaly. They translate raw chaos into
-    workable logs.
-    **Junior Researchers** provide the essential labor of
-    observation and data-mending. You are the future of the archive;
-    do not mistake your low clearance for a lack of importance. Every typo you
-    fix prevents a causal error.
+*   **High Researchers** bridge the gap between policy and science.
+*   **Senior Researchers** (like Dr. Aris Thorne) are the frontline masters of the anomaly. They
+    translate raw chaos into workable logs.
+*   **Junior Researchers** provide the essential labor of observation and data-mending. You are the future
+    of the archive; do not mistake your low clearance for a lack of importance.
+    Every typo you fix prevents a causal error.
 
 ##### IV. TACTICAL & FIELD OPERATIONS
-The limbs of the Facility. **Field Operators** and **Task Force Commanders** are
-the ones who step into the "Fractures" first. **Facility Guards** protect the
-internal peace. They are trained to see the "Static" before a breach happens.
+The limbs of the Facility.
+*   **Field Operators** and **Task Force Commanders** are the ones who step into the "Fractures"
+    first.
+*   **Facility Guards** protect the internal peace. They are trained to see the "Static" before
+    a breach happens.
 
 ##### V. THE SUPPORT PILLARS (ARCHIVERS, JANITORS, RECRUITERS)
-The cells of the body. **Archivers** are the most critical support role. In A.C.T.,
-information is a hazardous
-material. You are the ones who shield the world from the ink. **Site Janitors**
-perform the most dangerous "Silent
-Work," cleaning the residue of the impossible so that the next shift can walk
-the halls safely.
+The cells of the body.
+*   **Archivers** are the most critical support role. In A.C.T., information is a hazardous material.
+    You are the ones who shield the world from the ink.
+*   **Site Janitors** perform the most dangerous "Silent Work," cleaning the residue of the impossible
+    so that the next shift can walk the halls safely.
 
 #### 3. THE WINGS: DIRECTIONAL DOCTRINE
 
@@ -275,44 +274,39 @@ to a specific type of "Pressure."
 ##### ACT-SITE-01-US-W: REDWOOD VEIL COMPLEX
 *   **Location:** Western United States.
 *   **Specialization:** Urban Artifacts and High-Stress Recovery.
-    **Culture:** Fast-paced and clinical. Site-01 handles the
-    items that "bleed" into the public eye first. If a cursed
-    coin or a self-writing diary is found in a city, it goes to Redwood
-    Veil. It is our primary shield against the
-    collapse of public normalcy.
+*   **Culture:** Fast-paced and clinical. Site-01 handles the items that "bleed" into the public eye
+    first. If a cursed coin or a self-writing diary is found in a city,
+    it goes to Redwood Veil. It is our primary shield against the collapse of
+    public normalcy.
 
 ##### ACT-SITE-02-RU-N: WHITE GRAVE STATION
 *   **Location:** Northern Russia (Arctic).
 *   **Specialization:** Biological Isolation and Unwilling Immortals.
-    **Culture:** Silent, analog, and disciplined. This is the
-    current home of **Dr. Aris Thorne (SR-412)**. The extreme
-    cold is used as a natural suppression layer for anomalies that are too volatile
-    for warmer climates. Here, "Patience"
-    is the primary law.
+*   **Culture:** Silent, analog, and disciplined. This is the current home
+    of **Dr. Aris Thorne (SR-412)**. The extreme cold is used as a natural suppression
+    layer for anomalies that are too volatile for warmer climates. Here, "Patience" is the
+    primary law.
 
 ##### ACT-SITE-03-JP-E: KUROKAWA ARCHIVE NODE
 *   **Location:** Eastern Japan (Tokyo Annex).
 *   **Specialization:** Memetic, Informational, and Exogenous Records.
-    **Culture:** Intellectual and highly restricted. Site-03 is the "Brain" of the archive. It houses the **715-Series
-    (Emergent Reality)** ghost-files. Personnel here are masters of "Causal Scrubbing"—ensuring that the information
-    within a file doesn't become more dangerous than the subject it describes.
+*   **Culture:** Intellectual and highly restricted. Site-03 is the "Brain" of the archive. It houses
+    the **715-Series (Emergent Reality)** ghost-files. Personnel here are masters of "Causal Scrubbing"—ensuring that
+    the information within a file doesn't become more dangerous than the subject it describes.
 
 ##### ACT-SITE-04-BR-C: VERDE NULL BIO-RESERVE
 *   **Location:** Central Brazil (Amazon).
 *   **Specialization:** Non-Natural Biological Organisms and Enclosures.
-    **Culture:** Adaptive and protective. Site-04 is the home
-    of **Vivienne Argent (AFD-SU-827)** and the **Paper Flower
-    (AFD-NB-204)**. It is a "Neutral Good" paradise where we provide a natural home for
-    anomalies that are victims of
-    their own biology.
+*   **Culture:** Adaptive and protective. Site-04 is the home of **Vivienne Argent (AFD-SU-827)** and
+    the **Paper Flower (AFD-NB-204)**. It is a "Neutral Good" paradise where we provide a
+    natural home for anomalies that are victims of their own biology.
 
 ##### ACT-SITE-05-ID-C: NUSANTARA DEEP RELAY
 *   **Location:** Central Indonesia (Archipelago).
 *   **Specialization:** Maritime, Tectonic, and Abyssal Watch.
-    **Culture:** Vigilant and technical. Site-05 monitors the
-    **Proto-Thal (AFD-NB-125)** and serves as the primary relay
-    for the Abyss Floor. They are the guardians of the Fault Lines, watching for
-    any sign that the "Sleeper" is shifting.
+*   **Culture:** Vigilant and technical. Site-05 monitors the **Proto-Thal (AFD-NB-125)** and serves as the primary
+    relay for the Abyss Floor. They are the guardians of the Fault Lines, watching
+    for any sign that the "Sleeper" is shifting.
 
 #### 4. THE ZERO NODE: THE PRIMARY FACILITY
 
@@ -365,15 +359,14 @@ In your orientation, you may have heard senior staff use the term "Neutral Good.
 This is the philosophical engine of
 the Transformation Division.
 
-**Why it is NEUTRAL:** We must remain clinical. We do not transform out of
-emotion. We do not "pity" the anomaly, nor
-do we "hate" it. We treat every subject as a set of variables that
-must be balanced. If we allow our feelings to
-dictate the change, we risk a "Narrative Feedback Loop" that can kill us all.
-**Why it is GOOD:** The ultimate
-objective is the prevention of suffering. We transform the **Paper Flower
-(AFD-NB-204)** from a child's tragedy into a staff blessing. We transform **NEMNOLIA
-(AFD-NB-004)** from a memory-killer into the very medicine that prevents global panic.
+*   **Why it is NEUTRAL:** We must remain clinical. We do not transform out of
+    emotion. We do not "pity" the anomaly, nor do we "hate" it. We treat
+    every subject as a set of variables that must be balanced. If we allow
+    our feelings to dictate the change, we risk a "Narrative Feedback Loop" that can
+    kill us all.
+*   **Why it is GOOD:** The ultimate objective is the prevention of suffering. We transform
+    the **Paper Flower (AFD-NB-204)** from a child's tragedy into a staff blessing. We
+    transform **NEMNOLIA (AFD-NB-004)** from a memory-killer into the very medicine that prevents global panic.
 
 We are taking the things that meant us harm and forcing them to become
 the things that keep us safe. It is a "Good"
@@ -386,25 +379,22 @@ care sits somewhere on this scale.
 
 ##### I. STABILIZATION (CALMING THE STORM)
 The first step is moving a subject from an "Agitated" state to a "Content"
-state. *Example:* We provided **Anny
-(AFD-SU-005)** with books. This wasn't just to be "nice." By allowing her to mimic
-19th-century literature, we "fixed"
-her linguistic glitches and stabilized her sense of self. She stopped being an error
-and started being a person.
+state.
+*   *Example:* We provided **Anny (AFD-SU-005)** with books. This wasn't just to be "nice." By
+    allowing her to mimic 19th-century literature, we "fixed" her linguistic glitches and stabilized her
+    sense of self. She stopped being an error and started being a person.
 
 ##### II. REPURPOSING (FINDING A ROLE)
-Once stable, we ask: "Can this anomaly help us maintain the world?" *Example:* The
-**Infinite Water Jug
-(AFD-OB-492)**. It was once a religious artifact in a tomb. Now, it provides clean,
-microplastic-free water for the O5
-Council. We didn't change its nature; we changed its job.
+Once stable, we ask: "Can this anomaly help us maintain the world?"
+*   *Example:* The **Infinite Water Jug (AFD-OB-492)**. It was once a religious artifact in a
+    tomb. Now, it provides clean, microplastic-free water for the O5 Council. We didn't change
+    its nature; we changed its job.
 
 ##### III. INTEGRATION (BECOMING THE MACHINE)
-The final stage is when the anomaly becomes part of our very existence. *Example:*
-**004-Series Amnestics.** We don't
-even think of them as anomalies anymore. They are "Integrated Assets." They are the
-tools we use to maintain the
-"First Lie." We have successfully "harvested" a reality-break and turned it into a pillar of our foundation.
+The final stage is when the anomaly becomes part of our very existence.
+*   *Example:* **004-Series Amnestics.** We don't even think of them as anomalies anymore. They are
+    "Integrated Assets." They are the tools we use to maintain the "First Lie." We
+    have successfully "harvested" a reality-break and turned it into a pillar of our foundation.
 
 #### 4. THE MORAL OBLIGATION: CARE FOR THE SURVIVOR
 
@@ -442,8 +432,7 @@ world above ignorant of the dark.
 1.  **Transformation is Harmonization.** We seek to find a middle ground.
 2.  **Neutral Good is our Path.** Clinical precision in service of the world's safety.
 3.  **The Anomaly is a Survivor.** We provide the room for them to mend.
-    **We are the students of the Old Blood.** Every asset we gain is
-    a
+4.  **We are the students of the Old Blood.** Every asset we gain is a
     lesson she taught us.
 
 MANDATORY ORIENTATION PHRASE: "We do not just hold the dark. We teach the dark
@@ -494,10 +483,11 @@ does not move in a seamless line, but in massive, recurring cycles.
 
 When a cycle completes, there is a **Minor Pause**—a trillionth of a second where
 reality "hesitates" before starting
-the next iteration. It is during these pauses that most anomalies emerge. **The Leak:**
-Things from other cycles or
-"Exogenous Realities" (Reference: 715-Series) slip through the gap. **The Error:** A law of physics fails to restart
-correctly, creating a permanent "glitch" (e.g., an indestructible lizard or an infinite water jug).
+the next iteration. It is during these pauses that most anomalies emerge.
+*   **The Leak:** Things from other cycles or "Exogenous Realities" (Reference: 715-Series) slip through the
+    gap.
+*   **The Error:** A law of physics fails to restart correctly, creating a permanent "glitch"
+    (e.g., an indestructible lizard or an infinite water jug).
 
 As a researcher, you are not just looking at a "monster." You are looking
 at a **Universal Error Code.**
@@ -523,11 +513,10 @@ We categorize anomalies by the law they break:
 ##### II. THE FRACTURE INDEX (HOW IS IT BROKEN?)
 Sometimes, standard classification fails. We use the **Fracture
 Index** to describe anomalies that break our own documentation logic.
-— **ABSURD:** The anomaly shouldn't fit in the box, but somehow it does.
-    **UNAUTHORED:** The anomaly rewrites its own file or changes its name when we
-    aren't
+*   **ABSURD:** The anomaly shouldn't fit in the box, but somehow it does.
+*   **UNAUTHORED:** The anomaly rewrites its own file or changes its name when we aren't
     looking.
-— **SCHRÖDINGER:** The anomaly is only "contained" when we are actively watching it.
+*   **SCHRÖDINGER:** The anomaly is only "contained" when we are actively watching it.
 
 #### 5. THE FIRST ANCHOR: ITHYOS (AFD-CH-000)
 

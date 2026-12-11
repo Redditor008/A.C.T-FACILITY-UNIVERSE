@@ -83,17 +83,15 @@ identified several recurring parts:
 
 - interior route curtains that conceal the actual travel path and reduce destination fixation;
 - patient-side bell mounts that allow distress signaling even while external communications are masked;
-  soft restraint points designed to fail toward release or slack rather than cutting
-  skin;
-  gentle lock transfer plates mounted near the rear doors, side hatch, or patient
-  bay
+- soft restraint points designed to fail toward release or slack rather than cutting skin;
+- gentle lock transfer plates mounted near the rear doors, side hatch, or patient bay
   threshold;
 - consent-card sleeves visible from the patient cot;
 - low-stimulation lighting and acoustic baffling drawn from Mercy Lock quiet rooms;
-  dual-staff key points requiring both a medical custodian and
-  transfer nurse to convert the bay from care mode to hard
-  seal;
-  public-cover medical storage sufficient to survive police, hospital, or insurance inspection at a surface level.
+- dual-staff key points requiring both a medical custodian and transfer nurse to convert the
+  bay from care mode to hard seal;
+- public-cover medical storage sufficient to survive police, hospital, or insurance inspection at a surface
+  level.
 
 The route curtain is the most distinctive recovered component. Mercy Lock records describe it as a curtain, but the
 recovered segment is not ordinary fabric. It behaves like white medical drape under light, dull grey plastic under
@@ -265,8 +263,7 @@ Known or suspected failure modes include:
 
 - route curtain tearing during pursuit, allowing the patient to see a prohibited landmark;
 - patient bell removal by external medical staff who mistake it for comfort clutter;
-  public police ordering the rear doors opened before a transfer nurse can set
-  the
+- public police ordering the rear doors opened before a transfer nurse can set the
   gentle plate;
 - A.C.T intake teams using surname confirmation despite a no-surname transfer note;
 - ambulance bay conversion into hard seal without patient advocate review;

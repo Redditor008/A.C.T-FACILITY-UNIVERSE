@@ -121,8 +121,7 @@ A.C.T assessment identifies these functional layers:
 - charm handlers who test, label, and restrict low-risk protective objects;
 - medicine runners who move supplies between clinics, shelters, and hidden homes;
 - safe-house owners who provide beds without demanding full testimony;
- witness advisers who teach survivors how to speak to hospitals, police, A.C.T, or
- lawyers;
+- witness advisers who teach survivors how to speak to hospitals, police, A.C.T, or lawyers;
 - route moderators who identify safe transport and warn against predatory markets;
 - bad-buyer boards that list collectors, brokers, cult recruiters, and fake doctors.
 
@@ -375,9 +374,10 @@ enforcement and a direct distinction from predatory anomalous markets.
 ### Confirmed Operational Facts
 
 - Candle-Under Exchange is an outside survivor-aid market and not an A.C.T body.
- The Exchange trades aid, medicine, shelter, advice, routes, and limited protective objects among anomaly survivors.
+- The Exchange trades aid, medicine, shelter, advice, routes, and limited protective objects among anomaly
+ survivors.
 - Its network can protect witnesses and also prevent A.C.T from locating them promptly.
- The Exchange maintains ethical debt limits and bad-buyer warnings distinct from Anstrall Market behavior.
+- The Exchange maintains ethical debt limits and bad-buyer warnings distinct from Anstrall Market behavior.
 - Some exchanged items may be anomalous and require separate custody review.
 
 ### Active Intelligence Assessment
@@ -394,17 +394,15 @@ that fact belongs in the operational assessment rather than being dismissed as c
 
 ### Persistent Questions
 
- Is there any central table authority, or is Candle-Under only a shared code
- among
+- Is there any central table authority, or is Candle-Under only a shared code among
  survivor markets?
-— Who decides whether a charm is low-risk enough for exchange?
-— How often do Lullaby Works or Saint-Vera items pass through Candle-Under tables?
-— Has Anstrall Market infiltrated any Candle-Under nodes to identify desperate sellers?
- What happens when a survivor cannot repay a debt and the local Debt
- Witness
+- Who decides whether a charm is low-risk enough for exchange?
+- How often do Lullaby Works or Saint-Vera items pass through Candle-Under tables?
+- Has Anstrall Market infiltrated any Candle-Under nodes to identify desperate sellers?
+- What happens when a survivor cannot repay a debt and the local Debt Witness
  is corrupt or absent?
-— Are coded survivor boards protected by ordinary secrecy, anomalous obfuscation, or both? Can A.C.T
-build formal aid channels that reduce Exchange dependence without forcing witnesses underground?
+- Are coded survivor boards protected by ordinary secrecy, anomalous obfuscation, or both?
+- Can A.C.T build formal aid channels that reduce Exchange dependence without forcing witnesses underground?
 
 ### Intelligence Confidence
 

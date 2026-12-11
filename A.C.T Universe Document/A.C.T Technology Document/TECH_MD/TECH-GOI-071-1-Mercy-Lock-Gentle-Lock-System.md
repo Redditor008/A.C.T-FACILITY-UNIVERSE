@@ -127,20 +127,17 @@ unauthorized reproduction as both technical risk and diplomatic breach.
 Observed gentle lock installations include the following repeated components:
 
 - a soft-faced interior plate, usually polymer, treated wood, cloth-backed ceramic, or padded metal;
- a concealed hard latch inside the wall rather than on the visible door
- face;
- a patient-side contact point that can be pushed, held, tapped, warmed, or spoken
- to
+- a concealed hard latch inside the wall rather than on the visible door face;
+- a patient-side contact point that can be pushed, held, tapped, warmed, or spoken to
  without opening the door;
- a staff-side keyway hidden behind a sliding medical label rather than a prison-style
- keyhole;
- a manifestation buffer strip along the hinge, threshold, handle, window, or vent, depending on patient risk;
- a consent marker slot where voluntary, substitute, emergency, and disputed custody states can be displayed;
- an emergency release path requiring two staff roles or one staff role plus
- patient-specific
+- a staff-side keyway hidden behind a sliding medical label rather than a prison-style keyhole;
+- a manifestation buffer strip along the hinge, threshold, handle, window, or vent, depending on
+ patient risk;
+- a consent marker slot where voluntary, substitute, emergency, and disputed custody states can be
+ displayed;
+- an emergency release path requiring two staff roles or one staff role plus patient-specific
  safe action;
- a patient bell interface that can override silence protocols when the resident can
- still
+- a patient bell interface that can override silence protocols when the resident can still
  signal distress.
 
 Not every lock contains every component. Mercy Lock tunes each installation to the resident.
@@ -469,18 +466,19 @@ inspection records, anomaly files, GOI files, medical reports, or legal custody 
 
 ## OPEN QUESTIONS
 
-Did the original gentle lock derive from ordinary clinical design, an anomalous door, an old hospice practice, or an
-unrecovered Mercy Lock predecessor device? Which components are essential: soft plate, hidden latch, consent marker,
-buffer strip, bell interface, or staff protocol? Can A.C.T build a noninfringing equivalent without stealing Mercy
-Lock technology or damaging cooperation? Do patient bells interact with gentle locks through vibration, proximity,
-name recognition, or a separate ward system? How often do gentle locks fail because
-patient profiles are not updated
-after memory, body, or name changes? Has Iron Meridian Authority copied any part of
-the system into punitive restraint
-architecture? Can a gentle lock be safe for high-risk hostile entities, or is the
-system limited to patients and
-residents with non-malicious or episodic harm? What long-term psychological outcome differences exist between gentle
-lock rooms and standard hard containment?
+- Did the original gentle lock derive from ordinary clinical design, an anomalous door, an
+ old hospice practice, or an unrecovered Mercy Lock predecessor device?
+- Which components are essential: soft plate, hidden latch, consent marker, buffer strip, bell interface,
+ or staff protocol?
+- Can A.C.T build a noninfringing equivalent without stealing Mercy Lock technology or damaging cooperation?
+- Do patient bells interact with gentle locks through vibration, proximity, name recognition, or a
+ separate ward system?
+- How often do gentle locks fail because patient profiles are not updated after memory,
+ body, or name changes?
+- Has Iron Meridian Authority copied any part of the system into punitive restraint architecture?
+- Can a gentle lock be safe for high-risk hostile entities, or is the system
+ limited to patients and residents with non-malicious or episodic harm?
+- What long-term psychological outcome differences exist between gentle lock rooms and standard hard containment?
 
 ### Intelligence Confidence
 

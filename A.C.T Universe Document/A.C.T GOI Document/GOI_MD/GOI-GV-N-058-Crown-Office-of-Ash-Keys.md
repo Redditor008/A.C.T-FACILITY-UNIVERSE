@@ -119,13 +119,11 @@ A.C.T assessment identifies these functional layers:
 - Keeper-Chancellors who control regional vault, estate, or charter clusters;
 - relic notaries who record ownership, nonownership, loan, burden, and inheritance status;
 - vault ushers who open or refuse rooms according to key order;
- oath witnesses who determine whether a promise, bloodline, estate, or royal seal still
- binds;
+- oath witnesses who determine whether a promise, bloodline, estate, or royal seal still binds;
 - estate stewards who maintain properties containing sealed rooms or custody architecture;
 - procession guards who move relics only on permitted routes;
 - ash ledger clerks who preserve burned or half-burned inventory books;
- quiet mourners who attend transfers where a family line ends before the object
- does.
+- quiet mourners who attend transfers where a family line ends before the object does.
 
 This structure makes the Office more than a noble rumor. It has jobs, procedures,
 custody tools, regional reach, and
@@ -199,8 +197,7 @@ Confirmed or strongly assessed capabilities include:
 - opening rooms that are absent from ordinary estate plans;
 - refusing access through keys that remain cold after fire exposure;
 - preserving partial inventories in burned ledgers readable only during specific custody hearings;
- recognizing when an heir is being claimed by an object rather than inheriting
- it;
+- recognizing when an heir is being claimed by an object rather than inheriting it;
 - moving relics along processional routes without triggering known hazards;
 - sealing museum storage drawers through charter language rather than mechanical locks;
 - delaying property sale until a dangerous room has been witnessed;
@@ -400,14 +397,12 @@ The ledger fragment remains legible only under low candlelight. Digital scans sh
 
 ### Confirmed Operational Facts
 
- The Crown Office of Ash Keys is an outside old-state government office and
- not
+- The Crown Office of Ash Keys is an outside old-state government office and not
  an A.C.T division.
- The Office maintains custody claims over anomalous relics, rooms, keys, estates, and old obligations.
-— Its officers use consistent ash-key, burned-lock, witness, and charter procedures across separate cases.
-— Some Office interventions have prevented breach or harmful inheritance transfer.
- The Office can also delay A.C.T action and block immediate seizure under old-law
- claims.
+- The Office maintains custody claims over anomalous relics, rooms, keys, estates, and old obligations.
+- Its officers use consistent ash-key, burned-lock, witness, and charter procedures across separate cases.
+- Some Office interventions have prevented breach or harmful inheritance transfer.
+- The Office can also delay A.C.T action and block immediate seizure under old-law claims.
 
 ### Active Intelligence Assessment
 
@@ -424,23 +419,18 @@ discovering that some dangers were already named before A.C.T existed.
 
 ### Persistent Questions
 
- Does the Lord Clerk of Ash Keys exist as one person, a rotating
- office,
- or a legal condition activated by custody
- disputes?
- How many crown vaults remain active, and how many are already empty because
- the
+- Does the Lord Clerk of Ash Keys exist as one person, a rotating office,
+ or a legal condition activated by custody disputes?
+- How many crown vaults remain active, and how many are already empty because the
  contents inherited new holders?
- What is the source of ash keys that remain cold after exposure to
- fire?
- Can an A.C.T Site legally accept a burden without accepting the attached apology
- or
+- What is the source of ash keys that remain cold after exposure to fire?
+- Can an A.C.T Site legally accept a burden without accepting the attached apology or
  restitution condition?
-— Are living heirs protected by the Office, trapped by it, or both?
- How many public museums hold objects tagged by the Office under names ordinary
- curators
+- Are living heirs protected by the Office, trapped by it, or both?
+- How many public museums hold objects tagged by the Office under names ordinary curators
  do not understand?
- Did any founder-era containment records rely on Crown Office ledgers before being absorbed into A.C.T archives?
+- Did any founder-era containment records rely on Crown Office ledgers before being absorbed into
+ A.C.T archives?
 
 ### Intelligence Confidence
 
