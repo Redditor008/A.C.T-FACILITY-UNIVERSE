@@ -4,13 +4,13 @@ The work should have been simple.
 
 In the lower archive levels of the A.C.T Facility, where dustless shelves held sealed
 histories and forgotten
-designations, an archiver was assigned a correction order. Old ENTITY records were being reconciled with modern AFD
-files, and someone had to clean the contradictions. Dates had to match. Designations had to align. Dead formats had to
-be brought into present doctrine. It was quiet work, harmless work, the kind of
-assignment given to someone trusted
-enough to see restricted records but unimportant enough not to ask why they had
-drifted out of order in the first
-place.
+designations, an archiver was assigned a correction order. Old ENTITY records were being reconciled with modern
+AFD files, and someone had to clean the contradictions. Dates had to match. Designations had to align. Dead
+formats had to be brought into present doctrine. It was quiet work, harmless work,
+the kind of assignment given to
+someone trusted enough to see restricted records but unimportant enough not to ask why
+they had drifted out of order
+in the first place.
 
 The archiver began with the oldest sealed files.
 
@@ -49,12 +49,12 @@ the ABYSS Floor.
 
 That was when the questions started to become dangerous.
 
-Why had Entity Research Exploration, the organization that existed before A.C.T, really dug beneath the Earth? Why did
-the earliest descent maps resemble something less like engineering plans and more like remembered dreams? Why were
-there references to a white-blue flowering organism years before the Facility had formally classified AFD-NB-004, the
-anomaly later known as The Forgetting Bloom? Why did so many of the earliest
-records around ITHYOS feel less
-incomplete than deliberately wounded?
+Why had Entity Research Exploration, the organization that existed before A.C.T, really dug beneath the Earth? Why
+did the earliest descent maps resemble something less like engineering plans and more like remembered dreams? Why were
+there references to a white-blue flowering organism years before the Facility had formally classified AFD-NB-004,
+the anomaly later known as The Forgetting Bloom? Why did so many of the
+earliest records around ITHYOS feel
+less incomplete than deliberately wounded?
 
 The deeper the archiver went into the buried histories, the more impossible the truth
 became.

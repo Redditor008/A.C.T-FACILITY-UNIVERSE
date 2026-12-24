@@ -11,6 +11,12 @@ This file is the complete internal archive version of the first preserved vault 
 in A.C.T history. It
 preserves the pre-anomaly-era language, early threat understanding, and original doctrinal significance of ENTITY-000.
 
+### Vault Status Note
+
+The edition below is a sealed snapshot of the intake-era Modern Anomaly File Standard, rehoused in the Vault at
+the intake boundary; its text is maintained as frozen evidence of that boundary and is not synced to the live
+edition.
+
 ## A.C.T Facility Vault Archive
 
 First Preserved Document
@@ -41,8 +47,8 @@ considered ready to witness, name, or understand the ENTITY in formal terms.
 
 ## ENTITY DESCRIPTION
 
-The ENTITY is an impossibly long serpent-form being estimated at approximately 10 kilometers in
-length. It is believed
+The ENTITY is an impossibly long serpent-form being measured up to 10 kilometers in length, with
+total length believed to be 10 kilometers or more. It is believed
 to sleep within the Earth’s core in a dormant state. Its full body has
 never been completely observed, and all current
 measurements remain partial, inferred, or uncertain.

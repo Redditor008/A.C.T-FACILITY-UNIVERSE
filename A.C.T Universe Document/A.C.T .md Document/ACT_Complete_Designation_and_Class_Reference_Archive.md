@@ -1,6 +1,6 @@
 # A.C.T FACILITY ARCHIVE FILE — Complete Designation and Class Reference Archive
 
-> **What this record is.** A designation and class reference, 13,097 words. It is built for
+> **What this record is.** A designation and class reference, 13,887 words. It is built for
 > looking things up in, not for reading first. If you are new to the archive, read
 > `ACT_Facility_Archive_Overview.md` before this, and come back here when you need a
 > designation, a clearance level or a class resolved.
@@ -8,7 +8,8 @@
 > **What this edition is.** The archive version of the reference. It preserves the reference
 > as the archive compiled it, so that a designation read in an archived record resolves
 > against the edition that record was written under. The live reference remains the working
-> standard; this archive follows it only when Central Archive declares a sync.
+> standard; this archive is the mirror of the live reference and is kept aligned with it
+> under continuity policy 2.3.
 
 ### Complete Designation and Class Reference
 
@@ -62,15 +63,80 @@ value without expansion, the working interpretation is stated openly in the entr
 - ACT_GOI_Registry_and_External_Threat_Doctrine_Archive (with Part Four)
 - ACT_Site_Registry_File_Standard, ACT_Site_Doctrine_and_Installation_Structure, ACT_Global_Site_Registry
 
+### Sync Declaration
+
+The archive edition on this page is the mirror of the live reference above. Under continuity policy 2.3 the
+archive must match the reference it mirrors, and any drift between them is a maintenance error that Central
+Archive repairs by re-syncing the archive to the live text. This declaration is the standing instruction to keep
+the two editions aligned.
+
 ---
 
 ## Contents
 
-- [PART I — ANOMALY FILE DESIGNATIONS AND CLASSES](#part-i--anomaly-file-designations-and-classes)
-- [PART II — GOI DESIGNATION AND CLASSIFICATION STACK](#part-ii--goi-designation-and-classification-stack)
-- [PART III — SITE, SUB-SITE, AND FLOOR DESIGNATIONS](#part-iii--site-sub-site-and-floor-designations)
-- [PART IV — SUPPORTING RECORD AND LOG CATEGORIES](#part-iv--supporting-record-and-log-categories)
+- [PART I — ANOMALY FILE DESIGNATIONS AND CLASSES](#part-i-anomaly-file-designations-and-classes)
+- [PART II — GOI DESIGNATION AND CLASSIFICATION STACK](#part-ii-goi-designation-and-classification-stack)
+- [PART III — SITE, SUB-SITE, AND FLOOR DESIGNATIONS](#part-iii-site-sub-site-and-floor-designations)
+- [PART IV — SUPPORTING RECORD AND LOG CATEGORIES](#part-iv-supporting-record-and-log-categories)
 - [CLOSING NOTE](#closing-note)
+
+> **What this record is.** A designation and class reference, 13,097 words. It is built for
+> looking things up in, not for reading first. If you are new to the archive, read
+> `ACT_Facility_Archive_Overview.md` before this, and come back here when you need a
+> designation, a clearance level or a class resolved.
+
+### Complete Designation and Class Reference
+
+| FIELD | VALUE |
+|---|---|
+| ARCHIVE STATUS | Active Reference Standard |
+| DISTRIBUTION | Internal / Archive / Classification Review / Training / All Divisions |
+| AUTHORITY | Archive Administration and Classification Review, with Central Archive custody |
+
+#### Archive Note
+This file is the consolidated meaning reference for every designation, code, marker, and class used on A.C.T records.
+Until this file was opened, the same code could be read differently by an
+Archiver, a Field Operator, a Site Director,
+and a Transformation specialist, because its definition lived in a
+different supporting file each time. This reference ends that condition.
+
+The file explains, in full, every entry that appears in an anomaly file, a
+GOI record, or a Site record:
+
+- what each designation structure means, segment by segment;
+- what every code stands for;
+- what every class, category, state, and marker means;
+- when each is assigned;
+- how to read a real designation;
+- and what each must not be confused with.
+
+Meanings are recorded as the archive understands them. Where a source file lists a
+code without expanding its meaning,
+this reference records the standard archival interpretation so that no code is ever left as a bare label. Entries are
+written one code per section. Codes are explained, never merely listed.
+
+#### How Entries Are Read
+Every code entry in this file follows the same shape:
+
+- **The code** and the full words it abbreviates.
+- **Meaning** — what the code actually records.
+- **Assigned when** — the condition that earns the code.
+- **Reading example** — a real or rule-built designation showing the code in use.
+- **Do not confuse with** — the mistakes that have actually been made in the
+  archive.
+
+#### Source Doctrine
+This reference consolidates definitions preserved in the following source records, and where those records list a
+value without expansion, the working interpretation is stated openly in the entry itself:
+
+- ACT_Anomaly_Classification_Manual_Archive (with Part Three)
+- ACT_Internal_Structure_and_Reality_Doctrine_Archive (with Part Two)
+- ACT_Anomaly_Standard_Format and ACT_Anomaly_RCT_Format
+- ACT_Anomaly_Log_Categories_In_World_Explanation
+- ACT_GOI_Registry_and_External_Threat_Doctrine_Archive (with Part Four)
+- ACT_Site_Registry_File_Standard, ACT_Site_Doctrine_and_Installation_Structure, ACT_Global_Site_Registry
+
+---
 
 ## PART I — ANOMALY FILE DESIGNATIONS AND CLASSES
 
@@ -520,6 +586,15 @@ The file, procedure, or record chain cannot be trusted; something is altering th
 not contained, and observation
 determines which.* The anomaly holds both states at once, and the act of looking
 fixes one of them.
+
+#### BL — [ BLANK ]
+
+**Meaning.** *The designation itself cannot be written.* The pair is carried by the one anomaly whose own
+name is blanked from every record that names it; the letters stand for the blank, and they are the filing
+pair, not a containment state.
+
+**Reading example.** `ANM-BL-BL-XXXX`. The record's own index fields state UNAUTHORED containment and NONE
+sub-threat beside the pair, and the file is redacted by its own containment procedures.
 
 #### Fracture Index — Sub-Threat Codes
 The second letter pair of an ANM designation abbreviates the **Fracture Sub-Threat Index**, which describes what the

@@ -1,11 +1,12 @@
 # A.C.T FACILITY ARCHIVE FILE — Standard Anomaly File Format Reference
+
 ## Contents
 
-- [Standard Anomaly File Format Reference](#standard-anomaly-file-format-reference)
 - [FILE SAVING CONVENTION](#file-saving-convention)
 - [FIELD TYPE CODE REFERENCE](#field-type-code-reference)
 - [DESIGNATION FORMAT](#designation-format)
 - [EXAMPLE TEST ANOMALY](#example-test-anomaly)
+- [SITE INTEGRATION NOTE](#site-integration-note)
 
 ## Standard Anomaly File Format Reference
 
@@ -16,10 +17,16 @@
 | AUTHORITY | Classification Administration |
 
 ### Archive Note
+
+### Sync Declaration
+
+The archive edition on this page is the mirror of the live doctrine above. Under continuity policy 2.3 the
+archive must match the doctrine it mirrors, and any drift between them is a maintenance error that Central
+Archive repairs by re-syncing the archive to the live text. This declaration is the standing instruction to keep
+the two editions aligned.
+
 This file is the complete internal archive version of the official Standard Anomaly File Format, including title
 placement, naming convention, designation logic, and record architecture.
-
----
 
 ---
 
@@ -55,6 +62,10 @@ CLEARANCE REQUIRED: [Non-Access / Level E / Level 0 / Level 1 / Level
 CONTAINMENT CLASS: [INERT / RESIDUAL / SPORADIC / UNDISCLOSED /
  ENTROPIC / REACTIVE / EXIGENT / INVERTED /
  UNENCLOSABLE / INTANGIBLE / TIAMAT / [BLANK]]
+
+BOX CLASS: [Small Box / Medium Box / Large Box / Massive Box /
+Enclosure Box / Box-cass / Monitoring Field / Blind Box /
+Eye Box / Non-Box / Unclose]
 
 FRACTURE INDEX —
 CONTAINMENT: [NONE / QUESTIONED / ABSURD / MUTATED /
@@ -157,6 +168,11 @@ File should contain only the classification header and a single line:
 
 CONTAINMENT SITE: [Site Designation / Mobile / Surface
  Anomaly Containment (Central) / N/A]
+SITE TYPE: [Primary Facility / Primary Site / Regional Site /
+ Sub-Site / Relay Site / Black Site / Mobile / In-Place]
+JURISDICTIONAL
+AUTHORITY: [Parent Site / Regional Command / Facility Administrator /
+ Site Director / O5-Sealed / N/A]
 CONTAINING DIVISION: [Division Name]
 REQUIRED PERSONNEL: [Number and qualification]
 MONITORING FREQUENCY: [Continuous / Hourly / Daily / Weekly /
@@ -386,6 +402,7 @@ HAZARD TAGS: PHYS-IMPACT / OPR-HANDLING-RISK
 CLEARANCE REQUIRED: Level 3
 
 CONTAINMENT CLASS: REACTIVE
+BOX CLASS: Medium Box
 FRACTURE (CONT.): NONE
 THREAT LEVEL: 4
 FRACTURE (SUB-T.): NONE
@@ -405,3 +422,14 @@ is the truth.*
 Reference example anomaly created for format testing:
 - I-AM-A-Test-AFD-OB-001, Archive Record
 - I AM A Test AFD OB 001, Archive Record
+
+## SITE INTEGRATION NOTE
+
+Standard-format anomaly records should identify the installation body responsible for the anomaly. Where applicable,
+list the exact site designation, the site type, and the jurisdictional authority overseeing containment.
+
+**One value, one class.** `SITE TYPE` holds a single registry class, and the classes are exclusive. The value is the
+class the Global Site Registry assigns to the installation named in `CONTAINMENT SITE`: an anomaly held at
+`ACT-SITE-01` through `ACT-SITE-05` is **Regional Site**, and an anomaly held at a sub-site is **Sub-Site**. Never
+write "Primary Site" for a numbered SITE. The controlling definitions are in
+`ACT_Complete_Designation_and_Class_Reference.md` and the Global Site Registry.

@@ -1,14 +1,22 @@
 A.C.T FACILITY UNIVERSE — CONTINUITY POLICY
+
 Canon, Story Layer, Archive Layer, and Non-Core Material
 
-Archive Status: Active
-Distribution: Internal / Repository Guidance
-Authority: Central Archive Administration / Narrative Continuity Review
-Purpose: Define how A.C.T. files should be read when doctrine, archive copies, anomaly records,
-story material,
-research notes, and crossover material exist in the same repository.
++----------------------------+---------------------------------------------------------------------------------------+
+| FIELD                      | VALUE                                                                                 |
++============================+=======================================================================================+
+| ARCHIVE STATUS             | Active                                                                                |
++----------------------------+---------------------------------------------------------------------------------------+
+| DISTRIBUTION               | Internal / Repository Guidance                                                        |
++----------------------------+---------------------------------------------------------------------------------------+
+| AUTHORITY                  | Central Archive Administration / Narrative Continuity Review                          |
++----------------------------+---------------------------------------------------------------------------------------+
+| PURPOSE                    | Define how A.C.T. files should be read when doctrine, archive copies, anomaly         |
+|                            | records, story material,                                                              |
++----------------------------+---------------------------------------------------------------------------------------+
 
-============================================================
+research notes, and crossover material exist in the same repository. |
+
 1. Purpose of This Policy
 
 The A.C.T. Facility Universe is built as an archive. It contains official doctrine, anomaly records, site dossiers,
@@ -23,7 +31,6 @@ misdirection. That is part of the universe. However, there must still be a clear
 rule for which files govern the
 setting when a practical editing decision has to be made.
 
-============================================================
 2. Continuity Classes
 
 2.1 Core Doctrine Canon
@@ -65,12 +72,12 @@ The Part series was consolidated into the root doctrine files. No Part/ director
 shelf and no Part file exists on disk, but the material is not lost. Each Part file was folded into the root
 doctrine file that carries its subject, and that file is where a reader now finds the material:
 
-A.C.T Universe Document/A.C.T .txt Document/ACT_Facility_Archive_Overview.txt
-A.C.T Universe Document/A.C.T .txt Document/ACT_Internal_Structure_and_Reality_Doctrine.txt
-A.C.T Universe Document/A.C.T .txt Document/ACT_Anomaly_Classification_Manual.txt
-A.C.T Universe Document/A.C.T .txt Document/ACT_GOI_Registry_and_External_Threat_Doctrine.txt
-A.C.T Universe Document/A.C.T .txt Document/ACT_Historical_Origin_and_Abyss.txt
-A.C.T Universe Document/A.C.T .txt Document/ACT_Divisions_Personnel_and_Operational_Life.txt
+A.C.T Universe Document/A.C.T .md Document/ACT_Facility_Archive_Overview.md
+A.C.T Universe Document/A.C.T .md Document/ACT_Internal_Structure_and_Reality_Doctrine.md
+A.C.T Universe Document/A.C.T .md Document/ACT_Anomaly_Classification_Manual.md
+A.C.T Universe Document/A.C.T .md Document/ACT_GOI_Registry_and_External_Threat_Doctrine.md
+A.C.T Universe Document/A.C.T .md Document/ACT_Historical_Origin_and_Abyss.md
+A.C.T Universe Document/A.C.T .md Document/ACT_Divisions_Personnel_and_Operational_Life.md
 
 The correspondence is one to one. Part 1, the facility overview, is now the Facility Archive Overview. Part 2, the
 internal structure and reality doctrine, is now the Internal Structure and Reality Doctrine. Part 3, the anomaly
@@ -78,10 +85,10 @@ classification manual and file standard, is now the Anomaly Classification Manua
 powers, and external threat doctrine, is now the GOI Registry and External Threat Doctrine. Part 5, the history of
 A.C.T, first deployment, and the ABYSS origin, is now the Historical Origin and Abyss. Part 6, the facility
 divisions, personnel roles, and operational life, is now the Divisions, Personnel and Operational Life. The
-Markdown shelf holds the same six files in its own editions.
+plain-text shelf holds the same six files in its own editions.
 
 Do not confuse this series with the numbered divisions inside the Complete Designation and Class Reference. That
-reference carries PART I through PART IV - anomaly file designations and classes, the GOI designation and
+reference carries PART I through PART IV — anomaly file designations and classes, the GOI designation and
 classification stack, site, sub-site and floor designations, and supporting record and log categories. Those
 divisions are sections of one file, not a series of files, and they are a different thing from the Part series this
 section describes.
@@ -237,7 +244,7 @@ The current docs/ scaffold may remain minimal until wiki implementation is autho
 Crossover material is not Core A.C.T. Canon unless Central Archive
 explicitly declares a specific element to be imported into core continuity.
 
-Known crossover/example locations - the anomaly shelves named in 2.4, where the non-core tales are filed at the top
+Known crossover/example locations — the anomaly shelves named in 2.4, where the non-core tales are filed at the top
 level beside the records rather than in a folder of their own:
 
 A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/
@@ -256,13 +263,13 @@ for core A.C.T. doctrine, technology, organizations, cosmology, or visual identi
 
 This rule especially protects the independent A.C.T. core from accidental dependence on external properties.
 
-============================================================
 3. Authority Order for Editing
 
 When editing or adding files, use this practical authority order:
 
 1. Current archive directive.
-2. Root README.md repository rules and current branch/session requirements.
+2. Root What the A.C.T. Universe Is, Archive Record repository rules and current branch/session
+ requirements.
 3. Core Doctrine Canon.
 4. Complete Designation and Class Reference.
 5. Part series and archive copies.
@@ -285,7 +292,6 @@ If two canon files disagree, do not silently flatten the contradiction. Determin
 - a story-layer perspective limitation;
 - or a true continuity conflict requiring Central Archive decision.
 
-============================================================
 4. Markdown / Text Twin Rule
 
 Where the repository convention requires twins, edits must be mirrored.
@@ -293,8 +299,9 @@ Where the repository convention requires twins, edits must be mirrored.
 Twin families include, but are not limited to:
 
 A.C.T .md Document/ ↔ A.C.T .txt Document/
-Group of Interest Registry collection, Central Archive ↔ Group
-of Interest Registry collection, plain-text reading copies
+Group of Interest Registry collection, Central Archive ↔ Group of Interest Registry collection, plain-text
+reading
+copies
 ITHYOS md/ ↔ ITHYOS txt/
 Site Dossier Markdown ↔ Site Dossier text
 Floor Dossier Markdown ↔ Floor Dossier text
@@ -310,10 +317,10 @@ Known exceptions remain:
 - the BOOK is Markdown-only;
 - research reports are Markdown-only unless the Central Archive requests otherwise;
 - some legacy records are intentionally text-only;
-- public docs/ pages do not automatically require text twins unless a docs policy
-later establishes that rule.
+ public docs/ pages do not automatically require text twins unless a docs policy
+ later
+ establishes that rule.
 
-============================================================
 5. Crossover Protection Rule
 
 A.C.T. may contain crossover stories, research references, and comparison notes. Those materials are useful, but they
@@ -334,7 +341,6 @@ When writing core A.C.T. material, use A.C.T.'s own vocabulary:
 - Log Category taxonomy;
 - A.C.T. archive voice.
 
-============================================================
 6. Drift and Contradiction Handling
 
 A.C.T. is allowed to have archive damage as fiction. The repository is not allowed
@@ -353,21 +359,21 @@ Before treating a mismatch as lore, check:
 
 Only after those checks should a contradiction be preserved as intentional canon.
 
-============================================================
 7. Active Continuity Notes
 
-- SP is a valid field type code for Space anomalies and should be
-included where field type lists are maintained.
-- [ BLANK ] with spaces is a redaction marker.
-- [BLANK] without spaces is a containment class.
-- Floor designations run from F-1 upward to surface level.
-- The ABYSS is not just another numbered floor.
-- GOI expansion remains gated by Central Archive registry order.
-- Crossover stories are preserved but not default core canon.
-- Research files can recommend future doctrine, but canon changes must be implemented in
-canon files.
+ SP is a valid field type code for Space anomalies and should be
+ included
+ where field type lists are maintained.
+— [ BLANK ] with spaces is a redaction marker.
+— [BLANK] without spaces is a containment class.
+— Floor designations run from F-1 upward to surface level.
+— The ABYSS is not just another numbered floor.
+— GOI expansion remains gated by Central Archive registry order.
+— Crossover stories are preserved but not default core canon.
+ Research files can recommend future doctrine, but canon changes must be implemented in
+ canon
+ files.
 
-============================================================
 8. Closing Rule
 
 When uncertain, preserve A.C.T.'s independent core first.

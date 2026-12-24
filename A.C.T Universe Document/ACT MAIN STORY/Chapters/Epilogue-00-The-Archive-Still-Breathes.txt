@@ -2,17 +2,16 @@ Epilogue — The Archive Still Breathes
 
 Three years later, the correction order appeared on another desk.
 
-It was not the same desk.
-The lamps were newer. The archive floor had been reconfigured twice since the lower
-memetic filtration incident that
-no one now spoke about directly. Several of the old shelf codes had been
-retired and reassigned. One of the dead copy
-rooms had finally been cleared, stripped, and converted into secure redaction storage. Lower Stack C still existed,
-but access ran through a different corridor and an extra humidity lock no one
+It was not the same desk. The lamps were newer. The archive floor had
+been reconfigured twice since the lower memetic
+filtration incident that no one now spoke about directly. Several of the old shelf
+codes had been retired and
+reassigned. One of the dead copy rooms had finally been cleared, stripped, and converted into secure redaction
+storage. Lower Stack C still existed, but access ran through a different corridor and
+an extra humidity lock no one
 bothered to explain.
 
-The Facility moved on.
-That was what it did.
+The Facility moved on. That was what it did.
 
 It did not heal. It continued.
 
@@ -31,14 +30,14 @@ day, in the same handwriting style, which the system read as consistency and whi
 The new archiver—young enough to still believe that work assigned cleanly had probably been authorized honestly—picked
 up the black folder and read the stamped lines on the surface.
 
-AUTHORIZED FOR REVIEW.
-ARCHIVE RECONCILIATION TASK.
-ENTITY ERA / MODERN DESIGNATION ALIGNMENT.
+AUTHORIZED FOR REVIEW. ARCHIVE RECONCILIATION TASK. ENTITY ERA / MODERN DESIGNATION ALIGNMENT.
 
 No messenger. No escort. No explanation.
 
 Just the folder.
+
 Just the task.
+
 Just the beginning again.
 
 She sat down, keyed herself into the workstation, and opened the first index page
@@ -81,17 +80,13 @@ contents in place, which is how the archive keeps the things it has decided to s
 
 She opened it.
 
-The text was short.
-Short enough to miss its danger if read too quickly.
+The text was short. Short enough to miss its danger if read too quickly.
 
 Do not descend whole.
 
 She frowned.
 
-No designation.
-No author.
-No routing explanation.
-No authority string.
+No designation. No author. No routing explanation. No authority string.
 
 Just the sentence.
 
@@ -119,8 +114,7 @@ its own, except that the attached
 handwriting geometry failed to align with the personnel identity assigned to it. She checked the migration notes. The
 name had changed during digitization. The archived sign-stroke had not.
 
-A clerical correction, perhaps.
-Or a wound.
+A clerical correction, perhaps. Or a wound.
 
 She did not yet have the language for the difference.
 
@@ -130,8 +124,7 @@ to it, and she reached for the first because the second did not exist.
 By the end of shift she had three flagged irregularities:
 - a hidden checksum fragment carrying a direct warning
 - a founder signature that did not belong to the person named beneath it
-- an old biological site note mentioning memory-loss symptoms before the official discovery date
-of AFD-NB-004
+- an old biological site note mentioning memory-loss symptoms before the official discovery date of AFD-NB-004
 
 Nothing enough to report upward dramatically. Everything enough to make her keep reading.
 
@@ -149,7 +142,7 @@ rubbed at one eye, gathered the black folder, and paused.
 For the briefest moment, with no clear reason at all, she felt the strange
 certainty that the room around her was not
 empty in the way rooms were supposed to be empty. Not occupied. Not watched.
-Just layered. As if some part of the
+Just… layered. As if some part of the
 archive held its breath whenever the right contradiction was touched.
 
 The feeling passed before she could examine it.
@@ -171,9 +164,8 @@ A place of quiet shelves, dead paper, filtered dust, sealed systems, old lies, a
 the impossible labor of preserving
 truth by never letting it live in one place for too long.
 
-Far below the mapped floors, ITHYOS remained asleep.
-In cultivated chambers, the bloom still secreted its gold.
-In hidden shells, broken fragments of the first lie remained waiting.
+Far below the mapped floors, ITHYOS remained asleep. In cultivated chambers, the bloom still secreted its gold. In
+hidden shells, broken fragments of the first lie remained waiting.
 
 In the redaction storage that had once been a dead copy room, one shelf held nine boxes with no contents list, and
 the humidity log for that shelf had run unbroken for four hundred days. Somebody kept writing the number down.

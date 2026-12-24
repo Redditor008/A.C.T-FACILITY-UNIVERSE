@@ -25,7 +25,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from engine import box, widths  # noqa: E402
+from engine import box, widths, MAXC  # noqa: E402
 
 W2 = [28, 87]
 W3 = [28, 43, 43]
@@ -170,7 +170,13 @@ def convert(md_path):
         if ln.startswith("```"):                     # code fence -> plain block
             i += 1
             while i < len(src) and not src[i].startswith("```"):
-                out.append(clean(src[i]))
+                line = clean(src[i])
+                # A bare dash line is art or a separator; the house rendering
+                # gives it a + terminated rule spanning the house width, never
+                # a bare md rule line.
+                if re.fullmatch(r"\s*-{2,}\s*", line):
+                    line = "+" + "-" * (MAXC - 2) + "+"
+                out.append(line)
                 i += 1
             i += 1
             out.append("")
@@ -182,6 +188,12 @@ def convert(md_path):
                 out.append("")
             out.append(clean(txt))
             out.append("")
+            i += 1
+            continue
+        # A md horizontal rule is markup with no plain-text meaning; the house
+        # rendering is a + terminated rule spanning the house width.
+        if re.fullmatch(r"\s*-{2,}\s*", ln):
+            out.append("+" + "-" * (MAXC - 2) + "+")
             i += 1
             continue
         # A blank line is a paragraph break. It must be consumed here, or the

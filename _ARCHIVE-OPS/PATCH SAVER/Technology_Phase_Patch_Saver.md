@@ -12475,3 +12475,81 @@ are frozen or mirrored, which one ruling closes together; F-09 and B2 on which s
 and whether the drift tolerance tightens; R2-06 on whether BL joins the Fracture Containment Index; R2-09 on
 writing an ENTROPY, INVERTED filed example; R3-08 on the O5 seat count; R4-06 on the production-language
 phrase; R4-09 on the water jug's Site-04 bloom. F-17 and F-18 stay false. The next pass waits on a ruling.
+
+## Prompt End Update — 2026-12-24, The Corpus Speaks: Eleven Archive Headers Declare Their Rule, Two Undeclared Mirrors Re-Synced Word For Word, The Vault Measurement Repaired While The Modern One Stands Documented, The Blank Pair Indexed And The Seat Convention Stated, And Every Story Twin Reborn Under A Two Percent Gate: Seventy-Three Findings, Sixty-Seven Fixed, Three Open, Two False, One Partial, Zero Stale
+
+Owner directive: derive every remaining ruling from the corpus itself, by reading it, not by
+asking. The reading ran first, and every ruling below cites what the corpus says. Nothing
+mechanical remains.
+
+### OD-2 and F-08 - the eleven declarations
+
+The corpus declares its archive intent in two places, and the headers now carry it. Five live
+doctrines each carry a Revision Note declaring their archives retained as evidence of the form
+the doctrine once had, so those five archives are stamped Archive Standing: frozen evidence,
+not synced. The Vault and UFD intake archives are sealed rehousing snapshots, stamped Vault
+Status Note: frozen evidence of the intake boundary. The RCT Format and Standard Format
+archives had no declaration and real drift, so the default mirror rule applied and their
+bodies were re-synced to the live editions word for word, headers and Archive Notes kept; both
+carry Sync Declarations. The Internal Structure archive and the Class Reference archive were
+already within five percent and carry Sync Declarations, and the Class Reference intro now
+says the archive is the mirror of the live reference. All eleven headers state the rule inside
+the header window, and F-08 reads zero drifted mirror pairs with six archives exempt under the
+policy 2.3 declared-intentional exception.
+
+### R4-14 and R4-02 - the measurement split
+
+The vault archive's simpler sentence had no documentation and every other ITHYOS record
+carries the precise formulation, so it is repaired to measured up to 10 kilometers, with total
+length believed 10 kilometers or more, matching its own live record and the intake record.
+The modern-standard archive keeps its simpler sentence deliberately: the live modern record
+explains the F-xxxx shorthand in its own text and is a strict superset of the archive, which
+is R4-02's documented planned drift, and the archive's standing declaration marks it frozen
+evidence under policy 2.3's exception. The finding's two offered outcomes were applied
+separately, on the evidence each pair carries.
+
+### R2-06 and R3-08 - the index entry and the seat convention
+
+The live reference's Fracture Index now carries the BL entry, derived from the BLANK record's
+own index fields: the pair stands for the blank that redacts the anomaly's name, UNAUTHORED
+containment, NONE sub-threat, XXXX permanent. The archive reference carries the same entry.
+The Internal Structure doctrine now states the seat convention in live and archive editions:
+the council's name is not a count, the recorded census spans O5-1 through O5-8, and no file
+states the total seat count, which is what the corpus census shows.
+
+### F-09 and B2 - the twins reborn and the gate tightened
+
+All twenty-one story twins were regenerated from their live Markdown editions, repairing the
+Chapter-01 prose loss the reading confirmed: the old twin dropped the sentence beginning when
+something in the archive refused to line up, which is check 6 (6) maintenance error, not
+rewording. The drift gate is re-baselined from ten percent to two percent, and both the gate
+and F-09 now measure content words on both sides, because the twin strips markup by design;
+the md link URL is not counted either, since the twin renders the label only.
+
+### The converter repairs
+
+Regeneration showed the current converter had lost two behaviours the surviving old twin
+demonstrates: it no longer hard-broke a token wider than its table column, pushing box rows
+past the house width, and it rendered bare dash lines as bare md rules instead of the house
+plus-terminated rule at the house width. Both are restored in engine.wrap and md_to_txt, not
+dodged in the gates, and every regenerated twin reads widest 118 or less at zero markup lines.
+
+### The verification run
+
+measure_review_findings.py reads seventy-three findings: sixty-seven fixed, three open, two
+false, one partial, zero stale. ci_check.py reads fifty defect keys, all zero. gate_audit.py
+tests fifty-one gates, fifty-one fired, zero blind. No touched md file gained a line over the
+house width.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-24_Corpus_Derived_Rulings_Pass.md` carries the pass in
+full, with the pair survey, the split ruling and the instrument changes.
+
+### Open
+
+OD-1, R2-09, R4-06 and R4-09 are owner-gated: the corpus states no date-shift rule and
+writing one is a creative act, an ENTROPY, INVERTED filed example is a creative act, the
+production-language phrase is an editorial voice question, and the single-source Site-04
+claim needs the owner's confirmation of placement, number of blooms and chronology. F-17 and
+F-18 stay false. The mechanical list is empty; the next pass waits on a ruling.

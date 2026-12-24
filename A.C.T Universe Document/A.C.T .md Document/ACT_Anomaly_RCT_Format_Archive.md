@@ -1,8 +1,10 @@
 # A.C.T FACILITY ARCHIVE FILE — RCT Anomaly File Format Reference
+
 ## Contents
 
-- [RCT Anomaly File Format Reference](#rct-anomaly-file-format-reference)
+- [Research / Containment / Transformation Focus](#research-containment-transformation-focus)
 - [FILE SAVING CONVENTION](#file-saving-convention)
+- [SITE INTEGRATION NOTE](#site-integration-note)
 - [BLOCK REFERENCE](#block-reference)
 - [DESIGNATION FORMAT](#designation-format)
 - [TYPE CODES](#type-codes)
@@ -17,11 +19,19 @@
 | AUTHORITY | Classification Administration and Research Command |
 
 ### Archive Note
+
+### Sync Declaration
+
+The archive edition on this page is the mirror of the live doctrine above. Under continuity policy 2.3 the
+archive must match the doctrine it mirrors, and any drift between them is a maintenance error that Central
+Archive repairs by re-syncing the archive to the live text. This declaration is the standing instruction to keep
+the two editions aligned.
+
 This file is the complete internal archive version of the official RCT Anomaly File
 Format, preserving the
 Containment, Research, and Transformation block structure in full.
 
----
+## Research / Containment / Transformation Focus
 
 ---
 
@@ -44,6 +54,9 @@ HAZARD TAGS:         [PHYS-____ / BIO-____ / COG-____ / MEM-____ /
 CLEARANCE REQUIRED:  [Level 0–5 / O5 Access]
 
 CONTAINMENT CLASS:   [INERT → [BLANK]]
+BOX CLASS:           [Small Box / Medium Box / Large Box / Massive Box /
+                      Enclosure Box / Box-cass / Monitoring Field /
+                      Blind Box / Eye Box / Non-Box / Unclose]
 THREAT LEVEL:        [0 → 10]
 TRANSFORMATION
 VIABILITY:           [INVIOLABLE → INTEGRATED]
@@ -71,6 +84,11 @@ No justification. No background. Just the operational reality.]
 
 CONTAINMENT SITE:          [Site Designation / Surface Anomaly
                              Containment / Mobile / N/A]
+SITE TYPE:                 [Primary Facility / Primary Site / Regional Site /
+                             Sub-Site / Relay Site / Black Site / Mobile / In-Place]
+JURISDICTIONAL
+AUTHORITY:                 [Parent Site / Regional Command / Facility Administrator /
+                             Site Director / O5-Sealed / N/A]
 CONTAINING DIVISION:       [Containment Division / Security Division /
                              Military Division / Other]
 
@@ -351,6 +369,20 @@ Recommended title formatting:
 Example:
 - I-AM-A-Test-AFD-OB-001, Archive Record
 - I AM A Test AFD OB 001, Archive Record
+
+---
+
+## SITE INTEGRATION NOTE
+
+RCT-format anomaly records should include the installation body responsible for the anomaly. Where applicable, list
+the exact site designation, the site type, and the jurisdictional authority overseeing containment. This keeps live
+Containment / Research / Transformation review aligned with wider A.C.T site doctrine.
+
+**One value, one class.** `SITE TYPE` holds a single registry class, and the classes are exclusive. The value is the
+class the Global Site Registry assigns to the installation named in `CONTAINMENT SITE`: an anomaly held at
+`ACT-SITE-01` through `ACT-SITE-05` is **Regional Site**, and an anomaly held at a sub-site is **Sub-Site**. Never
+write "Primary Site" for a numbered SITE. The controlling definitions are in
+`ACT_Complete_Designation_and_Class_Reference.md` and the Global Site Registry.
 
 ---
 

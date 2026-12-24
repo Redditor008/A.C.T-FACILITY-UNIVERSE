@@ -1,4 +1,5 @@
 A.C.T FACILITY ARCHIVE FILE — RAW ENTITY-ANOMALY TRANSITION RECORD
+
 Unfiled Intake Record — UFD-CH-000 / ITHYOS
 
 Archive Status: Sealed
@@ -10,9 +11,14 @@ This file is the complete internal archive version of the unfiled intake
 record for ITHYOS. It preserves the raw transition-era language, intake
 framing, and doctrinal significance of UFD-CH-000 in full.
 
-+========================================================================+
+Vault Status Note
+
+The edition below is a sealed snapshot of the intake-era Modern Anomaly File Standard, rehoused in the Vault at
+the intake boundary; its text is maintained as frozen evidence of that boundary and is not synced to the live
+edition.
 
 RAW ENTITY-ANOMALY TRANSITION RECORD
+
 UFD-CH-000
 TITLE I: THE SLUMBERING SERPENT GOD
 TITLE II: ITHYOS, THE WORLD-SLEEPER
@@ -33,9 +39,9 @@ unfiled; and AFD intake, following verified designation. The three are
 separate intake documents, never copies of one another. Entities holding
 designations in the LEGACY ACCEPTED band — codes 00 through 120 — are
 permitted to carry all three intake types.
-============================================================
 
 INTAKE RECORD
+
 The ENTITY is an impossibly long serpent-form being estimated at
 approximately 10 kilometers in length, with total length believed to be 10
 kilometers or more. It is believed to sleep within the Earth’s core in a
@@ -50,21 +56,21 @@ involuntary and do not indicate full waking behavior.
 The ENTITY is not to be understood as ordinary life, myth, or animal form.
 It is a presence whose existence alone exceeds common physical
 explanation.
-============================================================
 
 DESIGNATION AND NAMING
+
 Legacy file identity is retained in full by this intake. No intake stage
 erases the names that preceded it.
 
-Legacy file identity:   ENTITY-000
-Title I:               The Slumbering Serpent God
-Title II:              ITHYOS, The World-Sleeper
-Provisional name:      The Sleeping Serpent in the Core
-Recovered name:        ITHYOS
-Interpretive title:    The World-Sleeper
-============================================================
+Legacy file identity: ENTITY-000
+Title I: The Slumbering Serpent God
+Title II: ITHYOS, The World-Sleeper
+Provisional name: The Sleeping Serpent in the Core
+Recovered name: ITHYOS
+Interpretive title: The World-Sleeper
 
 PRIMARY OBSERVED EFFECTS
+
 1. Seismic Disturbance
 Minor movement while the ENTITY remains asleep is sufficient to trigger
 measurable global tremors. These tremors are not believed to be
@@ -122,18 +128,18 @@ of sudden cardiac arrest.
 
 This terminal sequence has been recorded as fixed and reliable in all
 surviving early reports.
-============================================================
 
 EXPOSURE SEQUENCE
+
 1. Approach
 2. Vision of the ENTITY watching
 3. Mental destabilization
 4. Compulsive scribbling
 5. Psychological breakdown
 6. Sudden cardiac death near the 24-hour mark
-============================================================
 
 INTAKE EVALUATION
+
 At intake, the ENTITY was judged impossible to contain by conventional
 architecture, ordinary restraint, or force. Containment was understood
 only in the following terms:
@@ -150,9 +156,9 @@ existence would likely result in:
 - excavation attempts
 - social destabilization
 - catastrophic awakening risk
-============================================================
 
 INITIAL DIRECTIVE
+
 No unapproved descent.
 No uncontrolled observation.
 No serpent specimen is to be brought near the lower seal.
@@ -161,9 +167,9 @@ No recovered scribbling is to be circulated without review.
 No attempt is to be made to interpret the written
 language without authorization.
 No action is to be taken that may disturb the ENTITY’s dormant state.
-============================================================
 
 ARCHIVE WARNING
+
 This ENTITY is not to be approached as animal, god, relic, or myth.
 
 It is not to be worshipped.
@@ -171,9 +177,9 @@ It is not to be studied casually.
 It is not to be awakened.
 
 Its sleep is presently indistinguishable from mercy.
-============================================================
 
 TRANSITION NOTE
+
 UFD-CH-000 is the middle intake of an unbroken chain: ENTITY-000 as the
 Legacy intake written before A.C.T, UFD-CH-000 as the unfiled intake, and
 AFD-CH-000 as the verified archive designation that followed formalization

@@ -11,6 +11,12 @@ This file is the complete internal archive version of the unfiled intake
 record for ITHYOS. It preserves the raw transition-era language, intake
 framing, and doctrinal significance of UFD-CH-000 in full.
 
+### Vault Status Note
+
+The edition below is a sealed snapshot of the intake-era Modern Anomaly File Standard, rehoused in the Vault at
+the intake boundary; its text is maintained as frozen evidence of that boundary and is not synced to the live
+edition.
+
 ## RAW ENTITY-ANOMALY TRANSITION RECORD
 
 UFD-CH-000

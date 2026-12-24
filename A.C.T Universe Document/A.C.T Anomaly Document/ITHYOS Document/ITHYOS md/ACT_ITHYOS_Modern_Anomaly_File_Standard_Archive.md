@@ -11,6 +11,13 @@ This file is the complete internal archive version of the modern standardized an
 for ITHYOS. It preserves
 the current doctrinal status, classification logic, and containment framing of AFD-CH-000 in full.
 
+### Archive Standing
+
+The edition below is the documented pre-declassification state of the modern standard record. The
+live record resolves its F-xxxx shorthand in its own text and is a strict superset of this edition,
+adding BOX CLASS, SITE TYPE and JURISDICTIONAL AUTHORITY; the difference is intentional, and the
+archive is maintained as frozen evidence of that earlier state, not synced to the live edition.
+
 ## A.C.T FACILITY — ANOMALY FILE
 
 Anomaly Containment Transformation

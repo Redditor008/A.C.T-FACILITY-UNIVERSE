@@ -1,6 +1,6 @@
-The Facility That Forgot Its First Lie Full Manuscript
+The Facility That Forgot Its First Lie
 
-====================================================================
+Full Manuscript
 
 Chapter 1 — Correction Order
 
@@ -25,7 +25,9 @@ Below that, in smaller print:
 
 Lower Archive Access Expanded for Shift Duration
 
-She read it twice. Then a third time.
+She read it twice.
+
+Then a third time.
 
 Most people in the Facility spent their lives learning how not to react when permissions
 changed around them. Surprise was a surface-world habit. Down here, curiosity had a shape,
@@ -105,7 +107,9 @@ pillar. Her access card slid into the slot with a soft magnetic click.
 
 “Archive inquiry,” she said.
 
-The pillar thought for a moment. Then: “Specify.”
+The pillar thought for a moment.
+
+Then: “Specify.”
 
 “Reconciliation Task Authorization. Priority Cluster access scope.”
 
@@ -113,8 +117,8 @@ A second pause.
 
 Then a list unfolded in pale gold across the dark terminal glass.
 
-APPROVED FOR SHIFT DURATION LOWER ARCHIVE STACK C SEALED INDEX LEDGER 9 LEGACY DESIGNATION CORRIDOR ABYSSAL
-ASSOCIATION REDACTION SET — PARTIAL
+APPROVED FOR SHIFT DURATION LOWER ARCHIVE STACK C SEALED INDEX LEDGER 9 LEGACY DESIGNATION CORRIDOR
+ABYSSAL ASSOCIATION REDACTION SET — PARTIAL
 
 Partial.
 
@@ -180,7 +184,11 @@ been scraped away and overwritten in a later hand.
 
 Then she saw it.
 
-A date. A route code. And beneath them, in the margin, four words written so lightly they almost escaped the eye:
+A date.
+
+A route code.
+
+And beneath them, in the margin, four words written so lightly they almost escaped the eye:
 
 the bloom was below
 
@@ -195,6 +203,7 @@ Not rumored. Not maybe. Not if the archive migration dates were even half-correc
 Seventeen years.
 
 She read the line again.
+
 the bloom was below
 
 There was no designation attached. No explanatory note. No cross-reference.
@@ -205,7 +214,9 @@ Her fingers tightened on the page edge.
 
 All at once the job stopped feeling administrative.
 
-She checked the next ledger. Then the next.
+She checked the next ledger.
+
+Then the next.
 
 A route notation in one matched an erased elevator branch in another. A witness symptom list in an early medical
 transfer sheet described memory instability, delayed identity recognition, and “golden residue at mouth and nail bed.”
@@ -298,8 +309,6 @@ On the walk back to her desk, she did not feel like an archivist anymore.
 She felt like a trespasser inside the memory of something that
 had been trying, for a very long time, not to remember itself.
 
-====================================================================
-
 Chapter 2 — Wounds in the Archive
 
 Sera closed the discrepancy report without filing it, and sat with her hand still on the
@@ -346,8 +355,8 @@ No, what kept her awake was not fear.
 It was pattern.
 
 The route code that appeared before it existed. The witness symptoms that predated 004. The phrase in the ledger
-margin: the bloom was below. The repeated dosages assigned not to civilians or compromised surface witnesses, but to
-internal senior personnel attached to abyss recovery.
+margin: the bloom was below. The repeated dosages assigned not to civilians or compromised surface witnesses, but
+to internal senior personnel attached to abyss recovery.
 
 By the time the rest cycle ended, the shape of it had hardened.
 
@@ -497,7 +506,8 @@ arrow and an obsolete hazard seal.
 The branch had no official destination.
 
 But a handwritten notation—later scraped, not fully removed—still survived in the scan when viewed at low contrast.
-Keep line clear for return
+
+keep line clear for return
 
 Return from where?
 
@@ -633,8 +643,6 @@ The contradiction was no longer whether the records were false.
 
 The contradiction was whether the truth had ever been safe enough for the Facility to keep intact.
 
-====================================================================
-
 Chapter 3 — The 004 Irregularity
 
 "It's a filing error," Sera said aloud, to nobody, and then read the line again.
@@ -753,98 +761,231 @@ her, he did not look surprised.
 
 That worried her more than if he had.
 
-“Archive?” he said.
+“You came back,” he said.
 
-“Medical.”
+“You said the archive around the abyss looks wounded because the people above it were wounded first.”
 
-“That’s usually not how that sentence goes.”
+“I say lots of things when I’m tired.”
 
-“I need a clarification.”
+“You didn’t say that one by accident.”
 
-“On?”
+Tavian slid a tray into the cabinet and closed it with unnecessary
+care. “Then maybe you shouldn’t have heard it on purpose.”
 
-Sera chose her words with surgical care. “Historical amnestic notation. Pre-standard coding drift. I hit a symptom
-profile that may not map correctly to later 004 classifications.”
+Sera stepped into the corridor proper. “What is A.R.R.?”
 
-Tavian looked at her for a long moment.
+He went still.
 
-“Are you asking casually,” he said, “or in a way that will make me wish I’d taken the long corridor?”
+Not visibly enough for anyone walking by to notice. But Sera saw it. The tiny pause in the shoulder. The slight
+tightening of the jaw.
 
-“Casually,” Sera lied.
+“You should not know that code.”
 
-He sighed. “Then I’ll answer casually. Pre-standard medical
-language is garbage. Half of it got retrofitted after the fact.”
+“I know enough to ask.”
 
-“Could 004-linked symptoms appear in records before official anomaly recovery?”
+“That’s usually how it starts.”
 
-His expression changed—not much, but enough.
+“How what starts?”
 
-“That depends what you mean by ‘appear.’”
+He looked past her toward the checkpoint door, then back again. “A review spiral.”
 
-“Golden residue. Delayed identity recognition. Memory collapse without ordinary brain trauma.”
+“Tell me what A.R.R. means.”
 
-He did not answer immediately.
+Tavian exhaled through his nose. “You already know what it means.”
 
-When he finally did, his voice had gone flatter.
+“I know what the letters probably mean. I don’t know what the function is.”
 
-“If you found that in something older than the bloom file, close it and forget it.”
+“You think there’s a difference?”
 
-Sera kept her face still. “That isn’t a clarification.”
+“Yes.”
 
-“No,” he said. “It’s advice.”
+“There isn’t.”
 
-She watched him, and for a second thought he might walk away. Instead he leaned one shoulder against the wall and
-looked toward the sterilization door rather than at her.
+The answer landed heavier than she expected.
 
-“My supervisor had a review gap two years ago,” he said. “Three days missing from his own continuity. He knew the gap
-was there because the logs around him were too neat. He spent six months trying to figure out what he’d forgotten.”
+He saw that and, for reasons she did not understand, softened just enough to keep talking.
 
-“And?”
+“Abyss Recovery Review is what happens after someone comes back from too near the wrong thing,” he said. “Not
+physically wrong. Cognitively wrong. They return functional. They talk. They walk. They sign. But something in them
+doesn’t sit right with the continuity checks.”
 
-“And he transferred out after the second review.”
+“What continuity checks?”
 
-“Why?”
+“The ones you only notice after you’ve learned how a person normally remembers.”
 
-Tavian finally looked at her. “Because after the second review, he stopped trying to remember.”
+Sera folded her arms. “You’re speaking like a redaction notice.”
 
-The corridor felt colder.
+“I’m speaking like someone who knows which phrases keep people alive.”
 
-“What happened in the first review?” Sera asked.
+He pulled one of the sealed cartridges from its tray and held it up between two fingers. The fluid inside was almost
+clear, touched only by the faintest gold cast when it caught the corridor light.
 
-Tavian shook his head once. “Wrong question.”
+“004-H,” he said. “Lowest stable operational grade. One day, under proper conditions.”
 
-Then he pushed off the wall, balanced the records case against his hip, and added quietly, “If the archive around the
-abyss looks wounded, that’s because the people above it were wounded first.”
+“Under improper conditions?”
 
-Before she could stop him, he keyed through the sterilization door and was gone.
+He smiled without humor. “Under improper conditions, everything becomes a different drug.”
 
-Sera stood alone in the service corridor, listening to the locks reseal.
+Sera looked at the cartridge. “How many abyss reviews use this?”
 
-The people above it were wounded first.
+“Enough that no one in Medical says the number out loud.”
 
-When she returned to her desk, she no longer felt like she was chasing inconsistencies.
+“Because?”
 
-She felt like she was tracking blood through layers of paper.
+“Because once you start counting, you start asking whether the problem is isolated incidents or the floor itself.”
 
-At the end of shift, she opened her private pad and wrote a line she knew she should not keep.
+She held his gaze. “And what answer did you get?”
 
-Not a correction. Not a report. Not even a question.
+Tavian placed the cartridge back in the tray.
 
-Just a sentence.
+“I got transferred to records.”
 
-The archive is shaped like damage.
+The corridor seemed to narrow around them.
 
-She encrypted it under a standard notation shell and buried it in her task file.
+“You used to work lower?”
 
-Then she closed the terminal, signed out, and walked back through the ordinary-seeming corridors of the Facility.
+“For six months.”
 
-By the time she reached her quarters, Sera understood one thing clearly.
+“On the abyss route?”
 
-The contradiction was no longer whether the records were false.
+He shook his head once. “Closer than I should have been. Farther than I wanted.”
 
-The contradiction was whether the truth had ever been safe enough for the Facility to keep intact.
+That was the most direct thing he had given her, and it told her almost nothing except that the distance mattered.
 
-====================================================================
+“Do they wipe people because they saw something?” she asked.
+
+“No.”
+
+The answer came too quickly.
+
+Sera caught it.
+
+Tavian did too.
+
+He closed his eyes for a second, opened them again, and corrected himself.
+
+“Not only because they saw something.”
+
+That was worse.
+
+“What else is there?”
+
+He hesitated long enough that she thought he would stop. Instead he said, very quietly, “Sometimes they come back
+remembering in the wrong direction.”
+
+Sera said nothing.
+
+He continued before she could ask what that meant.
+
+“They remember things they shouldn’t know yet. They speak in sequence breaks. They
+recognize names attached to sealed records. They describe locations before the route
+logs are opened in front of them. Sometimes it burns off. Sometimes it doesn’t.”
+
+The skin between her shoulders went tight.
+
+“Has it happened often?”
+
+“Often enough that there’s a code for it.”
+
+She thought of the margin note again. The bloom was below. A phrase appearing seventeen years before the official
+discovery of the bloom. A symptom language older than the classification itself.
+
+“Is 004 correcting damage,” she asked, “or hiding it?”
+
+Tavian gave a tired little laugh that did not sound amused. “That depends who writes the after-action report.”
+
+He lifted the tray and turned toward the sterilization door.
+
+Sera caught his sleeve before he could leave.
+
+It was a stupid thing to do. Physical contact in the Facility always meant one of two
+things: urgency or a failure to control yourself. She released him immediately, but not
+before he looked down at her hand and then back at her face with something close to alarm.
+
+“Have you been reviewed?” she asked.
+
+For the first time since she had known him, Tavian Holt looked genuinely afraid.
+
+Not exposed. Not guilty. Afraid.
+
+“Yes,” he said.
+
+“How many times?”
+
+He stepped back.
+
+“That,” he said, “is the kind of question people forget asking.”
+
+Then he keyed through the sterilization door and left her standing alone again.
+
+Sera went back to Archive Administration in a silence so complete it felt staged.
+
+At her desk, she reopened the shadow notation file and added a new category.
+
+Not contradictions. Not route errors. Not bloom pre-echoes.
+
+Internal memory maintenance.
+
+Once she wrote the phrase, everything around it began to settle into place.
+
+The dead signatures wearing new names. The review gaps. The impossible chronology. The symptom language arriving
+before the anomaly’s official discovery. The small, repeated doses rather than massive erasures. The way the archive
+seemed not shattered, but curated into stable damage.
+
+The Facility had not merely forgotten parts of itself. It had been taught how to forget selectively.
+
+And if that was true, then the old question—what happened in the abyss?—was no longer the most dangerous one.
+
+The most dangerous question was this:
+
+Who decides what the Facility is allowed to remember?
+
+That evening, instead of returning directly to her quarters, Sera took the long route through Central.
+
+The Main Containment Elevator stood in its armored shaft like a vertical law. Personnel passed through checkpoint
+lanes beneath camera domes and biometric bars. A sealed cart descended under armed escort. Somewhere far below, beyond
+mapped floors and procedural confidence, the route continued toward places most of the Facility would spend entire
+careers pretending not to imagine.
+
+She stopped just long enough to watch the level indicators above the shaft.
+
+F2. F1. G. F-1. Then the lower sequence, hidden as usual behind restricted opacity.
+
+One of the guards near the checkpoint noticed her lingering.
+
+“Move along, Archivist.”
+
+She did.
+
+But as she walked away, she could not shake the feeling that the elevator was less a machine than a throat—and that
+everything she was learning had already passed through it once on its way up, stripped of memory, renamed, and sent
+back into the Facility as doctrine.
+
+When she reached her quarters, she reviewed the private notes again.
+
+The archive wound. A.R.R. Repeated 004 use. Memory in the wrong direction. The bloom before the bloom.
+
+Then she opened a fresh page and wrote the sentence she had avoided all shift.
+
+The Facility may be using amnestics not only to protect the world from knowledge, but to protect its own structure
+from the truth of its beginning.
+
+She stared at the line until it no longer looked like language.
+
+Then she encrypted it twice, buried it under correction syntax, and shut the terminal down.
+
+In the darkness that followed, she sat on the edge of the narrow bed
+and tried to remember whether she had always trusted the archive.
+
+She could no longer tell.
+
+That, more than anything else, was what finally frightened her.
+
+Not the possibility that the records were false. Not the possibility that the founders had lied.
+
+But the possibility that the Facility’s greatest success had never been making the world forget.
+
+It had been teaching its own people how to live inside what was missing.
 
 Chapter 4 — The Bloom Before the Bloom
 
@@ -867,12 +1008,13 @@ Except this envelope was older than the bloom was supposed to be.
 
 Sera set the sleeve under the reading lamp and forced herself into procedure.
 
-The file was catalogued as a provisional environmental contaminant sample recovered
-during a lower descent support operation. No field designation. No anomaly code. The date marked it seventeen years
+The file was catalogued as a provisional environmental contaminant sample recovered during a lower descent support
+operation. No field designation. No anomaly code. No attached biological class. The date marked it seventeen years
 before the official discovery of AFD-NB-004.
 
 The preservation sheet inside contained only three surviving fragments of the original note. Most of the page had been
 eaten by later overstrike and archive correction, but the lines that remained were enough.
+
 pale tissue sample non-decaying gold residue subject lost previous day in under seven minutes
 
 Sera read the last line three times.
@@ -1074,6 +1216,7 @@ Near the end of shift she found the piece that made the whole structure buckle.
 
 It was hidden inside a pharmacological trial index, cross-filed under obsolete transformation language. Most of the
 record was gone, but one line remained intact because someone had misjudged what later readers would understand.
+
 sap viability contingent on dream-state stability
 
 Sera stared at the line until the letters blurred.
@@ -1142,8 +1285,6 @@ She looked at the sentence for a long time.
 Then she encrypted it, hid it, and sat awake in the dark while far below the Facility, beneath floors, beneath
 doctrine, beneath corrected history, something slept—and something rooted itself in that sleep.
 
-====================================================================
-
 Chapter 5 — Entity Research Exploration
 
 Sera stopped filing the ERE records on the fifth day, and nobody told her to. History had
@@ -1184,8 +1325,8 @@ Mila glanced at her then, expression unreadable in the dim glow. “A pattern of
 The lock released.
 
 Inside the recessed shelf sat six bound ledgers, two preservation cartons, and one warped cylindrical case stamped
-with a dead insignia Sera recognized only from the historical appendix in Part Five: Entity Research Exploration. The
-old precursor organization. The people before the Facility had become the Facility.
+with a dead insignia Sera recognized only from the historical appendix in Part Five: Entity Research Exploration.
+The old precursor organization. The people before the Facility had become the Facility.
 
 Sera reached for the nearest bound ledger and felt, absurdly, as though she were disturbing a sleeping animal.
 
@@ -1198,8 +1339,8 @@ thing might help them survive it.
 
 The entries were dense with uncertainty:
 
-manifestation, presence, living phenomenon, devotional residue,
-non-aging condition, below-sound vibration, repeating dream geometry.
+manifestation, presence, living phenomenon, devotional residue, non-aging condition, *below-sound
+vibration, repeating dream geometry.*
 
 Dream geometry.
 
@@ -1218,11 +1359,13 @@ The same shape. The same downward line split by curved chambers. The same notati
 different regions, different decades.
 
 No one labeled it the same way twice. But all of them meant the same thing.
+
 below
+
 Sera’s pulse climbed as she turned pages.
 
 ERE had not assembled the abyssal expedition because of one anomaly. It had assembled the expedition because multiple
-smaller impossible things kept bending toward the same hidden depth.
+smaller impossibilities kept bending toward the same hidden depth.
 
 That alone would have been enough.
 
@@ -1251,6 +1394,7 @@ corrected by hand. And through all of it, in gold pencil now faded almost to
 nothing, the same descent path appeared over and over—tightening, correcting, refusing to vanish.
 
 One corner note had been underlined so heavily it had torn the paper fibers.
+
 the remembered route descends faster than the surveyed route
 
 Sera closed her eyes.
@@ -1404,9 +1548,11 @@ Back in her quarters, she opened the shadow file one more time and added a new h
 
 ERE COMPULSION MODEL
 
-Under it, she wrote: - multiple precursor anomalies converge toward abyssal route discovery - dream logs function as
-navigational pre-knowledge - route memory appears before physical route completion - pre-descent tissue records
-suggest bloom contact before official discovery - descent may not be pure exploration - influence may precede contact
+Under it, she wrote:
+
+- multiple precursor anomalies converge toward abyssal route discovery - dream logs function as navigational
+pre-knowledge - route memory appears before physical route completion - pre-descent tissue records suggest bloom
+contact before official discovery - descent may not be pure exploration - influence may precede contact
 
 Then, after a long time, she added the line she had been avoiding since the maps:
 
@@ -1417,8 +1563,6 @@ She encrypted the file, closed it, and sat alone in the dark while the Facility 
 And now, for the first time, Sera understood that the first descent had not been an accident of human curiosity.
 
 It had been an answer to a call no one remembered receiving.
-
-====================================================================
 
 Chapter 6 — The Sleeping Foundation
 
@@ -1485,6 +1629,10 @@ The Facility did not contain the entity in the ordinary sense because the entity
 integrated into the world below for any chamber to matter. What A.C.T maintained was not a prison.
 
 It maintained a sleep condition.
+
+The Main Containment Elevator, the old dead branch beneath Central, the abyss
+support lines, the mesh load, the periodic review failures—all of it served not to
+hold a creature in a box but to keep a sleeping thing from becoming something else.
 
 A line from the oldest doctrine returned to her unbidden.
 
@@ -1679,8 +1827,6 @@ When she finally closed the file, the room felt smaller than it had the night be
 Not because the walls had changed. Because she had.
 
 And the institution built to keep it dreaming had taught itself to forget the cost.
-
-====================================================================
 
 Chapter 7 — The Founders’ Silence
 
@@ -1959,8 +2105,6 @@ Their silence, she understood now, was not an absence.
 
 It was an act.
 
-====================================================================
-
 Chapter 8 — NEMNOLIA and the Dream-State
 
 Sera read the pharmacology annex standing up, and sat down in somebody else's chair
@@ -2000,8 +2144,9 @@ The first file looked harmless.
 
 A cultivation report for AFD-NB-004. Growth density, mist cycle, root-lattice expansion, sap clarity under controlled
 harvest pressure. The sort of report that reduced wonder into inventory. But halfway down the second page, inside an
-old environmental correction note, she found the phrase that made her stop breathing for a second. Yield instability
-follows dream-state irregularity
+old environmental correction note, she found the phrase that made her stop breathing for a second.
+
+yield instability follows dream-state irregularity
 
 She read it again. Then again.
 
@@ -2012,9 +2157,13 @@ Dream-state irregularity.
 The phrase should not have existed in a botanical cultivation report.
 
 Sera pulled the linked file immediately. Another cultivation cycle. Another revision note. Another attempt to
-normalize the language around the impossible. Gold-sap coherence degraded during low-stability abyss interval
+normalize the language around the impossible.
 
-A third file. Source bloom entered non-productive dormancy during seismic variance linked to lower-state disturbance
+gold-sap coherence degraded during low-stability abyss interval
+
+A third file.
+
+source bloom entered non-productive dormancy during seismic variance linked to lower-state disturbance
 
 By the fourth record, whatever remained of plausible coincidence had died.
 
@@ -2051,9 +2200,10 @@ Then she found the viability notes.
 
 Each grade carried environmental consistency remarks from source extraction cycles. Most were standard: temperature
 stability, contamination control, filtration sequence, sap purity. But some of the older records included a secondary
-factor, later removed from summary versions. Dream-linked source response unstable extraction quality decreased during
-lower tremor event sap retained partial
-luminous coherence only after deep-state normalization
+factor, later removed from summary versions.
+
+dream-linked source response unstable extraction quality decreased during lower tremor event sap retained
+partial luminous coherence only after deep-state normalization
 
 Deep-state normalization.
 
@@ -2081,7 +2231,8 @@ The source of forgetting bloomed from the state that kept the world alive.
 No wonder the founders had done what they did.
 
 If they had learned that clearly—if they had understood that the institution preserving humanity would depend on a
-memory-destroying flower born from the abyssal dream—then self-erasure would not have looked like cowardice.
+memory-destroying flower born from the dream-state of the sleeping thing beneath the planet—then self-erasure would
+not have looked like cowardice.
 
 It would have looked like quarantine.
 
@@ -2190,8 +2341,6 @@ The first lie was not only a lie about the past.
 
 It was the operating condition of the present.
 
-====================================================================
-
 Chapter 9 — The First Lie
 
 "Coincidence," the reviewer said, and turned the page. By the ninth day Sera could not
@@ -2210,8 +2359,8 @@ And if it was a structure, then it had an architect.
 
 Sera spent the morning reconstructing command continuity rather than anomaly history. It was the hardest route she had
 attempted so far, not because the records were sealed beyond access, but because they had been made to appear
-ordinary. Administrative succession lists. Seal approvals. Authorization bridges. Review phrases repeated until they
-looked like legal habit instead of personal syntax.
+ordinary. Administrative succession lists. Seal approvals. Authorization bridges. Oversight handoffs. Review phrases
+repeated until they looked like legal habit instead of personal syntax.
 
 Every buried institution learned the same trick eventually: make the
 extraordinary look procedural and no one would think to question it.
@@ -2321,12 +2470,13 @@ The interview transcripts were worse.
 Half the lines were fragmented, interrupted, or filtered through damage notes. But in the surviving pieces the
 survivor repeatedly insisted on the same impossible structure:
 
-- they had been below before they ever went below - the route downward felt remembered rather than discovered - the
+- they had been below before they ever went below - the route downward felt remembered rather than discovered the
 thing beneath the Earth was already known in the body before it was understood in the mind - forgetting did not begin
 after contact - forgetting was part of contact
 
-Sera read one line, then had to stand up and walk the length of the annex before she could return to it. We came back
-wrong because we arrived wrong first
+Sera read one line, then had to stand up and walk the length of the annex before she could return to it.
+
+we came back wrong because we arrived wrong first
 
 Not polished. Not doctrinal. Not easy.
 
@@ -2397,7 +2547,7 @@ Sera looked back at the transcript screen. “Then the first lie is this: that A
 
 This time Mila answered immediately.
 
-Yes.
+“Yes.”
 
 The simplicity of it hurt.
 
@@ -2461,8 +2611,6 @@ The first lie was no longer hidden from her.
 The only question left was whether she would do what the founders
 had done when it was time to choose between truth and continuity.
 
-====================================================================
-
 Chapter 10 — The Cost of Remembering
 
 Sera braced for the pain and it did not come. By then danger in the Facility usually
@@ -2474,9 +2622,10 @@ But what came after the revelation of the first lie was quieter.
 
 A sense of sequence slipping.
 
-The morning after she wrote the sentence—A.C.T was built to make itself forget what really happened in the abyss—she
-woke already certain that she had forgotten part of a dream. Not unusual. Everyone in the Facility lost pieces of
-sleep. Artificial cycles, underground air, stress chemistry, fluorescent hours—all of it made dreams brittle.
+The morning after she wrote the sentence—A.C.T was built to make itself forget what
+really happened in the abyss—she woke already certain that she had forgotten part of
+a dream. Not unusual. Everyone in the Facility lost pieces of sleep. Artificial cycles,
+underground air, stress chemistry, fluorescent hours—all of it made dreams brittle.
 
 What was unusual was the shape left behind.
 
@@ -2562,7 +2711,7 @@ Then she closed the terminal and went to find Tavian.
 
 He was not in Medical Records. Not in the corridor. Not in the lower med archive.
 
-It was Mila who found her.
+It was Mila who found her searching.
 
 “You look terrible,” the senior archivist said.
 
@@ -2783,8 +2932,6 @@ The cost of remembering was not only what you learned.
 
 It was what learning threatened to turn you into.
 
-====================================================================
-
 Chapter 11 — Fragments, Not Revelation
 
 Sera worked the arithmetic on the back of a form she had no authority to be holding, and
@@ -2815,9 +2962,9 @@ The first thing she did was stop thinking of her notes as notes.
 They became pieces.
 
 She returned to Archive Administration before lower-cycle and began the most delicate work of her life. Every fragment
-she had gathered over the past ten days—the signatures, the route anomalies, the early bloom references, the
-004-Series medical drift, the dependency chain, the survivor transcripts, the founder continuity breaks—had to be
-separated along fault lines that would preserve meaning without preserving total shape.
+she had gathered over the past ten days—the signatures, the route anomalies, the maintenance patterns, the early bloom
+references, the 004-Series medical drift, the dependency chain, the survivor transcripts, the founder continuity
+breaks—had to be separated along fault lines that would preserve meaning without preserving total shape.
 
 No one part could know enough. That was the rule now.
 
@@ -2888,6 +3035,12 @@ That startled Sera more than disagreement would have.
 
 “I think it’s the only choice that isn’t surrender pretending to be prudence.”
 
+Sera stared at her.
+
+Mila folded her arms. “The founders chose erasure. Maybe they had to. But they also left us inside a machine built
+from absences. If you can preserve even a damaged path back to the truth without rebuilding the whole route in one
+mind, then maybe that’s the correction they never managed.”
+
 The correction.
 
 The word hit Sera with bitter force.
@@ -2922,10 +3075,16 @@ A path could still allow refusal. A path could still leave choice alive.
 
 Near cycle close, she reviewed the hidden fragments one final time.
 
-Fragment Set Summary — chronology suppression around NB-004 — dream-route pre-knowledge in ERE logs — founder
-continuity instability — 004-series internal usage around ABYSS recovery — support-system evidence of sleep-state
-maintenance — survivor language establishing memory as directional risk — source-state dependency of amnestic
-viability — structural implication that the Facility’s historical truth cannot be held whole safely
+Fragment Set Summary
+
+- chronology suppression around NB-004
+- dream-route pre-knowledge in ERE logs
+- founder continuity instability
+- 004-series internal usage around ABYSS recovery
+- support-system evidence of sleep-state maintenance
+- survivor language establishing memory as directional risk
+- source-state dependency of amnestic viability
+- structural implication that the Facility’s historical truth cannot be held whole safely
 
 Twelve fragments. Twelve wounds left open just enough.
 
@@ -3006,8 +3165,6 @@ Sera lowered her head and closed her eyes.
 She had not given the future the truth.
 
 She had given it a chance.
-
-====================================================================
 
 Chapter 12 — The Second Self-Erasure
 
@@ -3391,8 +3548,6 @@ Then even that softened, and she drifted into a mercy she no longer trusted, ben
 because the buried institution below it had learned that sometimes the only way to preserve reality was to amputate
 memory before memory learned how to become a door.
 
-====================================================================
-
 Epilogue — The Archive Still Breathes
 
 Three years later, the correction order appeared on another desk.
@@ -3426,7 +3581,11 @@ AUTHORIZED FOR REVIEW. ARCHIVE RECONCILIATION TASK. ENTITY ERA / MODERN DESIGNAT
 
 No messenger. No escort. No explanation.
 
-Just the folder. Just the task. Just the beginning again.
+Just the folder.
+
+Just the task.
+
+Just the beginning again.
 
 She sat down, keyed herself into the workstation, and opened the first index page without
 any particular sense that her life had shifted. To her it was only another assignment in a
@@ -3502,7 +3661,7 @@ There was a form for a signature dispute. There was no form for a signature that
 to it, and she reached for the first because the second did not exist.
 
 By the end of shift she had three flagged irregularities: - a hidden checksum fragment carrying a direct warning - a
-founder signature that did not belong to the person named beneath it - an old biological site note mentioning
+founder signature that did not belong to the person named beneath it an old biological site note mentioning
 memory-loss symptoms before the official discovery date of AFD-NB-004
 
 Nothing enough to report upward dramatically. Everything enough to make her keep reading.
@@ -3518,7 +3677,7 @@ When she finally signed out and stood from the desk, the archive lights had alre
 rubbed at one eye, gathered the black folder, and paused.
 
 For the briefest moment, with no clear reason at all, she felt the strange certainty that the room around her was not
-empty in the way rooms were supposed to be empty. Not occupied. Not watched. Just layered. As if some part of the
+empty in the way rooms were supposed to be empty. Not occupied. Not watched. Just… layered. As if some part of the
 archive held its breath whenever the right contradiction was touched.
 
 The feeling passed before she could examine it.

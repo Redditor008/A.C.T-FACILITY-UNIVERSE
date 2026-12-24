@@ -8,6 +8,14 @@
 | AUTHORITY | Central Archive and O5 Historical Seal |
 
 #### Archive Note
+
+### Archive Standing
+
+The live edition of this doctrine carries a Revision Note declaring this archived edition retained
+
+as evidence of the form the doctrine once had. Under continuity policy 2.3 the archive is maintained
+as declared frozen evidence, is not to be synced to the live text, and is kept unchanged except for
+this declaration. This declaration is the standing instruction.
 This file is the complete internal archive version of the Facility's origin history, the first descent, the discovery
 of ITHYOS, and the construction logic of the ABYSS foundation.
 

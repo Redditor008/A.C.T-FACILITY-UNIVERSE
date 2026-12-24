@@ -926,14 +926,21 @@ def main() -> int:
     # markup leak it was commissioned after, because leaving ** in a line adds no
     # words. TXT_BOLD_FILES and TXT_BACKTICK_FILES caught that, and read 0.
     r["STORY_TWIN_WORD_DRIFT"] = 0
+    # B2: the 1% prose-loss precedent (R4-15's Chapter-01 sentence) shows a
+    # healthy twin sits far below even 2%; 10% allowed a dropped sentence
+    # to pass. The repaired corpus re-baselines the gate at 2%. The count is
+    # content words on both sides, matching the F-09 detector: the twin strips
+    # markup by design, so raw token counts measure markup, not prose drift.
     for f in sorted(STORY.rglob("*.md")):
         if not f.is_file():
             continue
         twin = f.with_suffix(".txt")
         if not twin.is_file():
             continue
-        a, b = len(read(f).split()), len(read(twin).split())
-        if max(a, b) and abs(a - b) > 0.10 * max(a, b):
+        a = len(re.findall(r"[a-z0-9]+",
+                           re.sub(r"\]\([^)]*\)", "]", read(f).lower())))
+        b = len(re.findall(r"[a-z0-9]+", read(twin).lower()))
+        if max(a, b) and abs(a - b) > 0.02 * max(a, b):
             r["STORY_TWIN_WORD_DRIFT"] += 1
 
     r["STORY_PARTS_UNDER_1500"] = sum(

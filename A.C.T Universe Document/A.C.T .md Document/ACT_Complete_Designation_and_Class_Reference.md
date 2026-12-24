@@ -515,6 +515,15 @@ not contained, and observation
 determines which.* The anomaly holds both states at once, and the act of looking
 fixes one of them.
 
+#### BL — [ BLANK ]
+
+**Meaning.** *The designation itself cannot be written.* The pair is carried by the one anomaly whose own
+name is blanked from every record that names it; the letters stand for the blank, and they are the filing
+pair, not a containment state.
+
+**Reading example.** `ANM-BL-BL-XXXX`. The record's own index fields state UNAUTHORED containment and NONE
+sub-threat beside the pair, and the file is redacted by its own containment procedures.
+
 #### Fracture Index — Sub-Threat Codes
 The second letter pair of an ANM designation abbreviates the **Fracture Sub-Threat Index**, which describes what the
 threat has actually done or failed to do.

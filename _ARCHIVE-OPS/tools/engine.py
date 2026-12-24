@@ -22,9 +22,17 @@ W3 = [28, 43, 43]
 
 
 def wrap(text, maxc):
-    """Greedy word wrap. Never emits a line longer than maxc unless a single word is."""
+    """Greedy word wrap. A token wider than the column is hard-broken at the
+    boundary, because a token that outgrows its cell would push the whole box
+    row past the house line limit."""
     out, cur = [], ""
     for w in str(text).split():
+        while len(w) > maxc:
+            if cur:
+                out.append(cur)
+                cur = ""
+            out.append(w[:maxc])
+            w = w[maxc:]
         if cur and len(cur) + 1 + len(w) > maxc:
             out.append(cur)
             cur = w

@@ -80,6 +80,11 @@ possess access to the deepest truths of anomaly theory, structural reality, and 
 knowledge. In practice, they are less administrators and more custodians of the line between
 reality and collapse.
 
+**Seats and roster.** The council's name, the Overseer Five Council, is a name, not a count of
+its seats. Records across the archive carry the registry numbers O5-1, O5-3, O5-4 and O5-7, and
+no file states the council's seat count or fixes the full roster; the seating of members between
+the recorded numbers is left to the council's own minutes.
+
 ### Facility Administrator
 The **Facility Administrator** functions as the highest executive authority beneath the O5 Council. Where
 the O5 defines policy and direction, the Administrator ensures that the Facility itself remains

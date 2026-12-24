@@ -27,6 +27,14 @@
 | AUTHORITY | Central Archive and Command Review |
 
 ### Archive Note
+
+### Sync Declaration
+
+The archive edition on this page is the mirror of the live doctrine above. Under continuity policy 2.3 the
+archive must match the doctrine it mirrors, and any drift between them is a maintenance error that Central
+Archive repairs by re-syncing the archive to the live text. This declaration is the standing instruction to keep
+the two editions aligned.
+
 This file is the complete internal archive version of the Facility's structure,
 classification logic, and reality doctrine. It is intended to preserve not only
 summary understanding, but full explanatory reference for authorized personnel.
@@ -63,6 +71,11 @@ operations; they determine long-term doctrine, facility direction, classified po
 authorization, and the moral boundaries the organization is willing to cross. O5 members possess access to the deepest
 truths of anomaly theory, structural reality, and classified cosmological knowledge. In practice, they are less
 administrators and more custodians of the line between reality and collapse.
+
+**Seats and roster.** The council's name, the Overseer Five Council, is a name, not a count of
+its seats. Records across the archive carry the registry numbers O5-1, O5-3, O5-4 and O5-7, and
+no file states the council's seat count or fixes the full roster; the seating of members between
+the recorded numbers is left to the council's own minutes.
 
 ### Facility Administrator
 The **Facility Administrator** functions as the highest executive authority beneath the O5 Council. Where the O5
