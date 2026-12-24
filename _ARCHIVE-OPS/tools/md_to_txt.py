@@ -16,8 +16,9 @@ Writes only when the structurally paired .txt target does not already exist.
 --replace rebuilds a twin whose Markdown source has legitimately changed; it is
 refused by default so that a canonical twin is never silently overwritten.
 Technology, GOI, anomaly, doctrine and ITHYOS collections route to their paired
-sibling trees; ACT MAIN STORY keeps its twins beside the source. Unknown layouts
-and existing targets are refused. Reports counts, width and remaining markup.
+sibling trees; working and personnel folders and ACT MAIN STORY keep their twins
+beside the source. Unknown layouts and existing targets are refused. Reports
+counts, width and remaining markup.
 """
 import pathlib
 import re
@@ -215,10 +216,18 @@ PAIRED_ROOTS = {
 }
 STORY_ROOT = "ACT MAIN STORY"
 
+# Working and personnel folders keep their twins beside the source, the way
+# ACT MAIN STORY does. They are working areas rather than collections: a
+# mirrored tree would give "Working Files" a second body under the paired
+# root, and the R3-06 detector counts folders, not editions.
+SIBLING_ROOTS = ("Working Files", "Technology Working Files", "Personnel Records")
+
 
 def resolve_twin_path(md):
     """Resolve a twin by collection structure; refuse unrecognised layouts."""
     md = pathlib.Path(md)
+    if any(part in SIBLING_ROOTS for part in md.parts):
+        return md.with_suffix(".txt")
     for root in (md.parent, *md.parent.parents):
         counterpart = PAIRED_ROOTS.get(root.name)
         if counterpart:

@@ -1018,6 +1018,19 @@ def main() -> int:
     r["PATCH_SAVER_ENTRIES"] = entries
     r["PATCH_SAVER_ENTRIES_OFF_SHAPE"] = entries_off_shape
 
+    # Owner finding B1: TECH_UNPAIRED_TWINS gated the technology tree alone,
+    # and Review 3 found the inverse gaps everywhere else - two LEGACY
+    # plain-text dossiers with no Markdown edition, a personnel biography with
+    # no source edition, and a log dossier whose Markdown edition was missing.
+    # The pairing rule is corpus-wide, so the gate is too: every content file
+    # in the paired collections must have its structurally paired twin.
+    # READMEs are navigation and are exempt. Working files are paired beside
+    # the source and are covered by R3-06's own detector, so the working
+    # folders are exempt here. The Legacy txt tree carries the Log subtree,
+    # whose dossiers pair as siblings inside it, so its roots pair across the
+    # two trees and its Log subtree pairs beside itself.
+    r["CORPUS_UNPAIRED_TWINS"] = count_unpaired()
+
     r["HISTORY_PARENT_IS_SESSION_BASE"] = history_reset()
 
     for key, value in r.items():
@@ -1040,6 +1053,75 @@ def _git(*args: str) -> str:
         ).stdout.strip()
     except OSError:
         return ""
+
+
+def count_unpaired() -> int:
+    """Content files in the paired collections whose twin is missing.
+
+    The twin is read the way `md_to_txt.py` resolves it: a mirrored tree for
+    the six collections, siblings beside the source for the story, and, in
+    the Legacy plain-text tree's Log subtree, a sibling beside the source.
+    """
+    bad = 0
+
+    def pair(md_root: pathlib.Path, txt_root: pathlib.Path, skip: tuple = ()) -> None:
+        nonlocal bad
+        for p in md_root.rglob("*.md"):
+            rel = p.relative_to(md_root)
+            if any(part in skip for part in rel.parts):
+                continue
+            if rel.name.lower() == "readme.md":
+                continue
+            if not (txt_root / rel).with_suffix(".txt").is_file():
+                bad += 1
+        for p in txt_root.rglob("*.txt"):
+            rel = p.relative_to(txt_root)
+            if any(part in skip for part in rel.parts):
+                continue
+            if rel.name.lower() == "readme.txt":
+                continue
+            if not (md_root / rel).with_suffix(".md").is_file():
+                bad += 1
+
+    goi = DOC / "A.C.T GOI Document"
+    pair(goi / "GOI_MD", goi / "GOI_TXT")
+    pair(DOC / "A.C.T .md Document", DOC / "A.C.T .txt Document",
+         skip=("Working Files",))
+    pair(DOC / "A.C.T Anomaly Document" / "Anomaly Modern md",
+         DOC / "A.C.T Anomaly Document" / "Anomaly Modern txt")
+    pair(DOC / "A.C.T Anomaly Document" / "ITHYOS Document" / "ITHYOS md",
+         DOC / "A.C.T Anomaly Document" / "ITHYOS Document" / "ITHYOS txt")
+
+    legacy_md = DOC / "A.C.T Anomaly Document" / "Anomaly Legacy 01 md"
+    legacy_txt = DOC / "A.C.T Anomaly Document" / "Anomaly Legacy 01 txt"
+    for p in legacy_md.rglob("*.md"):
+        rel = p.relative_to(legacy_md)
+        if rel.name.lower() == "readme.md":
+            continue
+        if not (legacy_txt / rel).with_suffix(".txt").is_file():
+            bad += 1
+    for p in legacy_txt.rglob("*.txt"):
+        rel = p.relative_to(legacy_txt)
+        if rel.name.lower() == "readme.txt":
+            continue
+        if rel.parts[0] == "Log":
+            if not p.with_suffix(".md").is_file():
+                bad += 1
+        elif not (legacy_md / rel).with_suffix(".md").is_file():
+            bad += 1
+
+    story = DOC / "ACT MAIN STORY"
+    for p in story.rglob("*.md"):
+        if p.name.lower() == "readme.md":
+            continue
+        if not p.with_suffix(".txt").is_file():
+            bad += 1
+    for p in story.rglob("*.txt"):
+        if p.name.lower() == "readme.txt":
+            continue
+        if not p.with_suffix(".md").is_file():
+            bad += 1
+    return bad
 
 
 def history_reset() -> int:

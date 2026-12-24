@@ -27,11 +27,15 @@ is. Nothing in here should be cited, and no record in [A.C.T Universe Document/]
 | [Procurement-Query-Site-01-Quarter.md](Procurement-Query-Site-01-Quarter.md) | Quartermaster's query on three wrong deliveries |
 | [Telephone-Log-Week-14.md](Telephone-Log-Week-14.md) | Switchboard call log, one week |
 
+Each file keeps its plain-text twin beside it, the way the story folder does: a working file is
+edited in both editions or in neither.
+
 ## Working files live beside the work
 
 Only material that is Facility-wide rather than attached to one programme stays in this folder.
-Technology custody material has moved to `A.C.T Technology Document/Working Files/`, next to the
-records it arose from, the way the Anomaly Document keeps its `Log/` subfolder inside itself.
+Technology custody material has moved to `A.C.T Technology Document/Technology Working Files/`,
+next to the records it arose from, the way the Anomaly Document keeps its `Log/` subfolder inside
+itself. The rename keeps the two working folders from sharing a name.
 
 A working file that cannot be filed beside its activity stays here, and this folder is where a
 reader looks for the paperwork that belongs to nobody in particular.
@@ -45,10 +49,3 @@ about lantern glass and is not writing for a reader at all.
 
 None of these voices belongs in a record. All of them belong in an archive, because an archive is
 where the paperwork of getting the work done ends up.
-
-## Two of these are not documents
-
-`Duty-Rota-Containment-Site-01.csv` and `Coffer-Temperature-Log.csv` are data, not writing. They
-exist because an office that keeps a rota keeps it in a rota and not in prose, and because a
-temperature log that somebody reads off a thermometer at three in the morning is a table of numbers.
-A repository holding only prose is missing the half of institutional life that is bookkeeping.

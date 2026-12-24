@@ -12364,3 +12364,64 @@ water jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, 
 imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 and B2 on the pairing and drift
 thresholds. With them F-08, F-09, F-10, R3-06, R3-08 and R4-15, which closes as a re-baseline. This pass closed
 F-12, F-14, F-15 and R3-07, and opened nothing.
+
+## Prompt End Update — 2026-12-24, Pairing Made Corpus-Wide: The B1 Gate Stood Up Beside The Technology One, The Two Working Folders Disambiguated, All Fifteen Working Documents Twinned, And The Four Missing Editions Written Word For Word: Seventy-Three Findings, Fifty-Eight Fixed, Ten Open, Two Partial, Two False, One Stale
+
+Owner ruling: extend twin pairing outside the technology tree, clear the working-file and twin gaps the same
+finding family measured, author nothing that is not already in the corpus, and push without waiting to be asked.
+
+### The corpus pairing gate
+
+`CORPUS_UNPAIRED_TWINS` joins `TECH_UNPAIRED_TWINS` in the measurement script, is enforced by `ci_check.py`,
+which now reads fifty defect keys, and is proved to fire by `gate_audit.py`, which now reads fifty-one gates,
+fifty-one fired, zero blind, by deleting a GOI plain-text twin and watching the count move. It reads every
+content file in the six paired collections the way the converter resolves twins: a mirrored tree for the
+collections, siblings beside the source for the story folder. READMEs are navigation and are exempt, and the
+working folders are exempt here because R3-06's own detector pairs them. The measurement found five genuine
+gaps - two LEGACY plain-text dossiers with no Markdown edition, the personnel biography with no source edition,
+a Modern Log dossier whose Markdown edition was missing, and the working documents - and every one is closed in
+this pass, so the gate reads zero.
+
+### The two working folders, disambiguated
+
+The technology working folder was renamed to `Technology Working Files`, so the two working folders stop
+sharing a name and exactly one folder named `Working Files` remains, which is the shape the R3-06 instrument
+requires. Both READMEs were updated - the moved path, the twins rule, and the stale paragraph in the
+doctrine-side README that still described two CSV files which have lived in the technology folder all along.
+The R3-06 detector now checks both folders, so the rename does not move the files outside enforcement. The
+converter gained the rule that working and personnel folders keep their twins beside the source, the way the
+story folder does, and all fifteen working documents got their plain-text twins from it: two in the doctrine
+folder, thirteen in the technology folder, fourteen conversions at zero markup lines and a widest line of one
+hundred and eighteen.
+
+### The four missing editions, written word for word
+
+Each was authored from its existing edition by a mechanical inverse of the house converter - box banners become
+headings, aligned fields are unspaced, indented lists are flushed, and nothing else moves - and each was
+checked word for word against its source: no word missing, no word invented. The biography of Senior Researcher
+Aris Thorne, the corpus's most-quoted recurring voice, was the one personnel document with no source edition.
+The two LEGACY dossiers were the only two files in the corpus with no Markdown edition anywhere in their
+history, and these are the first. The BLANK log dossier in the Communication shelf had stood alone in plain
+text. The Personnel Records README lists the biography's two editions and says what happened.
+
+### The verification run
+
+`measure_review_findings.py` reads seventy-three findings: fifty-eight fixed, ten open, two partial, two false,
+one stale - B1 reads pairing gates now defined: CORPUS_UNPAIRED_TWINS, TECH_UNPAIRED_TWINS, and R3-06 reads one
+Working Files folder, zero working documents with no twin, zero personnel files with no Markdown twin.
+`ci_check.py` reads fifty defect keys at zero. `gate_audit.py` reads fifty-one gates tested, fifty-one fired,
+zero blind. The register, crosswalk, normalizer, folder gates, README gates and `git diff --check` all read
+zero or clean.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-24_Pairing_Corpus_Wide_Assessment.md` carries the pass in full, with the
+gate design, the rename, the fifteen twins and the four authored editions.
+
+### Open
+
+The owner-gated items are unchanged: R4-06 on the production language, R4-09 on the water jug's Site-04 bloom,
+R4-14 on the vault archive's simplified measurement, OD-1 on the dating rule, OD-2 on whether archives are
+frozen or mirrored, B2 on the story drift threshold, R3-08 on the O5 seat count. With them F-08, F-09, F-10 and
+R4-15, which closes as a re-baseline now that the suite reads fifty keys and fifty-one gates. This pass closed
+B1 and R3-06, and opened nothing.

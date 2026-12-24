@@ -12,11 +12,16 @@ than anomaly records, and Review 2 gave this folder as their home.
 
 ## Files in this folder
 
-- [Personnel-Biography-Senior-Researcher-Aris-Thorne](Personnel-Biography-Senior-Researcher-Aris-Thorne.txt)
+- [Personnel-Biography-Senior-Researcher-Aris-Thorne](Personnel-Biography-Senior-Researcher-Aris-Thorne.md) — Markdown edition
+- [Personnel-Biography-Senior-Researcher-Aris-Thorne](Personnel-Biography-Senior-Researcher-Aris-Thorne.txt) — TXT edition
 - [HIGENMARU_KORIN_2026_UPDATED_PROFILE](HIGENMARU_KORIN_2026_UPDATED_PROFILE.md) — Markdown edition
 - [HIGENMARU_KORIN_2026_UPDATED_PROFILE](HIGENMARU_KORIN_2026_UPDATED_PROFILE.txt) — TXT edition
 - [KAZUMI_MORI_2026_UPDATED_PROFILE](KAZUMI_MORI_2026_UPDATED_PROFILE.md) — Markdown edition
 - [KAZUMI_MORI_2026_UPDATED_PROFILE](KAZUMI_MORI_2026_UPDATED_PROFILE.txt) — TXT edition
+
+The biography carried only its plain-text edition until 2026-12-24, which made it the one personnel
+document with no source edition; the Markdown edition was written from it word for word. Every file
+in this folder now keeps both editions beside it.
 
 ## Related records
 

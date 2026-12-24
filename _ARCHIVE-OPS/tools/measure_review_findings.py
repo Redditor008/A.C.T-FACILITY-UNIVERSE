@@ -866,10 +866,17 @@ def r305() -> None:
 
 
 def r306() -> None:
-    """Two 'Working Files' folders, and documents with no twin."""
+    """Two 'Working Files' folders, and documents with no twin.
+
+    The 2026-12-24 filing pass renamed the technology folder to
+    `Technology Working Files`, which leaves exactly one folder named
+    `Working Files`; both working folders keep their twins beside the source
+    (`md_to_txt.py` routes them there), so both are checked.
+    """
     wfs = [p for p in ROOT.rglob("Working Files") if p.is_dir()]
+    twfs = [p for p in ROOT.rglob("Technology Working Files") if p.is_dir()]
     orphan = []
-    for wf in wfs:
+    for wf in wfs + twfs:
         for p in wf.glob("*.md"):
             if p.name == "README.md":
                 continue

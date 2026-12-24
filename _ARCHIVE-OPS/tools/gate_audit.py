@@ -242,6 +242,10 @@ MOVE_TESTS = [
 
 DELETE_TESTS = [
     ("TECH_UNPAIRED_TWINS", TWIN),
+    # A GOI plain-text twin removed is the corpus pairing gate's exact defect:
+    # the Markdown edition stands, its twin does not, and the gate must name it.
+    ("CORPUS_UNPAIRED_TWINS",
+     f"{DOC}/A.C.T GOI Document/GOI_TXT/GOI-BS-T-027-Anstrall-Market.txt"),
     ("ROOT_FOLDERS_WITHOUT_README", README),
     ("FOLDERS_WITHOUT_README", "A.C.T Universe Document/ACT MAIN STORY/Characters/README.md"),
     # Modern anomaly navigation is paired by relative path across the TXT and MD

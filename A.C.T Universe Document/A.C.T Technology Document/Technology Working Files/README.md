@@ -1,4 +1,4 @@
-# Working Files — Technology
+# Technology Working Files
 
 Transitory material arising from technology custody. None of this is a record.
 
@@ -52,3 +52,10 @@ None of them belongs in a technology record, and all of them belong in the folde
 The four CSV files and the blank form are not writing. They exist because an office that keeps a
 rota keeps it in a rota, because an inventory is a table, and because a form that has not been
 filled in is a form and not a record.
+
+## Twins
+
+Every Markdown file in this folder keeps its plain-text twin beside it, the way the story folder
+does: a working file is edited in both editions or in neither. The folder was named `Working Files`
+until 2026-12-24, which made it share a name with the Facility-wide folder under the doctrine tree;
+the rename keeps the two apart.

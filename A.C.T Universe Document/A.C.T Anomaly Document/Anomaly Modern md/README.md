@@ -1,6 +1,6 @@
 # Anomaly Modern md
 
-40 Markdown editions live here.
+41 Markdown editions live here.
 They accompany modern TXT records in Anomaly Modern txt.
 
 ## Inside
@@ -28,4 +28,4 @@ same modern-era folder.
 - [Circus-Monster-AFD-SU-507.md](Circus-Monster-AFD-SU-507.md)
 - [Crystal-Butterfly-AFD-NB-325.md](Crystal-Butterfly-AFD-NB-325.md)
 - [DONT-DENIED-AFD-IH-721.md](DONT-DENIED-AFD-IH-721.md)
-- …and 32 more
+- …and 33 more
