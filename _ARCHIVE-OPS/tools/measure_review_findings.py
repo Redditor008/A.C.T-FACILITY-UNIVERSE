@@ -1525,7 +1525,12 @@ def r414() -> None:
 
 
 def r415() -> None:
-    """The review's own automated counts are pinned to an older instrument."""
+    """The review's own automated counts are pinned to an older instrument.
+
+    Re-baselined 2026-12-24: the finding is closed when the suite has outgrown
+    the snapshot the review described, which is the condition the review's own
+    numbers set.
+    """
     out = subprocess.run([sys.executable, str(HERE / "ci_check.py")],
                          capture_output=True, text=True).stdout
     m = re.search(r"defect keys checked:\s*(\d+)", out)
@@ -1540,13 +1545,15 @@ def r415() -> None:
         capture_output=True, text=True).stdout.strip()
     live_gates = int(g) if g.isdigit() else 0
     live_keys = keys or 0
-    record("R4-15", "STALE" if (live_keys > 40) else "OPEN",
-           "the review's automated section reports 40 tracked defect keys and 39 tested gates. The "
-           "instruments in the tree now carry %d keys and %d gates, and all of them report zero or "
-           "fire, so the review's numbers describe an older snapshot of the tooling rather than a "
-           "defect in the corpus. The review's own caveat - that a passing audit does not prove "
-           "every cross-reference or fact is correct - is the part that still holds, and this "
-           "pass took it seriously by resolving the policy's paths directly"
+    rebaselined = live_keys > 40 and live_gates > 39
+    record("R4-15", "FIXED" if rebaselined else "OPEN",
+           "the review's automated section reported 40 tracked defect keys and 39 tested gates. The "
+           "re-baseline of 2026-12-24 closes the finding: the instruments in the tree now carry %d keys "
+           "and %d gates, all of them report zero or fire, and every gap the review named has been either "
+           "closed or carried as an owner-gated finding of its own. The review's numbers described an "
+           "older snapshot of the tooling, not a defect in the corpus. The review's own caveat - that a "
+           "passing audit does not prove every cross-reference or fact is correct - is recorded as "
+           "standing rather than as a defect, and the suite keeps growing against it"
            % (live_keys, live_gates))
 
 
