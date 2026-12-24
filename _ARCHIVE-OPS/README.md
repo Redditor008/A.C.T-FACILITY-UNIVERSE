@@ -20,6 +20,13 @@ The owner's standing instruction: **push, do not wait.** A pass ends with its wo
 held in the worktree for a later session and not left for someone else to ask about. Work that has not been
 pushed is work that can be lost, and the loss is invisible until somebody reads the remote.
 
+## Owner shorthand
+
+**`p` means proceed.** The owner's standing instruction, given 2026-12-24: a bare `p` in a prompt is
+proceed / continue / next. It starts the next queued fix, or continues the pass in flight, without waiting for
+a longer instruction and without asking which one. A pass it starts still ends under the push rule above: gates
+green, committed, pushed.
+
 Two rules go with it.
 
 **Sync before you start.** The clone drifts from its own branch. The branch may carry no upstream at all, in
