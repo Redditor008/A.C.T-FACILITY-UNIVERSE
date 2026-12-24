@@ -18,7 +18,7 @@ CATEGORY FUNCTION: High-fidelity sentience audit; Philosophical and
 operational inquiry into data-satiation and
 digital identity.
 
-CLEARANCE REQUIRED: Level 4 / Artificial Cognition Desk
+CLEARANCE REQUIRED: Level 3 / Artificial Cognition Desk
 
 CONTAINMENT SITE: ACT-SITE-03-JP-E — Kurokawa Archive Node
 ARCHIVE STATUS: Active / High-Density Communication

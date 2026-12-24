@@ -141,11 +141,11 @@ TEXT_TESTS = [
      "Circus-Monster-Recovered-Diary-Dossier-AFD-SU-507.txt",
      "trunclabel", None),
     ("LOG_HOUSE_FORM_DEFECTS",
-     "A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 .txt/Log/"
+     "A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 txt/Log/"
      "MACHINE-Heart-Transformation-Utilization-Dossier-AFD-OB-017.txt",
      "desect", None),
     ("LOG_CATEGORY_MISMATCHES",
-     "A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 .txt/Log/"
+     "A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 txt/Log/"
      "MACHINE-Heart-Experiment-Testing-Dossier-AFD-OB-017.txt",
      "recat", None),
     ("README_BROKEN_LINKS",

@@ -5,8 +5,8 @@ ENTITY-000 and the First Vault.
 
 ## Inside
 
-- [ITHYOS .md/](ITHYOS%20.md/)
-- [ITHYOS .txt/](ITHYOS%20.txt/)
+- [ITHYOS md/](ITHYOS%20md/)
+- [ITHYOS txt/](ITHYOS%20txt/)
 - [ITHYOS Log/](ITHYOS%20Log/)
 
 ## Files

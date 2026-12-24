@@ -26,7 +26,7 @@ You do not need to read anything in order, and nothing here assumes prior knowle
 | The same story one chapter at a time | [Chapter 1 — Correction Order](A.C.T%20Universe%20Document/ACT%20MAIN%20STORY/Chapters/Chapter-01-Correction-Order.md) |
 | A guided orientation, gently written | [ACT Orientation Handbook](A.C.T%20Universe%20Document/Junior%20Handbook/ACT_Orientation_Handbook.md) |
 | The history of the institution | [A History of Anomaly Containment Transformation](A.C.T%20Universe%20Document/A%20History%20of%20Anomaly%20Containment%20Transformation%20BOOK.md) |
-| The foundational anomaly file | [ITHYOS — ENTITY-000](A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/ITHYOS%20Document/ITHYOS%20.md) |
+| The foundational anomaly file | [ITHYOS — ENTITY-000](A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/ITHYOS%20Document/ITHYOS%20md) |
 | To browse anomaly records at random | [Anomaly Document](A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/) |
 | To see what the Facility builds | [Technology Document](A.C.T%20Universe%20Document/A.C.T%20Technology%20Document/) |
 
@@ -106,8 +106,8 @@ A.C.T-FACILITY-UNIVERSE/
 │   │   ├── ITHYOS Document/        ENTITY-000, the First Vault
 │   │   ├── Anomaly Modern txt/     modern-era TXT records + Log/
 │   │   ├── Anomaly Modern md/      Markdown editions + Log navigation
-│   │   ├── Anomaly Legacy 01 .txt/ legacy-era files + Log/
-│   │   └── Anomaly Legacy 01.md/   a few legacy files in Markdown
+│   │   ├── Anomaly Legacy 01 txt/ legacy-era files + Log/
+│   │   └── Anomaly Legacy 01 md/   a few legacy files in Markdown
 │   ├── A.C.T Technology Document/  what the Facility builds
 │   │   ├── TECH_MD/                242 per-system records
 │   │   └── TECH_TXT/               plain-text twins
@@ -142,7 +142,7 @@ A.C.T-FACILITY-UNIVERSE/
 | Operational forms | `…/Operational Forms/` (both trees) | Access and egress ledger, amnestic administration and memory aftercare review, witness statement and testimony |
 | Site dossiers | `…/Site Dossier/` (both trees) | 5 `SITE` and 5 `SUB` comprehensive dossiers |
 | Floor dossiers | `…/Site Dossier/Floor Dossier/` (both trees) | 46 individual floor dossiers (`SUB-04` has no floors by canon) |
-| Legacy anomalies | `…/Anomaly Legacy 01 .txt/` and `Anomaly Legacy 01.md/` | Legacy-era files and observation logs |
+| Legacy anomalies | `…/Anomaly Legacy 01 txt/` and `Anomaly Legacy 01 md/` | Legacy-era files and observation logs |
 | Modern anomalies (TXT) | `…/Anomaly Modern txt/` | Modern-era TXT records, dossiers, character and capability profiles |
 | Modern anomalies (Markdown) | `…/Anomaly Modern md/` | Markdown editions and parallel log navigation |
 | ITHYOS | `…/ITHYOS Document/` | ENTITY-000 first-vault records, modern file standard, log |
@@ -200,8 +200,8 @@ Read this section only if you intend to edit. Readers can skip it entirely.
 Most documents exist twice: a Markdown edition with headings, bold and tables, and a
 plain-text mirror in the matching twin folder with headings and markup stripped but content
 otherwise lossless. Pairs are `A.C.T .md Document/` ↔ `A.C.T .txt Document/`,
-`GOI_MD/` ↔ `GOI_TXT/`, `TECH_MD/` ↔ `TECH_TXT/`, `ITHYOS .md` ↔ `ITHYOS .txt`, and
-`Anomaly Legacy 01.md/` ↔ `Anomaly Legacy 01 .txt/`. Every floor and site dossier has both.
+`GOI_MD/` ↔ `GOI_TXT/`, `TECH_MD/` ↔ `TECH_TXT/`, `ITHYOS md` ↔ `ITHYOS txt`, and
+`Anomaly Legacy 01 md/` ↔ `Anomaly Legacy 01 txt/`. Every floor and site dossier has both.
 
 **Edits must be mirrored to both twins.** Documented exceptions: the BOOK is Markdown-only,
 and `A.C.T .txt Document/` holds two intentionally `.txt`-only legacy records —

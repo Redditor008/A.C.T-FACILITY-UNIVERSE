@@ -209,9 +209,9 @@ PAIRED_ROOTS = {
     "TECH_MD": "TECH_TXT",
     "GOI_MD": "GOI_TXT",
     "Anomaly Modern md": "Anomaly Modern txt",
-    "Anomaly Legacy 01.md": "Anomaly Legacy 01 .txt",
+    "Anomaly Legacy 01 md": "Anomaly Legacy 01 txt",
     "A.C.T .md Document": "A.C.T .txt Document",
-    "ITHYOS .md": "ITHYOS .txt",
+    "ITHYOS md": "ITHYOS txt",
 }
 STORY_ROOT = "ACT MAIN STORY"
 

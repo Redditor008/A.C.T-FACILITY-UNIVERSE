@@ -90,6 +90,11 @@ Log Category Document
 A log category document is a supporting archive record. It may be longer, more
 detailed, and more chronological.
 
+The dossier carries its record's clearance. CLEARANCE REQUIRED on a log dossier
+repeats the clearance level of the main anomaly file it supports, with the desk or
+division that produced the log written after the level. A dossier whose clearance
+disagrees with its record is a filing error, not a stricter reading of it.
+
 It contains:
 
 - raw event sequence

@@ -116,8 +116,8 @@ records, AFD records, ANM records, and related observation material.
 Primary locations include:
 
 ```text
-A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 .txt/
-A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01.md/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 txt/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 md/
 A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern txt/
 A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/
 A.C.T Universe Document/A.C.T Anomaly Document/ITHYOS Document/
@@ -266,8 +266,8 @@ level beside the records rather than in a folder of their own:
 ```text
 A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern md/
 A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Modern txt/
-A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01.md/
-A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 .txt/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 md/
+A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 txt/
 ```
 
 The side tales carry their status in their own titles, as `The Long Commute to Nowhere` names itself a side tale and
@@ -325,7 +325,7 @@ A.C.T .md Document/ ↔ A.C.T .txt Document/
 Group of Interest Registry collection, Central Archive ↔ Group of Interest Registry collection, plain-text
 reading
 copies
-ITHYOS .md/ ↔ ITHYOS .txt/
+ITHYOS md/ ↔ ITHYOS txt/
 Site Dossier Markdown ↔ Site Dossier text
 Floor Dossier Markdown ↔ Floor Dossier text
 ACT MAIN STORY .md ↔ .txt pairs

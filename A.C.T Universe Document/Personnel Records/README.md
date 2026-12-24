@@ -5,9 +5,18 @@ Category documents: the twelve categories describe records written about
 anomalies, and none of them describes a record written about a researcher.
 Records land here when the subject is a person rather than an anomaly.
 
+The two 2026 subject profiles moved here from the anomaly record folder on
+2026-12-24: they are character dossiers that expand named subjects — the
+researcher Kazumi Mori and the dual entity HIGENMARU-KŌRIN bound to her — rather
+than anomaly records, and Review 2 gave this folder as their home.
+
 ## Files in this folder
 
 - [Personnel-Biography-Senior-Researcher-Aris-Thorne](Personnel-Biography-Senior-Researcher-Aris-Thorne.txt)
+- [HIGENMARU_KORIN_2026_UPDATED_PROFILE](HIGENMARU_KORIN_2026_UPDATED_PROFILE.md) — Markdown edition
+- [HIGENMARU_KORIN_2026_UPDATED_PROFILE](HIGENMARU_KORIN_2026_UPDATED_PROFILE.txt) — TXT edition
+- [KAZUMI_MORI_2026_UPDATED_PROFILE](KAZUMI_MORI_2026_UPDATED_PROFILE.md) — Markdown edition
+- [KAZUMI_MORI_2026_UPDATED_PROFILE](KAZUMI_MORI_2026_UPDATED_PROFILE.txt) — TXT edition
 
 ## Related records
 

@@ -12305,3 +12305,62 @@ outside the technology tree. With them F-08, F-09, F-10, F-12, F-14, F-15, R3-06
 this pass closes is R7-03, and the residual it leaves - three items in blocks whose wording a later pass
 deliberately replaced, and six sentence leads the source volume itself wrote - is measured in the memo rather than
 counted as a finding, because none of the nine is a marker the source volume wrote on a list item.
+
+## Prompt End Update — 2026-12-24, The Filing Sweep: Four Findings Closed By Putting Files Where The House Says They Live, The Extension Names Removed From Four Folders, The Profiles And The MEW Ephemera Re-Filed To Their Review 2 Homes, And One Clearance Value Corrected To Its Record: Seventy-Three Findings, Fifty-Six Fixed, Twelve Open, Two Partial, Two False, One Stale
+
+Owner ruling: clear the mechanical findings the fix list marked as needing no canon ruling, put every moved file's
+README in step, and push the pass without waiting to be asked.
+
+### Four folders lost the extensions in their names
+
+`Anomaly Legacy 01.md`, `Anomaly Legacy 01 .txt`, `ITHYOS .md` and `ITHYOS .txt` became `Anomaly Legacy 01 md`,
+`Anomaly Legacy 01 txt`, `ITHYOS md` and `ITHYOS txt`, the shape the Modern tree already used. Twenty-seven files
+referenced the old names in raw or URL-encoded form: the folder READMEs, the twelve log-shelf READMEs inside the
+Legacy plain-text tree, the anomaly record index, the log-categories doctrine, the continuity policy and its twin,
+the root README, and three tools that hardcode the collection roots. All twenty-seven were rewritten. The review
+memos and this ledger's own historical entries keep spelling the old names on purpose: they are the record of what
+the tree was called when they were written, and the finding gate counts folders, not prose.
+
+### The two 2026 profiles and the three MEW artefacts moved to their Review 2 homes
+
+`HIGENMARU_KORIN_2026_UPDATED_PROFILE` and `KAZUMI_MORI_2026_UPDATED_PROFILE`, both editions, moved from the modern
+record folders to `Personnel Records/`, and the three recovered MAGICAL MEW artefacts, both editions, moved to a new
+`Stories and Ephemera/` folder - exactly the homes Review 2 gave the profiles and the ephemera class. No corpus file
+linked to any of the six from outside, so nothing broke; the Personnel Records README lists the four profile files
+and says why they are there, the new shelf carries its own README so the folder gates still read zero, and the
+Modern md README's count dropped from forty-five to forty with a paragraph saying what left and when. The primary
+record and the four log dossiers of AFD-SU-283 stayed exactly where they were.
+
+### One clearance value, corrected to its record
+
+The depth-cognition interview dossier of AFD-SU-855 carried `CLEARANCE REQUIRED: Level 4 / Artificial Cognition
+Desk` against its record's and its sibling dossier's Level 3. The corpus convention is equality - thirty-six
+record-dossier pairs carry the same level and ten differ - so the minority line was brought to the record, in both
+editions, and the log-categories doctrine now states the rule in its own section 3: the dossier repeats its
+record's clearance level, with the producing desk written after it. If the owner intends some dossiers to sit one
+level above their record, the finding's instrument cannot express that state - its fixed state is agreement plus a
+stated rule - and one line restores Level 4 while the doctrine sentence changes with it. The nine other
+level-differing pairs are measured, not repaired, and stay that way.
+
+### The verification run
+
+`measure_review_findings.py` reads seventy-three findings: fifty-six fixed, twelve open, two partial, two false,
+one stale - F-12 reads no folder is named with a file extension, F-14 reads no profile file remains in the record
+tree, F-15 reads record and dossiers agree with the rule stated, and R3-07 reads every MEW file in its home.
+`ci_check.py` reads forty-nine defect keys at zero. `gate_audit.py` reads fifty gates tested, fifty fired, zero
+blind. `validate_goi_register.py` and `validate_crosswalk_links.py` read zero problems and zero unresolved links.
+`normalize_list_markers.py --check` reads zero. `corpus_numbers.py` reads `FOLDERS_WITHOUT_README 0`,
+`THIN_READMES 0` and `README_DEAD_ENDS 0`, so the new shelf is a folder the gates see. `git diff --check` is clean.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-24_Filing_Sweep_Assessment.md` carries the pass in full, with the move lists,
+the tool updates, the clearance adjudication and the scope note.
+
+### Open
+
+The owner-gated items are unchanged: R4-06 on the production language in ninety-two archive notes, R4-09 on the
+water jug's Site-04 bloom, R4-14 on the vault archive's simplified measurement, OD-1 on the dating rule for
+imported crossover files, OD-2 on whether archives are frozen or mirrored, and B1 and B2 on the pairing and drift
+thresholds. With them F-08, F-09, F-10, R3-06, R3-08 and R4-15, which closes as a re-baseline. This pass closed
+F-12, F-14, F-15 and R3-07, and opened nothing.

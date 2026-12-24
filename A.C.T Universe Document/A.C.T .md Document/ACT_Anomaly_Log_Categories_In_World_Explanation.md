@@ -105,6 +105,11 @@ The main file answers:
 A log category document is a supporting archive record. It may be longer, more
 detailed, and more chronological.
 
+The dossier carries its record's clearance. CLEARANCE REQUIRED on a log dossier
+repeats the clearance level of the main anomaly file it supports, with the desk or
+division that produced the log written after the level. A dossier whose clearance
+disagrees with its record is a filing error, not a stricter reading of it.
+
 It contains:
 
 - raw event sequence
@@ -171,7 +176,7 @@ They are especially important when the anomaly's original context matters.
 
 Example:
 
-[AFD-SU-020 — Maid Of Gear-VESPER, Recovery & Discovery Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20.txt/Log/01-Recovery-and-Discovery/Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.md)
+[AFD-SU-020 — Maid Of Gear-VESPER, Recovery & Discovery Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20txt/Log/01-Recovery-and-Discovery/Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.md)
 
 This dossier records the alleyway recovery, low-metabolism condition,
 first-contact behavior, recovered future database, and transport to containment.
@@ -215,7 +220,7 @@ fully visible through sensors.
 
 Example:
 
-[AFD-SU-019 — Helping Hand, Interview & Testimony Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20.txt/Log/02-Interview-and-Testimony/Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.md)
+[AFD-SU-019 — Helping Hand, Interview & Testimony Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20txt/Log/02-Interview-and-Testimony/Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.md)
 
 This dossier preserves first-hour survivor accounts before the
 memory-softening effect reduces the rescuer into a “miracle” narrative.

@@ -20,4 +20,4 @@ The two dossiers are shelved by the category the doctrine assigns them, the same
 arrangement the Modern and Legacy Log folders use.
 ## Parent record
 
-The file these logs support is in [ITHYOS .md/](../ITHYOS%20.md/).
+The file these logs support is in [ITHYOS md/](../ITHYOS%20md/).

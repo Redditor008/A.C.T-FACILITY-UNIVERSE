@@ -917,8 +917,8 @@ POLICY_MD = STORY / "05-ACT_Continuity_Policy.md"
 POLICY_TXT = STORY / "05-ACT_Continuity_Policy.txt"
 DOCTRINE_MD = DOCS / "A.C.T .md Document"
 DOCTRINE_TXT = DOCS / "A.C.T .txt Document"
-ITHYOS_MD = ANOM / "ITHYOS Document" / "ITHYOS .md"
-ITHYOS_TXT = ANOM / "ITHYOS Document" / "ITHYOS .txt"
+ITHYOS_MD = ANOM / "ITHYOS Document" / "ITHYOS md"
+ITHYOS_TXT = ANOM / "ITHYOS Document" / "ITHYOS txt"
 
 # A fenced entry is a repository path only when it opens with a real root of the
 # tree. Fenced prose that merely names a collection ("Site Dossier collection,
@@ -1271,7 +1271,7 @@ def r407() -> None:
     """NEMNOLIA -> amnestic -> technology chain."""
     sap = read(TECH / "TECH_MD" / "TECH-ACT-045-Refined-Nemnolia-Sap.md")
     arch = read(DOCTRINE_MD / "NEMNOLIA-004-Series-Amnestic-Archive.md")
-    bloom = read(ANOM / "Anomaly Legacy 01.md" / "The-Forgetting-Bloom-AFD-NB-004.md")
+    bloom = read(ANOM / "Anomaly Legacy 01 md" / "The-Forgetting-Bloom-AFD-NB-004.md")
     linked = ("AFD-NB-004" in sap and "NEMNOLIA" in sap
               and "AFD-NB-004" in arch and "AFD-NB-004" in bloom)
     record("R4-07", "FIXED" if linked else "OPEN",
@@ -1283,7 +1283,7 @@ def r407() -> None:
 
 def r408() -> None:
     """NEMNOLIA -> main story: a clue placed before the official discovery."""
-    bloom = read(ANOM / "Anomaly Legacy 01.md" / "The-Forgetting-Bloom-AFD-NB-004.md")
+    bloom = read(ANOM / "Anomaly Legacy 01 md" / "The-Forgetting-Bloom-AFD-NB-004.md")
     restricted = ("DATE OF DETECTION: [ RESTRICTED ]" in bloom
                   and "VERIFICATION DATE: [ RESTRICTED ]" in bloom)
     record("R4-08", "FIXED" if restricted else "OPEN",
@@ -1297,7 +1297,7 @@ def r408() -> None:
 def r409() -> None:
     """Water Jug -> NEMNOLIA -> Site-04 -> 1952."""
     jug = read(ANOM / "Anomaly Modern md" / "Infinite-Water-Jug-AFD-OB-492.md")
-    bloom = read(ANOM / "Anomaly Legacy 01.md" / "The-Forgetting-Bloom-AFD-NB-004.md")
+    bloom = read(ANOM / "Anomaly Legacy 01 md" / "The-Forgetting-Bloom-AFD-NB-004.md")
     site = read(DOCTRINE_MD / "Site Dossier" / "ACT-SITE-04-BR-C-Verde-Null-Bio-Reserve.md")
     claim = "primary NEMNOLIA bloom at Site-04" in jug
     # what the records do say: the bloom's discovery site is redacted, its
@@ -1385,11 +1385,11 @@ def r412() -> None:
     dead = []
     for f in (POLICY_MD, POLICY_TXT):
         body = read(f)
-        if "Anomaly Legacy 01 .txt/STORY/" in body:
+        if "Anomaly Legacy 01 txt/STORY/" in body:
             dead.append(f.name)
     record("R4-12", "FIXED" if not dead else "OPEN",
            "the third dead path the report did not catch is closed: both editions of the policy "
-           "pointed at A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 .txt/STORY/, "
+           "pointed at A.C.T Universe Document/A.C.T Anomaly Document/Anomaly Legacy 01 txt/STORY/, "
            "which has never existed. The non-core tales are filed at the top level of the four anomaly "
            "shelves, and both editions now say so and list those shelves"
            if not dead else
@@ -1416,9 +1416,9 @@ def r413() -> None:
     # the legacy shelf holds twenty-nine log dossiers that have never had a
     # Markdown edition; the root README names only three locations for anomaly
     # records and describes the modern Markdown shelf as holding modern editions.
-    legacy_txt = {p.stem for p in (ANOM / "Anomaly Legacy 01 .txt").rglob("*.txt")
+    legacy_txt = {p.stem for p in (ANOM / "Anomaly Legacy 01 txt").rglob("*.txt")
                   if "Log" in p.parts}
-    legacy_md = {p.stem for p in (ANOM / "Anomaly Legacy 01.md").rglob("*.md")
+    legacy_md = {p.stem for p in (ANOM / "Anomaly Legacy 01 md").rglob("*.md")
                  if "Log" in p.parts}
     legacy_gap = len(legacy_txt - legacy_md)
     # Does the shelf's own README record the exception? The Markdown Log shelf
@@ -1863,8 +1863,8 @@ def r602() -> None:
     editions = [
         (ANOM / "Anomaly Modern md", ".md"),
         (ANOM / "Anomaly Modern txt", ".txt"),
-        (ANOM / "Anomaly Legacy 01.md", ".md"),
-        (ANOM / "Anomaly Legacy 01 .txt", ".txt"),
+        (ANOM / "Anomaly Legacy 01 md", ".md"),
+        (ANOM / "Anomaly Legacy 01 txt", ".txt"),
     ]
     wrong = []
     checked = 0
