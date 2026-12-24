@@ -39,7 +39,7 @@ prove every cross-reference or fact is correct — is recorded as standing rathe
 
 | Instrument | Result | Exit |
 |---|---|---|
-| `measure_review_findings.py` | 73 findings: 60 fixed, 9 open, 2 partial, 2 false, 0 stale; F-10 and R4-15 fixed | 0 |
+| `measure_review_findings` | 73 findings: 60 fixed, 9 open, 2 partial, 2 false, 0 stale; F-10 and R4-15 fixed | 0 |
 | `ci_check.py` | 50 defect keys checked, all read 0 | 0 |
 | `validate_goi_register.py` / `validate_crosswalk_links.py` | 0 problems / 0 unresolved | 0 |
 | `normalize_list_markers.py --check` | 0 | 0 |
