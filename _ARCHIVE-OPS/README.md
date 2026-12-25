@@ -27,6 +27,13 @@ proceed / continue / next. It starts the next queued fix, or continues the pass 
 a longer instruction and without asking which one. A pass it starts still ends under the push rule above: gates
 green, committed, pushed.
 
+**An ask is explained in full.** The owner's standing instruction, given 2026-12-24: when something must be
+asked of the owner, the ask carries the whole explanation - what the finding found, what the corpus says and
+where it was read, what the live options are, and what each option does to the corpus and to the instruments.
+Never a short bare question. The explanation is filed as a memo in the RESEARCH FOLDER, the options are put
+with their consequences, and the ruling, once given, is recorded in the Patch Saver and carried in the
+detector's message.
+
 Two rules go with it.
 
 **Sync before you start.** The clone drifts from its own branch. The branch may carry no upstream at all, in

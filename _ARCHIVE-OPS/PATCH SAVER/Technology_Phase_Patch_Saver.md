@@ -12613,3 +12613,33 @@ full, with the knowing-versus-deciding line and both derivations.
 
 R2-09 and R4-09 - a creative commission and a fact confirmation, respectively. `p` has nothing
 further to run against this ledger; the next pass needs one of those two rulings, or new work.
+
+## Prompt End Update — 2026-12-24, The Asking Rule And The Last Two Questions: The Owner Sets How Asks Are Made - Explained In Full, Never Short - And The Two Remaining Findings Are Put To The Owner Properly, With The Whole Background, The Corpus Evidence, The Options And Their Consequences, Filed As A Consultation Memo
+
+The owner's standing instruction, given 2026-12-24: when something must be asked, the ask is
+explained in full - the finding, the corpus evidence and where it was read, the options, and
+what each option does. Never a short bare question. Recorded in `_ARCHIVE-OPS/README.md`
+beside the `p` shorthand.
+
+### The rule
+
+An ask now carries: what the finding found, what the corpus says with citations, the live
+options, and the consequences of each. The explanation is filed as a memo in the RESEARCH
+FOLDER, the options are put with their consequences, and the ruling, once given, is recorded
+in the Patch Saver and carried in the detector's message.
+
+### The consultation filed
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-24_Owner_Consultation_R2-09_R4-09.md` puts the last
+two findings to the owner under that rule. R2-09: ENTROPIC and INVERTED have no filed
+example - commission two records, commission one, or declare both canonical-without-example.
+R4-09: the water jug's NOTE 002 claim about Site-04 in 1952 is single-source and
+uncorroborated - confirm it as canon, correct it, or keep it as a recorded uncertainty.
+Each option's consequences are written out, and the memo states plainly that leaving a
+question unanswered loses nothing.
+
+### State at close of entry
+
+No corpus text changed in this entry and no instrument changed; the ledger stands at
+seventy-three findings: sixty-eight fixed, three false, one partial, one open, zero stale.
+The next entry records the owner's rulings and their execution.
