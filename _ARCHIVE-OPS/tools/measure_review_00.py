@@ -245,10 +245,64 @@ def sweep() -> None:
         print("  - " + l)
 
 
+def r0004() -> None:
+    """Four archive twins predated their editions' declarations."""
+    # The declaration pass stamped four doctrine archives after their plain-
+    # text twins had been generated, so the twins said nothing about the
+    # archive's standing while the md editions declared it. The sweep checks
+    # every paired edition corpus-wide: a marker present in the md and absent
+    # from its twin is drift the twin-freshness gate exists to catch.
+    paired = {"A.C.T .md Document": "A.C.T .txt Document",
+              "ITHYOS md": "ITHYOS txt",
+              "Anomaly Modern md": "Anomaly Modern txt",
+              "Anomaly Legacy 01 md": "Anomaly Legacy 01 txt",
+              "GOI_MD": "GOI_TXT", "TECH_MD": "TECH_TXT"}
+    sibling = ("ACT MAIN STORY", "Working Files", "Technology Working Files",
+               "Personnel Records", "ITHYOS Log")
+    markers = ("Sync Declaration", "Archive Standing", "Vault Status Note",
+               "Un-written type")
+    stale, pairs = [], 0
+    for md in UNI.rglob("*.md"):
+        if md.name.lower() == "readme.md":
+            continue
+        twin = None
+        for i, part in enumerate(md.parts):
+            if part in paired:
+                rel = md.relative_to(pathlib.Path(*md.parts[:i + 1]))
+                twin = pathlib.Path(*md.parts[:i]) / paired[part] / rel.with_suffix(".txt")
+                break
+            if part in sibling:
+                twin = md.with_suffix(".txt")
+                break
+        if twin is None or not twin.is_file():
+            continue
+        pairs += 1
+        m_txt, t_txt = read(md), read(twin)
+        for mk in markers:
+            if mk in m_txt and mk not in t_txt:
+                stale.append((md.name, mk))
+    if not stale:
+        record("R00-04", "FIXED",
+               "the declaration pass stamped four doctrine archives - the Classification Manual, "
+               "Divisions, the GOI Registry and Historical Origin - after their plain-text twins had "
+               "been generated, so all four twins predated the Archive Standing declaration their md "
+               "editions carry and said nothing about the archives' standing. All %d paired editions "
+               "corpus-wide were swept for declaration and flag parity, the four stale twins were "
+               "regenerated through the house converter at widest 118 and zero markup lines, and the "
+               "parity rule stands as the fifty-second CI key, CORPUS_TWIN_DECLARATION_DRIFT, with "
+               "the gate audit proving it fires when a stamp reaches an md and not its twin"
+               % pairs)
+    else:
+        record("R00-04", "OPEN",
+               "%d edition(s) carry a declaration their twin does not: %s"
+               % (len(stale), "; ".join(f"{n} missing {m}" for n, m in stale[:6])))
+
+
 def main() -> int:
     r0001()
     r0002()
     r0003()
+    r0004()
     for fid, status, msg in RESULTS:
         print(f"{fid:<6} {status:<8} {msg}")
     sweep()

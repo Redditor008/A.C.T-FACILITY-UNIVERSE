@@ -897,6 +897,43 @@ def main() -> int:
     # archive body mirrors the live intro. A figure the archive states must be
     # a figure the script can reproduce, so every stated count is measured
     # against the live edition's actual word count.
+    # R00-04 (Review 00 continuation): the archive declarations and flags the
+    # corpus carries - Sync Declaration, Archive Standing, Vault Status Note,
+    # the reference's Un-written type flag - must appear in the plain-text twin
+    # of any edition that carries them. Four archive twins regenerated stale
+    # after the declaration pass, so the twin said nothing about the archive's
+    # standing while the md edition declared it. The twin resolver mirrors the
+    # converter's: mirrored roots for the six collections, siblings beside the
+    # source everywhere else.
+    r["CORPUS_TWIN_DECLARATION_DRIFT"] = 0
+    _markers = ("Sync Declaration", "Archive Standing", "Vault Status Note",
+                "Un-written type")
+    _paired = {"A.C.T .md Document": "A.C.T .txt Document",
+               "ITHYOS md": "ITHYOS txt",
+               "Anomaly Modern md": "Anomaly Modern txt",
+               "Anomaly Legacy 01 md": "Anomaly Legacy 01 txt",
+               "GOI_MD": "GOI_TXT", "TECH_MD": "TECH_TXT"}
+    _sibling = ("ACT MAIN STORY", "Working Files", "Technology Working Files",
+                "Personnel Records", "ITHYOS Log")
+    for _md in DOC.rglob("*.md"):
+        if _md.name.lower() == "readme.md":
+            continue
+        _twin = None
+        for _i, _part in enumerate(_md.parts):
+            if _part in _paired:
+                _rel = _md.relative_to(pathlib.Path(*_md.parts[:_i + 1]))
+                _twin = pathlib.Path(*_md.parts[:_i]) / _paired[_part] / _rel.with_suffix(".txt")
+                break
+            if _part in _sibling:
+                _twin = _md.with_suffix(".txt")
+                break
+        if _twin is None or not _twin.is_file():
+            continue
+        _m_txt, _t_txt = read(_md), read(_twin)
+        for _mk in _markers:
+            if _mk in _m_txt and _mk not in _t_txt:
+                r["CORPUS_TWIN_DECLARATION_DRIFT"] += 1
+
     r["REFERENCE_STATED_WORD_COUNT"] = 0
     _ref_live = DOCTRINE / "ACT_Complete_Designation_and_Class_Reference.md"
     _ref_arch = DOCTRINE / "ACT_Complete_Designation_and_Class_Reference_Archive.md"

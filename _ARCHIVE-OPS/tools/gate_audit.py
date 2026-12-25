@@ -235,6 +235,14 @@ TEXT_TESTS = [
      "A.C.T Universe Document/A.C.T .md Document/"
      "ACT_Complete_Designation_and_Class_Reference.md",
      "append", "\nExtra\n"),
+    # R00-04 (Review 00 continuation): a declaration added to a Markdown
+    # edition must reach its plain-text twin. Stamping the live Classification
+    # Manual without regenerating its twin must make the declaration-drift
+    # gate fire, because the twin would no longer say what the md says.
+    ("CORPUS_TWIN_DECLARATION_DRIFT",
+     "A.C.T Universe Document/A.C.T .md Document/"
+     "ACT_Anomaly_Classification_Manual.md",
+     "append", "\n### Archive Standing\n"),
 ]
 # A relocation rather than an edit. The Log folders are divided into
 # per-category shelves, and the defect is a dossier standing in the wrong place,

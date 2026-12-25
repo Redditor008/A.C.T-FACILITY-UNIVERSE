@@ -96,3 +96,28 @@ three findings, both repaired and measured, and one new standing gate. The archi
 audits its own filing, pairing, converter coverage and stated figures on every run — the
 next misfiled shelf, unrecognized twin layout or unreproducible figure cannot accumulate
 silently.
+
+## Continuation (same day): R00-04 — the twins that predated their declarations
+
+The `p` continuation swept what Review 00's first run did not: not whether twins exist,
+but whether they are **current**. All 563 paired content editions corpus-wide were checked
+for declaration and flag parity — a marker present in the Markdown edition and absent from
+its twin. Four stale twins surfaced: the Classification Manual, Divisions, the GOI Registry
+and Historical Origin archives had their Archive Standing declarations stamped in the
+declaration pass *after* their txt twins had been generated, so all four twins predated the
+declaration and said nothing about their archives' standing. All four were regenerated
+through the house converter (widest 118, zero markup lines).
+
+The parity rule now stands as the fifty-second CI key, `CORPUS_TWIN_DECLARATION_DRIFT`,
+with the gate audit proving it fires when a stamp reaches an md and not its twin
+(53 tests, 53 fired, 0 blind). Two suspected twinless editions resolved as false alarms —
+the Working Files drafts pair beside the source, which the first sweep's resolver missed.
+Review 00 now reads four findings, four fixed; the original ledger is untouched at seventy
+fixed, three false.
+
+The sandbox reset struck a third time during this continuation, and for the first time it
+re-materialized the working tree at the session base rather than only rewinding the index.
+The documented `--mixed` recovery was insufficient for that variant; `git reset --hard`
+onto the session branch restored the full pass state from the remote. No work was lost —
+the lesson is recorded: after any reset, verify HEAD against the remote before touching
+files.

@@ -12744,3 +12744,28 @@ full, with the sweep inventory and the misfiling evidence.
 Review 00 leaves nothing open: three findings, three fixed. The original ledger stands
 discharged. The next pass needs new work, a new review, or an owner-commissioned piece of
 canon.
+
+## Prompt End Update — 2026-12-24, Review 00 Continued, Twin Freshness: Five Hundred Sixty-Three Paired Editions Swept For Declaration Parity, Four Archive Twins Found Regenerated Stale Before Their Standing Declarations And Rebuilt, And The Parity Rule Stands As The Fifty-Second Key: Review 00 Reads Four Findings, Four Fixed
+
+The `p` continuation swept not whether twins exist but whether they are current: all 563
+paired content editions corpus-wide, checked for declaration and flag parity - a marker in
+the md absent from its twin. Four stale twins surfaced: the Classification Manual,
+Divisions, GOI Registry and Historical Origin archives were stamped Archive Standing after
+their txt twins had been generated, so the twins predated the declarations. All four were
+regenerated through the house converter at widest 118, zero markup. CORPUS_TWIN_DECLARATION_DRIFT
+stands as the fifty-second CI key; the gate audit proves it fires when a stamp reaches an
+md and not its twin - 53 tests, 53 fired, zero blind. Two suspected twinless editions
+resolved as false alarms: the Working Files drafts pair beside the source.
+
+### The reset, third strike
+
+The reset re-materialized the working tree at the session base for the first time, which
+the documented --mixed recovery alone could not repair; git reset --hard onto the session
+branch restored the pass state from the remote, and the lesson is recorded: after any
+reset, verify HEAD against the remote before touching files.
+
+### State at close of entry
+
+Review 00 reads four findings, four fixed. The original ledger stands at seventy fixed,
+three false. ci_check enforces 52 keys, all zero; gate_audit tests 53, fires 53, zero
+blind. Nothing open anywhere on either ledger.
