@@ -648,6 +648,11 @@ class is canonical and named in the Site 01 and Site 02 holding doctrine,
 where ENTROPIC and EXIGENT object-class
 anomalies are routed to deep holding levels precisely because they consume structure.
 
+**Status.** Un-written type. No example is written for this class at the time of
+this writing, and the absence is the deliberate state of the registry, not a gap in
+the doctrine; the class stays canonical and the flag stays on until a record is
+written into it.
+
 **Do not confuse with.** Threat Level. An ENTROPIC anomaly may be slow; its danger
 is that it wins by waiting.
 
@@ -695,6 +700,11 @@ for what would be released if the anomaly failed or was removed.
 **Reading example.** No open modern file carries INVERTED in the public register at the
 time of this writing; the
 class is canonical and its logic governs files whose subject holds something worse inside it.
+
+**Status.** Un-written type. No example is written for this class at the time of
+this writing, and the absence is the deliberate state of the registry, not a gap in
+the doctrine; the class stays canonical and the flag stays on until a record is
+written into it.
 
 **Do not confuse with.** INERT. INVERTED is not "passive"; it is
 *load-bearing*. An INVERTED anomaly may be highly active — as a seal.

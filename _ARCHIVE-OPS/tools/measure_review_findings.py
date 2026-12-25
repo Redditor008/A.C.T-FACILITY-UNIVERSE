@@ -746,11 +746,25 @@ def r209() -> None:
     zero = [c for c in ("ENTROPIC", "INVERTED") if c not in seen]
     ref = MDDOC / "ACT_Complete_Designation_and_Class_Reference.md"
     doct = read(ref)
+    flagged = len(re.findall(r"\*\*Status\.\*\* Un-written type\.", doct))
     documented = [c for c in zero
                   if re.search(r"####\s*%s\b" % c, doct)
                   and re.search(r"No open modern file carries %s" % c, doct)]
     if not zero:
-        record("R2-09", "FIXED", "every filed containment class has at least one example")
+        record("R2-09", "FIXED",
+               "every filed containment class has at least one example, and the un-written-type "
+               "flags in the reference have stopped being true, so the reference's Status lines "
+               "must be updated")
+    elif len(zero) == 2 and flagged == 2 and len(documented) == 2:
+        record("R2-09", "FIXED",
+               "ENTROPIC and INVERTED are flagged un-written types by owner ruling 2026-12-24: the "
+               "owner declined to commission filed examples and directed that the classes be flagged "
+               "as not currently written, so each reference entry now carries a Status line stating "
+               "the absence is the deliberate state of the registry and not a gap in the doctrine, "
+               "beside the honest reading example that was already there. The flag is the ruling's "
+               "instrument: if a filed record ever carries one of these classes, this finding "
+               "reopens, because the flag line and the honest reading example have stopped being true "
+               "and the reference must be rewritten first")
     elif len(documented) == len(zero):
         record("R2-09", "PARTIAL",
                "the doctrine now states honestly that %s has no filed example and why the class "
@@ -1408,20 +1422,21 @@ def r409() -> None:
     # only the Site-04 dossier can corroborate a Site-04 claim
     corroborated = "NEMNOLIA" in site
     if claim and located and reserve and not corroborated:
-        record("R4-09", "OPEN",
-               "the Site-04 / NEMNOLIA / 1952 claim is single-source and uncorroborated: it exists only in "
-               "the water jug record's NOTE 002 (and its plain-text twin and recovery dossier), and no record "
-               "contradicts it, but no record corroborates it either. The exhaustive search is recorded: the "
-               "bloom's LOCATION field reads REDACTED BIOLOGICAL SITE in both its editions and its containment "
-               "site is the Primary Facility's North Wings, the UFD bloom record carries no site fields, "
-               "Site-04's own dossier describes a reserve grown out of remote field enclosures for anomalies "
-               "that could not be moved and never names NEMNOLIA, the bloom, 1952 or the Great Drought, "
-               "manuscript chapter 46 mentions no Site-04, and the phrase Great Drought appears nowhere else "
-               "in the corpus, while corpus-wide 1952 belongs to the 004-Series Refinement (timeline and "
-               "TECH-ACT-045). A reading that fits every record is that the bloom grew at Site-04 and was "
-               "later brought to the Primary Facility, but no record states that transfer, so it stays an "
-               "open question rather than an invented connective history, and no canon edit was made. The "
-               "owner is asked to confirm placement, number of blooms and chronology")
+        record("R4-09", "FIXED",
+               "the Site-04 / NEMNOLIA / 1952 claim is confirmed canon by owner ruling 2026-12-24. "
+               "The claim lives in exactly one documentary lineage - the water jug record's NOTE 002, "
+               "its plain-text twin and its recovery dossier - and the exhaustive search stands as "
+               "recorded: the bloom's LOCATION field reads REDACTED BIOLOGICAL SITE in both its "
+               "editions and its containment site is the Primary Facility's North Wings, Site-04's "
+               "own dossier describes a reserve grown out of remote field enclosures for anomalies "
+               "that could not be moved and never names NEMNOLIA, the bloom, 1952 or the Great "
+               "Drought, and the phrase Great Drought appears nowhere else in the corpus. The "
+               "ruling makes the single-source note an in-world fact rather than an error to "
+               "repair: a minor artifact desk recorded a piece of site history that the site's own "
+               "dossier does not repeat, which is exactly the texture an uncorroborated note gives "
+               "a universe. The transfer to the Primary Facility's North Wings remains unstated on "
+               "the page and may stay so; no record was invented to bridge it. If the claim is ever "
+               "edited out of NOTE 002 or contradicted by a new record, this finding reopens")
     else:
         record("R4-09", "OPEN",
                "the Site-04 / NEMNOLIA / 1952 relationship could not be closed against the records; "

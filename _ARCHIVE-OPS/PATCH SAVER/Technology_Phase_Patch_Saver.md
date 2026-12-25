@@ -12643,3 +12643,43 @@ question unanswered loses nothing.
 No corpus text changed in this entry and no instrument changed; the ledger stands at
 seventy-three findings: sixty-eight fixed, three false, one partial, one open, zero stale.
 The next entry records the owner's rulings and their execution.
+
+## Prompt End Update — 2026-12-24, The Rulings Executed And The Ledger Discharged: The Un-Written Types Flagged By Name In The Reference, The Jug's Site-04 History Confirmed Canon, And Seventy-Three Findings Close At Seventy Fixed, Three False, Nothing Open: The Review Program Is Done
+
+The owner ruled on both consulted questions, and this pass executed the rulings exactly.
+
+### R2-09 - the un-written types
+
+Ruling: the classes are not written - just flag them as un-written type. No examples
+commissioned. The live Class Reference's ENTROPIC and INVERTED entries each carry a Status
+line stating the absence is the deliberate state of the registry, not a gap in the doctrine,
+beside the honest reading example already there; the archive reference carries the same, and
+both plain-text twins were regenerated at widest 118 and zero markup. The r209 detector
+reads FIXED on the flag itself, records the ruling and its date, and names the reopen
+condition: a filed record that ever carries one of these classes breaks the flag line and
+the honest reading example, and the reference must be rewritten first.
+
+### R4-09 - the jug's history confirmed
+
+Ruling: the claim is canon. Site-04 was the primary bloom's home in 1952, the Great Drought
+happened, the jug did it, and the transfer to the Primary Facility's North Wings remains
+unstated on the page and may stay so. No corpus edit was made. The r409 detector reads
+FIXED under the ruling with the exhaustive search kept standing as recorded, and names the
+reopen condition: NOTE 002 edited away or contradicted by a new record.
+
+### The ledger at discharge
+
+Seventy-three findings: seventy fixed, three false, zero open, zero partial, zero stale.
+The false three are false by evidence and keep their counters. ci_check.py reads fifty
+defect keys, all zero; gate_audit.py tests fifty-one gates, fifty-one fired, zero blind;
+git diff --check is clean.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-24_Final_Two_Rulings_Pass.md` carries the pass in
+full, with both rulings, the flag wording, and the reopen conditions.
+
+### Open
+
+Nothing on the ledger. The next pass needs new work, a new review, or an owner-commissioned
+piece of canon. `p` has nothing queued.
