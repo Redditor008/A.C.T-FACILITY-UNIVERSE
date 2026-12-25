@@ -1,6 +1,6 @@
-# Anomaly Legacy 01 txt — Anomaly Logs
+# Anomaly Legacy 01 md — Anomaly Logs
 
-Anomaly Log Category dossiers supporting the anomaly files in Anomaly Legacy 01 txt.
+Anomaly Log Category dossiers supporting the anomaly files in Anomaly Legacy 01 md.
 A log here is a supplementary dossier attached to an existing anomaly; it never
 replaces that anomaly's primary file. The folder is divided by the twelve categories
 the doctrine defines, so a reader looking for testing records, sensor records or
@@ -28,4 +28,4 @@ The twelve categories, their contents and their use are defined in [Anomaly Log 
 
 ## Parent
 
-- [Anomaly Legacy 01 txt index](../README.md)
+- [Anomaly Legacy 01 md index](../README.md)

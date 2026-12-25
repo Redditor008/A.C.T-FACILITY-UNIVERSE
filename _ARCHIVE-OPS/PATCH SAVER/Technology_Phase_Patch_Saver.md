@@ -12683,3 +12683,64 @@ full, with both rulings, the flag wording, and the reopen conditions.
 
 Nothing on the ledger. The next pass needs new work, a new review, or an owner-commissioned
 piece of canon. `p` has nothing queued.
+
+## Prompt End Update — 2026-12-24, Review 00, The Archive Auditing Itself: A Literal Sweep Of All Six Hundred Twenty-Nine Editions As A Filing System Finds Three Defects - Twenty-Nine Log Dossiers And Their Twelve READMEs Shelved In The Wrong Tree, A Twin Shelf The Converter Refused To Know, And A Stated Word Count The File No Longer Held - All Three Repaired And Gated: Review 00 Reads Three Fixed, The Original Ledger Stands At Seventy Fixed And Three False
+
+Owner directive: a literal 00 review, on the archive's own authority. Reviews 1 through 7
+arrived as uploaded documents; Review 00 is the archive reviewing itself - the filing
+system, the shelf pairing, the converter coverage, the stated figures and the record
+metadata, across all 629 Markdown editions and their twins. The instrument is
+`_ARCHIVE-OPS/tools/measure_review_00.py`.
+
+### R00-01 - the Legacy Log collection re-filed (FIXED)
+
+All forty-one Markdown editions - twenty-nine Log dossiers and twelve READMEs - stood in
+the Anomaly Legacy 01 txt shelf's Log subtree with no md-tree counterpart, while the
+READMEs' own text served Anomaly Legacy 01 md and Modern's identical collection showed the
+correct layout. Re-filed with git mv into Anomaly Legacy 01 md/Log shelf for shelf, txt
+twins kept in the txt tree, category README links re-pointed at the md editions now beside
+them in the Modern house style. The pairing gate's Legacy sibling special case retired;
+the folder-README parallel rule generalized from Modern to both anomaly shelves.
+
+### R00-02 - the ITHYOS Log shelf known to the converter (FIXED)
+
+ITHYOS Log keeps beside-twins like the working and personnel folders, but SIBLING_ROOTS
+did not know it, so an edit to either dossier could never regenerate its twin through the
+house tool. The shelf joined SIBLING_ROOTS and every edition now resolves.
+
+### R00-03 - the stated word count converged and gated (FIXED)
+
+The live reference's intro stated thirteen thousand and ninety-seven words - three passes
+stale - against an actual thirteen thousand nine hundred and eighty-three, and the archive
+wrapper mirrored a third figure. Both stated counts now match the live edition, the
+archive was re-synced with one declaration (the first rebuild left two; caught and
+reduced), and REFERENCE_STATED_WORD_COUNT stands as the fifty-first defect key, with the
+gate audit proving it fires on a single added word.
+
+### The sweep record
+
+README links broken: 0. Exactly one H1 per file: all. Dates DD/MM throughout, none updated
+before created. Threat levels all 0-10. Containment class values all defined or in-world
+blank forms. GOI register 30 rows to 30 dossiers, 1:1. Site dossiers 56 md to 56 txt, 1:1.
+Sixty-one distinct primary designations, zero collisions - the fifty-four shared values
+are parent records with their evidence dossiers. Junior Handbook, Stories and Ephemera,
+Personnel Records: complete beside-twin pairs.
+
+### The instruments and the reset
+
+`md_to_txt.py` gains the ITHYOS Log sibling shelf; `corpus_numbers.py` gains the key, the
+retired special case and the generalized parallel rule; `ci_check.py` enforces 51 keys,
+all zero; `gate_audit.py` tests 52, fires 52, zero blind; `measure_review_findings.py` is
+untouched and reads seventy fixed, three false. The sandbox reset struck a second time
+mid-pass; the documented recovery ran before any file moved and nothing was lost.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-24_Review_00_Self_Audit.md` carries the review in
+full, with the sweep inventory and the misfiling evidence.
+
+### Open
+
+Review 00 leaves nothing open: three findings, three fixed. The original ledger stands
+discharged. The next pass needs new work, a new review, or an owner-commissioned piece of
+canon.

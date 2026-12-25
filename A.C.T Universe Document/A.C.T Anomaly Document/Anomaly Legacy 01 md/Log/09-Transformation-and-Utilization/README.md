@@ -1,7 +1,7 @@
 # Category IX — Transformation & Utilization Dossier
 
 Anomaly Log Category IX as the Anomaly Log Categories doctrine defines it. Every
-dossier filed under Anomaly Legacy 01 txt that carries DOCUMENT CATEGORY IX is held
+dossier filed under Anomaly Legacy 01 md that carries DOCUMENT CATEGORY IX is held
 here.
 
 ## What this category records
@@ -24,9 +24,9 @@ but “can it become useful or safer?”
 
 ## Files in this folder (3)
 
-- [ISs-Anny-Transformation-Utilization-Dossier-AFD-SU-005](ISs-Anny-Transformation-Utilization-Dossier-AFD-SU-005.txt)
-- [MACHINE-Heart-Transformation-Utilization-Dossier-AFD-OB-017](MACHINE-Heart-Transformation-Utilization-Dossier-AFD-OB-017.txt)
-- [The-Forgetting-Bloom-Transformation-Utilization-Dossier-AFD-NB-004](The-Forgetting-Bloom-Transformation-Utilization-Dossier-AFD-NB-004.txt)
+- [ISs-Anny-Transformation-Utilization-Dossier-AFD-SU-005](ISs-Anny-Transformation-Utilization-Dossier-AFD-SU-005.md)
+- [MACHINE-Heart-Transformation-Utilization-Dossier-AFD-OB-017](MACHINE-Heart-Transformation-Utilization-Dossier-AFD-OB-017.md)
+- [The-Forgetting-Bloom-Transformation-Utilization-Dossier-AFD-NB-004](The-Forgetting-Bloom-Transformation-Utilization-Dossier-AFD-NB-004.md)
 
 ## Where this folder sits
 

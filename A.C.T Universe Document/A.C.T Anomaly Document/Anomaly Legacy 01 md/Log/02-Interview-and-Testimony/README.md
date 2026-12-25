@@ -1,7 +1,7 @@
 # Category II — Interview & Testimony Dossier
 
 Anomaly Log Category II as the Anomaly Log Categories doctrine defines it. Every
-dossier filed under Anomaly Legacy 01 txt that carries DOCUMENT CATEGORY II is held
+dossier filed under Anomaly Legacy 01 md that carries DOCUMENT CATEGORY II is held
 here.
 
 ## What this category records
@@ -23,8 +23,8 @@ It preserves how individuals describe an anomaly from inside the event.
 
 ## Files in this folder (2)
 
-- [Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019](Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.txt)
-- [ISs-Anny-OOone-Ttthere-Oooh-Hiiii-Interview-Testimony-Dossier-AFD-SU-005](ISs-Anny-OOone-Ttthere-Oooh-Hiiii-Interview-Testimony-Dossier-AFD-SU-005.txt)
+- [Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019](Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.md)
+- [ISs-Anny-OOone-Ttthere-Oooh-Hiiii-Interview-Testimony-Dossier-AFD-SU-005](ISs-Anny-OOone-Ttthere-Oooh-Hiiii-Interview-Testimony-Dossier-AFD-SU-005.md)
 
 ## Where this folder sits
 

@@ -1,7 +1,7 @@
 # Category VII — Recovered Document & Archive Dossier
 
 Anomaly Log Category VII as the Anomaly Log Categories doctrine defines it. Every
-dossier filed under Anomaly Legacy 01 txt that carries DOCUMENT CATEGORY VII is held
+dossier filed under Anomaly Legacy 01 md that carries DOCUMENT CATEGORY VII is held
 here.
 
 ## What this category records
@@ -23,8 +23,8 @@ It is used when the evidence itself matters.
 
 ## Files in this folder (2)
 
-- [The-Forgetting-Bloom-Archive-Dossier-UFD-NB-004](The-Forgetting-Bloom-Archive-Dossier-UFD-NB-004.txt)
-- [The-Ledger-of-the-Thrones-of-Men-Recovered-Document-Archive-Dossier-AFD-OB-021](The-Ledger-of-the-Thrones-of-Men-Recovered-Document-Archive-Dossier-AFD-OB-021.txt)
+- [The-Forgetting-Bloom-Archive-Dossier-UFD-NB-004](The-Forgetting-Bloom-Archive-Dossier-UFD-NB-004.md)
+- [The-Ledger-of-the-Thrones-of-Men-Recovered-Document-Archive-Dossier-AFD-OB-021](The-Ledger-of-the-Thrones-of-Men-Recovered-Document-Archive-Dossier-AFD-OB-021.md)
 
 ## Where this folder sits
 

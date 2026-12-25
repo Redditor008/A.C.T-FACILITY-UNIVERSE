@@ -1,7 +1,7 @@
 # Category IV — Incident & Breach Dossier
 
 Anomaly Log Category IV as the Anomaly Log Categories doctrine defines it. Every
-dossier filed under Anomaly Legacy 01 txt that carries DOCUMENT CATEGORY IV is held
+dossier filed under Anomaly Legacy 01 md that carries DOCUMENT CATEGORY IV is held
 here.
 
 ## What this category records
@@ -23,10 +23,10 @@ It is used to prevent repeat failures.
 
 ## Files in this folder (4)
 
-- [Hunting-Deer-Incident-Breach-Dossier-AFD-SU-015](Hunting-Deer-Incident-Breach-Dossier-AFD-SU-015.txt)
-- [RED-HOUND-Incident-Breach-Dossier-AFD-NB-007](RED-HOUND-Incident-Breach-Dossier-AFD-NB-007.txt)
-- [THE-CLOCK-SAYS-DAWN-Incident-Breach-Dossier-AFD-TI-003](THE-CLOCK-SAYS-DAWN-Incident-Breach-Dossier-AFD-TI-003.txt)
-- [UnWeeping-Mannequin-Incident-Breach-Dossier-AFD-SU-013](UnWeeping-Mannequin-Incident-Breach-Dossier-AFD-SU-013.txt)
+- [Hunting-Deer-Incident-Breach-Dossier-AFD-SU-015](Hunting-Deer-Incident-Breach-Dossier-AFD-SU-015.md)
+- [RED-HOUND-Incident-Breach-Dossier-AFD-NB-007](RED-HOUND-Incident-Breach-Dossier-AFD-NB-007.md)
+- [THE-CLOCK-SAYS-DAWN-Incident-Breach-Dossier-AFD-TI-003](THE-CLOCK-SAYS-DAWN-Incident-Breach-Dossier-AFD-TI-003.md)
+- [UnWeeping-Mannequin-Incident-Breach-Dossier-AFD-SU-013](UnWeeping-Mannequin-Incident-Breach-Dossier-AFD-SU-013.md)
 
 ## Where this folder sits
 

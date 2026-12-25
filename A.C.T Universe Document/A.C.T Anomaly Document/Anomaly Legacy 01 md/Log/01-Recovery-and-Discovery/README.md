@@ -1,7 +1,7 @@
 # Category I — Recovery & Discovery Dossier
 
 Anomaly Log Category I as the Anomaly Log Categories doctrine defines it. Every
-dossier filed under Anomaly Legacy 01 txt that carries DOCUMENT CATEGORY I is held
+dossier filed under Anomaly Legacy 01 md that carries DOCUMENT CATEGORY I is held
 here.
 
 ## What this category records
@@ -22,7 +22,7 @@ It is used to preserve the first chain of custody.
 
 ## Files in this folder (1)
 
-- [Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020](Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.txt)
+- [Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020](Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.md)
 
 ## Where this folder sits
 

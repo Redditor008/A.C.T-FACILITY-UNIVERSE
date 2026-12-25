@@ -1,7 +1,7 @@
 # Category X — Communication & Internal Correspondence Dossier
 
 Anomaly Log Category X as the Anomaly Log Categories doctrine defines it. Every
-dossier filed under Anomaly Legacy 01 txt that carries DOCUMENT CATEGORY X is held
+dossier filed under Anomaly Legacy 01 md that carries DOCUMENT CATEGORY X is held
 here.
 
 ## What this category records
@@ -23,7 +23,7 @@ It is used when bureaucracy is part of the containment story.
 
 ## Files in this folder (1)
 
-- [OBSERVING-BIRD-Internal-Correspondence-Dossier-AFD-CH-014](OBSERVING-BIRD-Internal-Correspondence-Dossier-AFD-CH-014.txt)
+- [OBSERVING-BIRD-Internal-Correspondence-Dossier-AFD-CH-014](OBSERVING-BIRD-Internal-Correspondence-Dossier-AFD-CH-014.md)
 
 ## Where this folder sits
 

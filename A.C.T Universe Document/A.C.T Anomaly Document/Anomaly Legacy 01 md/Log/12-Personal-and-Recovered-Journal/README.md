@@ -1,7 +1,7 @@
 # Category XII — Personal & Recovered Journal Dossier
 
 Anomaly Log Category XII as the Anomaly Log Categories doctrine defines it. Every
-dossier filed under Anomaly Legacy 01 txt that carries DOCUMENT CATEGORY XII is held
+dossier filed under Anomaly Legacy 01 md that carries DOCUMENT CATEGORY XII is held
 here.
 
 ## What this category records
@@ -21,7 +21,7 @@ anomaly-authored or affected journal entries.
 
 ## Files in this folder (1)
 
-- [Dream-Eater-THEMESY-Personal-Dossier-AFD-SU-011](Dream-Eater-THEMESY-Personal-Dossier-AFD-SU-011.txt)
+- [Dream-Eater-THEMESY-Personal-Dossier-AFD-SU-011](Dream-Eater-THEMESY-Personal-Dossier-AFD-SU-011.md)
 
 ## Where this folder sits
 

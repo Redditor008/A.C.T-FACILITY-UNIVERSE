@@ -1,7 +1,7 @@
 # Category VI — Research & Analysis Dossier
 
 Anomaly Log Category VI as the Anomaly Log Categories doctrine defines it. Every
-dossier filed under Anomaly Legacy 01 txt that carries DOCUMENT CATEGORY VI is held
+dossier filed under Anomaly Legacy 01 md that carries DOCUMENT CATEGORY VI is held
 here.
 
 ## What this category records
@@ -22,8 +22,8 @@ It is used when the anomaly's meaning or mechanics remain uncertain.
 
 ## Files in this folder (2)
 
-- [OBSERVING-BIRD-Research-Analysis-Dossier-AFD-CH-014](OBSERVING-BIRD-Research-Analysis-Dossier-AFD-CH-014.txt)
-- [The-Countess-of-Horn-Research-Analysis-Dossier-AFD-SU-009](The-Countess-of-Horn-Research-Analysis-Dossier-AFD-SU-009.txt)
+- [OBSERVING-BIRD-Research-Analysis-Dossier-AFD-CH-014](OBSERVING-BIRD-Research-Analysis-Dossier-AFD-CH-014.md)
+- [The-Countess-of-Horn-Research-Analysis-Dossier-AFD-SU-009](The-Countess-of-Horn-Research-Analysis-Dossier-AFD-SU-009.md)
 
 ## Where this folder sits
 

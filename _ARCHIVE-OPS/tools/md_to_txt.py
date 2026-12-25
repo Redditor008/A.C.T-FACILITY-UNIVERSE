@@ -231,8 +231,11 @@ STORY_ROOT = "ACT MAIN STORY"
 # Working and personnel folders keep their twins beside the source, the way
 # ACT MAIN STORY does. They are working areas rather than collections: a
 # mirrored tree would give "Working Files" a second body under the paired
-# root, and the R3-06 detector counts folders, not editions.
-SIBLING_ROOTS = ("Working Files", "Technology Working Files", "Personnel Records")
+# root, and the R3-06 detector counts folders, not editions. "ITHYOS Log" is
+# the ITHYOS shelf's dossier collection, which keeps its twin beside the
+# source the same way (Review 00).
+SIBLING_ROOTS = ("Working Files", "Technology Working Files", "Personnel Records",
+                 "ITHYOS Log")
 
 
 def resolve_twin_path(md):

@@ -227,6 +227,14 @@ TEXT_TESTS = [
     ("STORY_INDEX_LINKS",
      "A.C.T Universe Document/ACT MAIN STORY/00-Story-Index.md",
      "append", "\n[Ghost chapter](Chapters/Chapter-99-Not-Here.md)\n"),
+    # R00-03 (Review 00): the Class Reference states its own word count in its
+    # intro. One extra word in the reference must make the stated-count gate
+    # fire, because the figure the intro states has stopped being the figure
+    # the file holds.
+    ("REFERENCE_STATED_WORD_COUNT",
+     "A.C.T Universe Document/A.C.T .md Document/"
+     "ACT_Complete_Designation_and_Class_Reference.md",
+     "append", "\nExtra\n"),
 ]
 # A relocation rather than an edit. The Log folders are divided into
 # per-category shelves, and the defect is a dossier standing in the wrong place,

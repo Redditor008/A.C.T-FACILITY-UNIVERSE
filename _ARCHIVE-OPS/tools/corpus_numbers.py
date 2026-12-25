@@ -523,24 +523,30 @@ def main() -> int:
             r["THIN_READMES"] += 1
         if not re.search(r"^## ", body, re.M):
             r["READMES_WITHOUT_SECTIONS"] += 1
-    # TXT records remain in Anomaly Modern txt/, while their hand-written
-    # Markdown navigation lives in the structurally parallel Anomaly Modern md/.
-    # Accept the README at the matching relative path for those TXT shelves; this
-    # covers the root, Log and category directories without per-folder exceptions.
+    # TXT records remain in Anomaly Modern txt/ and Anomaly Legacy 01 txt/,
+    # while their hand-written Markdown navigation lives in the structurally
+    # parallel md/ trees. Accept the README at the matching relative path for
+    # those TXT shelves; this covers the root, Log and category directories
+    # without per-folder exceptions.
     _readme_names = ("README.md", "readme.md", "README.txt", "README")
     _anomaly_doc = ROOT / "A.C.T Universe Document" / "A.C.T Anomaly Document"
     _modern_txt = _anomaly_doc / "Anomaly Modern txt"
     _modern_md = _anomaly_doc / "Anomaly Modern md"
+    _legacy_txt = _anomaly_doc / "Anomaly Legacy 01 txt"
+    _legacy_md = _anomaly_doc / "Anomaly Legacy 01 md"
 
     def _has_navigation_readme(folder: pathlib.Path) -> bool:
         if any((folder / name).exists() for name in _readme_names):
             return True
-        try:
-            relative = folder.relative_to(_modern_txt)
-        except ValueError:
-            return False
-        parallel = _modern_md / relative
-        return any((parallel / name).exists() for name in _readme_names)
+        for txt_root, md_root in ((_modern_txt, _modern_md),
+                                  (_legacy_txt, _legacy_md)):
+            try:
+                relative = folder.relative_to(txt_root)
+            except ValueError:
+                continue
+            parallel = md_root / relative
+            return any((parallel / name).exists() for name in _readme_names)
+        return False
 
     r["FOLDERS_WITHOUT_README"] = 0
     for d in ROOT.rglob("*"):
@@ -886,6 +892,20 @@ def main() -> int:
         )
     r["REDACTED_VALUE_SPACING"] = _red_val
 
+    # R00-03 (Review 00): the Class Reference states its own word count in its
+    # intro, the archive wrapper states the live reference's count, and the
+    # archive body mirrors the live intro. A figure the archive states must be
+    # a figure the script can reproduce, so every stated count is measured
+    # against the live edition's actual word count.
+    r["REFERENCE_STATED_WORD_COUNT"] = 0
+    _ref_live = DOCTRINE / "ACT_Complete_Designation_and_Class_Reference.md"
+    _ref_arch = DOCTRINE / "ACT_Complete_Designation_and_Class_Reference_Archive.md"
+    _ref_actual = len(read(_ref_live).split())
+    for _f in (_ref_live, _ref_arch):
+        for _m in re.finditer(r"reference, ([0-9,]+) words", read(_f)):
+            if _m.group(1) != f"{_ref_actual:,}":
+                r["REFERENCE_STATED_WORD_COUNT"] += 1
+
     doc_md = [
         p
         for p in DOCTRINE.rglob("*.md")
@@ -1033,9 +1053,9 @@ def main() -> int:
     # in the paired collections must have its structurally paired twin.
     # READMEs are navigation and are exempt. Working files are paired beside
     # the source and are covered by R3-06's own detector, so the working
-    # folders are exempt here. The Legacy txt tree carries the Log subtree,
-    # whose dossiers pair as siblings inside it, so its roots pair across the
-    # two trees and its Log subtree pairs beside itself.
+    # folders are exempt here. Review 00 re-filed the Legacy Log subtree into
+    # the Legacy Markdown tree, so the Legacy shelf pairs across the two trees
+    # like every other paired shelf.
     r["CORPUS_UNPAIRED_TWINS"] = count_unpaired()
 
     r["HISTORY_PARENT_IS_SESSION_BASE"] = history_reset()
@@ -1101,6 +1121,9 @@ def count_unpaired() -> int:
 
     legacy_md = DOC / "A.C.T Anomaly Document" / "Anomaly Legacy 01 md"
     legacy_txt = DOC / "A.C.T Anomaly Document" / "Anomaly Legacy 01 txt"
+    # Review 00 re-filed the Legacy Log subtree into the Markdown tree, so the
+    # Legacy shelf pairs across the two trees exactly like the Modern one; the
+    # old sibling-inside-the-txt-tree pairing is gone with the misfiling.
     for p in legacy_md.rglob("*.md"):
         rel = p.relative_to(legacy_md)
         if rel.name.lower() == "readme.md":
@@ -1111,10 +1134,7 @@ def count_unpaired() -> int:
         rel = p.relative_to(legacy_txt)
         if rel.name.lower() == "readme.txt":
             continue
-        if rel.parts[0] == "Log":
-            if not p.with_suffix(".md").is_file():
-                bad += 1
-        elif not (legacy_md / rel).with_suffix(".md").is_file():
+        if not (legacy_md / rel).with_suffix(".md").is_file():
             bad += 1
 
     story = DOC / "ACT MAIN STORY"

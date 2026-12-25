@@ -1,6 +1,6 @@
 A.C.T FACILITY ARCHIVE FILE — Complete Designation and Class Reference Archive
 
-> What this record is. A designation and class reference, 13,887 words. It is built for
+> What this record is. A designation and class reference, 13,983 words. It is built for
 > looking things up in, not for reading first. If you are new to the archive, read
 > ACT_Facility_Archive_Overview.md before this, and come back here when you need a
 > designation, a clearance level or a class resolved.
@@ -86,7 +86,7 @@ Contents
 - PART IV — SUPPORTING RECORD AND LOG CATEGORIES
 - CLOSING NOTE
 
-> What this record is. A designation and class reference, 13,097 words. It is built for
+> What this record is. A designation and class reference, 13,983 words. It is built for
 > looking things up in, not for reading first. If you are new to the archive, read
 > ACT_Facility_Archive_Overview.md before this, and come back here when you need a
 > designation, a clearance level or a class resolved.
