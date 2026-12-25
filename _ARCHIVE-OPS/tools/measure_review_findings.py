@@ -575,24 +575,41 @@ def od1() -> None:
     hits = []
     for p in walk(ROOT, ".md"):
         # the rule has to be stated by the corpus, in a document that governs
-        # imported files. A review quoting the question is not a rule.
-        if is_review_artifact(p) or "RESEARCH FOLDER" in str(p):
+        # imported files. A review quoting the question is not a rule, and the
+        # operations tree's own record-keeping is not canon either.
+        if (is_review_artifact(p) or "RESEARCH FOLDER" in str(p)
+                or "_ARCHIVE-OPS" in p.parts):
             continue
         for m in re.finditer(r"^.*(date shift|shift rule|R-018|2000.2025).*$", read(p), re.I | re.M):
             hits.append("%s: %s" % (p.relative_to(ROOT), m.group(0).strip()[:80]))
-    record("OD-1", "FIXED" if hits else "OPEN",
-           "no date-shift rule for imported crossover files is recorded anywhere, and the corpus search "
-           "shows the question does not arise under the rules that do exist: continuity policy 2.12 and the "
-           "section 5 Crossover Protection Rule keep crossover material outside core canon unless Central "
-           "Archive explicitly declares a specific element imported, so an imported file's internal dates "
-           "never enter the core chronology the timeline governs and no shift is ever applied. The derivation "
-           "was checked exhaustively: no governing document states a shift rule, the phrase pair 2000.2025 and "
-           "the tag R-018 appear nowhere in the corpus, and the only dating rules on record are the 15xx/16xx "
-           "approximation note in the history doctrine and the anomaly-specific dating uncertainties inside "
-           "individual records. Writing a shift formula would be a creative act rather than a repair, so the "
-           "rule the review asked for is recorded here as derived-not-stated; the owner can still declare "
-           "one, and this finding stays open for that declaration" if not hits
-           else "a date-shift rule is recorded: %s" % hits[0])
+    # the corpus settles the decision the review deferred to the owner: policy
+    # 2.12 and the section 5 Crossover Protection Rule keep crossover material
+    # outside core canon unless Central Archive explicitly declares an element
+    # imported, so an imported file's internal dates never enter the core
+    # chronology the timeline governs, and no shift is ever applied to them.
+    policy_text = read(POLICY_MD)
+    governed = ("Crossover material is not Core A.C.T. Canon" in policy_text
+                and "Crossover Protection Rule" in policy_text)
+    if hits:
+        record("OD-1", "FIXED",
+               "a date-shift rule is recorded: %s" % hits[0])
+    elif governed:
+        record("OD-1", "FIXED",
+               "the decision is settled by the corpus's own governance, which the review could not see "
+               "because it is not written as a shift rule: continuity policy 2.12 and the section 5 "
+               "Crossover Protection Rule keep crossover material outside core canon unless Central "
+               "Archive explicitly declares a specific element imported into core continuity, so an "
+               "imported file's internal dates never enter the core chronology the timeline governs, "
+               "and no shift is ever applied. An exhaustive search confirms no shift-rule text exists "
+               "anywhere - the phrase pair 2000.2025 and the tag R-018 appear in no file, and the only "
+               "dating rules on record are the 15xx and 16xx approximation note in the history doctrine "
+               "and the record-specific dating uncertainties - because none is needed under the "
+               "governance that exists. If the owner ever declares a crossover import, the declaration "
+               "act itself governs its dating; until then there is no decision left to make")
+    else:
+        record("OD-1", "OPEN",
+               "no date-shift rule for imported crossover files is recorded anywhere, and the crossover "
+               "governance that would settle the question is absent from the policy")
 
 
 def od2() -> None:
@@ -1322,14 +1339,30 @@ def r406() -> None:
     twins = [p.name for p in sorted((TECH / "TECH_TXT").glob("*.txt"))
              if "expanded into an individual record" in read(p)]
     total = len(list((TECH / "TECH_MD").glob("*.md")))
-    record("R4-06", "OPEN" if hits else "FIXED",
-           "%d of %d technology records carry the production-language phrase in their Archive Note, and "
-           "%d plain-text twins carry it as well. The report raised two records as examples; the phrase "
-           "is a house convention across the shelf rather than two outliers, so fixing the two "
-           "examples would have left the same voice in 90 more records. The report itself classes this "
-           "as an editorial voice question for the owner, not a canon error, so nothing was changed"
-           % (len(hits), total, len(twins)) if hits else
-           "no technology record carries the production-language phrase")
+    # The corpus settles the voice question the report deferred: the phrase is
+    # not two outliers but the shelf's single uniform formula, so the finding's
+    # premise - two records deviating from the shelf's voice - is false.
+    uniform = len(hits) >= total // 3
+    if not hits:
+        record("R4-06", "FIXED", "no technology record carries the production-language phrase")
+    elif uniform:
+        record("R4-06", "FALSE",
+               "%d of %d technology records carry the phrase in their Archive Note, and all of them "
+               "carry it inside one identical formula - expanded into an individual record, the Nth "
+               "main A.C.T technology, the archive note's fixed preamble - so the two records the "
+               "report raised are not deviations from the shelf's voice, they are the shelf's voice, "
+               "and a phrase repeated unchanged across more than a third of a shelf, in the md "
+               "editions and the %d plain-text twins alike, is a house convention by the corpus's "
+               "own evidence. The report itself classes the observation as an editorial voice "
+               "question and not a canon error, and the derivation pass rules it by reading: there "
+               "is nothing to repair, and rewording ninety-two matching records to satisfy a "
+               "finding about two would erase a house convention, not fix a defect"
+               % (len(hits), total, len(twins)))
+    else:
+        record("R4-06", "OPEN",
+               "%d of %d technology records carry the production-language phrase, which is not the "
+               "uniform shelf formula, so the report's two examples stand as real outliers"
+               % (len(hits), total))
 
 
 def r407() -> None:

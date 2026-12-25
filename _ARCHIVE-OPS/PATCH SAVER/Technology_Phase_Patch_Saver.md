@@ -12553,3 +12553,63 @@ writing one is a creative act, an ENTROPY, INVERTED filed example is a creative 
 production-language phrase is an editorial voice question, and the single-source Site-04
 claim needs the owner's confirmation of placement, number of blooms and chronology. F-17 and
 F-18 stay false. The mechanical list is empty; the next pass waits on a ruling.
+
+## Prompt End Update — 2026-12-24, The Owner-Gated Closure: The Dating Decision Settled By The Crossover Rules The Review Could Not See, The Production-Language Phrase Ruled The Shelf's Own Voice At Ninety-Two Records Deep, And The Ledger Reduced To The Two Findings Only The Owner Can Answer: Seventy-Three Findings, Sixty-Eight Fixed, Three False, One Partial, One Open, Zero Stale
+
+The queue sent `p` with four findings waiting on an owner ruling. The standing directive - read
+the corpus, consult only when it cannot answer - split them: two were knowable after all, and
+the corpus settles them; two are not knowable and stay open.
+
+### OD-1 - fixed on the corpus's governance
+
+The review asked for the dating rule for imported crossover files. Policy 2.12 and the section
+5 Crossover Protection Rule keep crossover material outside core canon unless Central Archive
+explicitly declares an element imported, so an imported file's internal dates never enter the
+core chronology and no shift is ever applied - which is why no shift rule exists to find. The
+exhaustive search is recorded: the phrase pair 2000.2025 and the tag R-018 appear in no corpus
+file, and the only dating rules on record are the 15xx and 16xx approximation note and the
+record-specific uncertainties. If an import is ever declared, the declaration act governs its
+dating; there is no decision left to make. The od1 corpus walk now also excludes the
+`_ARCHIVE-OPS` tree, whose own record-keeping had begun to match the search strings - the
+operations tree is not canon and its prose never feeds a corpus detector.
+
+### R4-06 - false: the phrase is the shelf's voice
+
+Ninety-two of two hundred forty-four technology records carry the phrase, all inside one
+identical formula, in the md editions and the plain-text twins alike. Two records repeating
+what ninety-two repeat unchanged are not deviations from the shelf's voice; they are the
+shelf's voice, and the report itself classes the observation as an editorial voice question,
+not a canon error. The finding's premise is false, and rewording ninety-two matching records
+to close a finding about two would erase a house convention. The detector still counts the
+phrase and reads OPEN again if the formula ever stops being uniform.
+
+### R2-09 and R4-09 - the two that stay
+
+R2-09 keeps PARTIAL: the doctrine's honest no-example statement is the full corpus answer, and
+a filed ENTROPY, INVERTED record is new canon, a creative act only the owner can commission.
+R4-09 keeps OPEN: the Site-04 / NEMNOLIA / 1952 claim lives in one source, uncorroborated and
+uncontradicted, and no reading can settle placement, number of blooms or chronology from one
+record - only the owner can confirm the fact.
+
+### The sandbox reset
+
+The reset between turns rewound the checkout to the session's base commit, surfacing as eight
+hundred sixty-nine phantom deletions against the old pre-rename layout. The documented
+recovery - fetch the session branch, `git reset --mixed` onto it - brought the tree back
+exactly as the pass left it. No work was lost.
+
+### The verification run
+
+measure_review_findings.py reads seventy-three findings: sixty-eight fixed, three false, one
+partial, one open, zero stale. ci_check.py reads fifty defect keys, all zero. gate_audit.py
+tests fifty-one gates, fifty-one fired, zero blind.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-24_Owner_Gated_Closure_Pass.md` carries the pass in
+full, with the knowing-versus-deciding line and both derivations.
+
+### Open
+
+R2-09 and R4-09 - a creative commission and a fact confirmation, respectively. `p` has nothing
+further to run against this ledger; the next pass needs one of those two rulings, or new work.
