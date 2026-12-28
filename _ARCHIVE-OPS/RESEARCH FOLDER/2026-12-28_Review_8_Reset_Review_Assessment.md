@@ -60,3 +60,15 @@ seventy-six fixed, three false, zero open, zero partial, zero stale.
 gates, fifty-three fired, zero blind. `measure_review_00.py` reads four findings, four
 fixed. `git diff --check` is clean. This pass's push is the one the reset reviewer could
 not make from its sandbox.
+
+## The fourth reset, and a new recovery variant
+
+The sandbox reset struck during this pass's commit: HEAD itself was rewound to the session
+base, so the first commit recorded a nineteen-hundred-file phantom cascade against the old
+layout and the push was rejected as non-fast-forward. The mess commit's tree was exactly
+the intended state (the true tip plus this pass's changes), so the recovery was a fetch
+followed by `git reset --soft` onto the fetched tip - HEAD moved, index and worktree
+untouched - which reduced the staged diff to the ten files this pass actually changed.
+Recommitted as `feb7944` and pushed fast-forward. The recorded lesson now has three
+variants: `--mixed` for an index-only rewind, `--hard` for a re-materialized tree, and
+`--soft` for a rewound HEAD whose tree is already correct.

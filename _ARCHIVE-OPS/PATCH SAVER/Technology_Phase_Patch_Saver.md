@@ -12819,3 +12819,9 @@ disposition in full, with the verification of every claim before repair.
 
 Nothing on any ledger. The next pass needs new work, a new review, or an owner-commissioned
 piece of canon.
+
+### The fourth reset, recorded
+
+The reset struck during this pass's commit and rewound HEAD itself; the first commit
+cascaded, the push was rejected, and the recovery was the new soft variant - fetch, reset
+--soft onto the tip, recommit. Nothing was lost; the committed pass stands as feb7944.
