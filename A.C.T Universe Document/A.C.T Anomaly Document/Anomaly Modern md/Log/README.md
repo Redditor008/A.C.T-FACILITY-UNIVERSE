@@ -2,9 +2,12 @@
 
 Markdown editions of Anomaly Log Category dossiers support the anomaly files in
 Anomaly Modern txt. A log here is a supplementary dossier attached to an existing
-anomaly; it never replaces that anomaly's primary file. The folder is divided by the
-twelve categories the doctrine defines, so a reader looking for testing records,
-sensor records or recovered journals goes straight to the one shelf that holds them.
+anomaly; it never replaces that anomaly's primary file. The doctrine defines twelve
+categories, and this folder carries a shelf for every category a Modern record uses -
+eleven of the twelve. Category 9, Transformation and Utilization, has no Modern records:
+its three records belong to Legacy anomalies, and its shelf exists only in the Anomaly
+Legacy 01 log shelf. A reader looking for testing records, sensor records or recovered
+journals goes straight to the one shelf that holds them.
 
 ## Category shelves
 
@@ -20,7 +23,7 @@ sensor records or recovered journals goes straight to the one shelf that holds t
 - [Category 11 — Audio Video Sensor](11-Audio-Video-Sensor/) — 3 records
 - [Category 12 — Personal and Recovered Journal](12-Personal-and-Recovered-Journal/) — 3 records
 
-55 source log records across 11 shelves; 54 have Markdown editions.
+55 source log records across 11 shelves; all 55 have Markdown editions.
 
 ## Category doctrine
 

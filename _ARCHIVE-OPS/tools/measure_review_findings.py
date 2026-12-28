@@ -2404,6 +2404,125 @@ def r703() -> None:
            "every list in the corpus holds the items it held in the compiled source volume")
 
 
+# ---------------------------------------------------------------- Review 8
+#
+# The reset review, uploaded as ACT_Reset_Review_d836ad1.md, pinned to commit
+# d836ad1. Its reviewer's local fix commit never reached the remote, so this
+# instrument measures the review's findings against the tree the fixes were
+# re-applied to here, and the review's own verified counts are the evidence.
+
+RESET_TECH_MD = TECH / "TECH_MD" / ("TECH-GOI-014-3-Anti-Global-Anomaly-Modified-"
+                                    "Surveillance-Tracking-and-Transport-Interception-Set.md")
+RESET_TECH_TXT = TECH / "TECH_TXT" / ("TECH-GOI-014-3-Anti-Global-Anomaly-Modified-"
+                                      "Surveillance-Tracking-and-Transport-Interception-Set.txt")
+
+
+def r801() -> None:
+    """Doubled function word in TECH-GOI-014-3."""
+    bad = sum("as well as as" in read(p) for p in (RESET_TECH_MD, RESET_TECH_TXT))
+    record("R8-01", "FIXED" if not bad else "OPEN",
+           "the doubled function word the reset review confirmed is gone from both editions of "
+           "TECH-GOI-014-3: the sentence reads the rule as an argument as well as hardware, in the "
+           "Markdown edition and in the plain-text twin regenerated through the house converter at "
+           "widest 118 and zero markup lines" if not bad
+           else "%d edition(s) of TECH-GOI-014-3 still read the doubled word" % bad)
+
+
+def r802() -> None:
+    """The root README still called the LEGACY records txt-only."""
+    t = read(ROOT / "README.md")
+    stale = ".txt`-only" in t or "intentionally `.txt`-only" in t
+    good = "exist in both editions" in t
+    record("R8-02", "FIXED" if (not stale and good) else "OPEN",
+           "the root README's documented-exceptions paragraph now says the two LEGACY records exist "
+           "in both editions - Markdown in the doctrine md tree, plain text in the doctrine txt "
+           "tree - which is what commit cc4d771 made true when it authored the Markdown editions; "
+           "the stale claim that they were intentionally txt-only is gone" if (not stale and good)
+           else "the root README still describes the LEGACY records as txt-only, or does not yet "
+           "state that both editions exist")
+
+
+def _readme_count_finding(fid, readme, count_line_re, more_re, actual_files, label):
+    t = read(readme)
+    m_n = re.search(count_line_re, t)
+    m_more = re.search(more_re, t)
+    actual = len(actual_files)
+    listed = len(re.findall(r"(?m)^- \[", t.split("## Files", 1)[1])) if "## Files" in t else 0
+    ok = (m_n and m_more and int(m_n.group(1)) == actual
+          and int(m_more.group(1)) == actual - listed)
+    record(fid, "FIXED" if ok else "OPEN",
+           "%s now states figures the script can reproduce: %d records, %d listed, and %d more, "
+           "against %d files on disk. The stale figures the reset review found predated the LEGACY "
+           "Markdown editions and the reference archive edition"
+           % (label, int(m_n.group(1)) if m_n else -1, listed,
+              int(m_more.group(1)) if m_more else -1, actual)
+           if ok else
+           "%s states %s records and %s more against %d files on disk and %d listed"
+           % (label, m_n.group(1) if m_n else "?", m_more.group(1) if m_more else "?",
+              actual, listed))
+
+
+def r803() -> None:
+    """Stale record count in the md doctrine folder README."""
+    _readme_count_finding(
+        "R8-03", MDDOC / "README.md",
+        re.compile(r"This folder holds (\d+) records"),
+        re.compile(r"…and (\d+) more"),
+        [p for p in MDDOC.glob("*.md") if p.name != "README.md"],
+        "the md doctrine folder README")
+
+
+def r804() -> None:
+    """Stale record count in the txt doctrine folder README."""
+    _readme_count_finding(
+        "R8-04", TXDOC / "README.md",
+        re.compile(r"Open any of the (\d+) records below"),
+        re.compile(r"…and (\d+) more"),
+        [p for p in TXDOC.glob("*.txt")],
+        "the txt doctrine folder README")
+
+
+def r805() -> None:
+    """Stale Markdown-edition count in the Modern Log README."""
+    readme = ANOM / "Anomaly Modern md" / "Log" / "README.md"
+    t = read(readme)
+    actual = sum(1 for p in (ANOM / "Anomaly Modern md" / "Log").rglob("*.md")
+                 if p.name != "README.md")
+    stale = "54 have Markdown editions" in t
+    good = "all 55 have Markdown editions" in t and actual == 55
+    record("R8-05", "FIXED" if (good and not stale) else "OPEN",
+           "the Modern Log README now says all 55 source log records have Markdown editions, and "
+           "the shelf counts verify it: 4+4+11+4+5+4+2+11+4+3+3 = 55 across the eleven shelves, "
+           "which is also what the corpus pairing gate proves. The stale 54 predated the last "
+           "dossier's Markdown edition" if (good and not stale)
+           else "the Modern Log README's Markdown-edition figure disagrees with the %d dossiers "
+           "on disk" % actual)
+
+
+def r806() -> None:
+    """Modern Log shelves omit Category 9 - settled as correct-by-absence."""
+    readme = ANOM / "Anomaly Modern md" / "Log" / "README.md"
+    t = read(readme)
+    doctrine = read(MDDOC / "ACT_Anomaly_Log_Categories_In_World_Explanation.md")
+    defines_ix = bool(re.search(r"^## CATEGORY IX — ", doctrine, re.M))
+    modern_ix = sum(1 for p in (ANOM / "Anomaly Modern md" / "Log").rglob("*.md")
+                    if re.search(r"(?m)^DOCUMENT CATEGORY:\s*IX\b", read(p)))
+    stated = ("Category 9" in t and "no Modern records" in t
+              and "Legacy" in t.split("Category 9", 1)[1][:400])
+    record("R8-06", "FIXED" if (stated and modern_ix == 0 and defines_ix) else "OPEN",
+           "the reset review's open question is settled by the records: the doctrine defines twelve "
+           "log categories including Category 9, Transformation and Utilization, and no Modern log "
+           "dossier claims it - the three Category 9 records belong to Legacy anomalies, so the "
+           "eleven-shelf Modern layout is correct by absence. The Modern Log README now says so: it "
+           "carries a shelf for every category a Modern record uses, names Category 9 and where its "
+           "records actually live, and the honest wording replaces the twelve-categories sentence "
+           "that implied a shelf which cannot exist"
+           if (stated and modern_ix == 0 and defines_ix) else
+           "the Modern Log README does not yet state the Category 9 situation, or the record set "
+           "changed: defines_ix=%s modern_ix_records=%d stated=%s"
+           % (defines_ix, modern_ix, stated))
+
+
 def main() -> int:
     order = [
         ("F-01", f01), ("F-02", f02), ("F-03", f03), ("F-04", f04), ("F-05", f05),
@@ -2427,6 +2546,8 @@ def main() -> int:
         ("R5-05", r505),
         ("R6-01", r601), ("R6-02", r602),
         ("R7-01", r701), ("R7-02", r702), ("R7-03", r703),
+        ("R8-01", r801), ("R8-02", r802), ("R8-03", r803),
+        ("R8-04", r804), ("R8-05", r805), ("R8-06", r806),
     ]
     for ref, fn in order:
         try:

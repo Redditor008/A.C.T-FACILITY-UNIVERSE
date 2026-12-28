@@ -1,6 +1,6 @@
 # A.C.T .txt Document
 
-Open any of the 31 records below; none of them assumes you read another first. The plain-text half of the doctrine
+Open any of the 32 records below; none of them assumes you read another first. The plain-text half of the doctrine
 set, kept in lockstep with the markdown.
 
 ## Inside
@@ -18,4 +18,4 @@ set, kept in lockstep with the markdown.
 - [ACT_Anomaly_Standard_Format.txt](ACT_Anomaly_Standard_Format.txt)
 - [ACT_Anomaly_Standard_Format_Archive.txt](ACT_Anomaly_Standard_Format_Archive.txt)
 - [ACT_Complete_Designation_and_Class_Reference.txt](ACT_Complete_Designation_and_Class_Reference.txt)
-- …and 23 more
+- …and 24 more

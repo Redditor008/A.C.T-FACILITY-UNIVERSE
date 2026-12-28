@@ -204,9 +204,9 @@ otherwise lossless. Pairs are `A.C.T .md Document/` ↔ `A.C.T .txt Document/`,
 `Anomaly Legacy 01 md/` ↔ `Anomaly Legacy 01 txt/`. Every floor and site dossier has both.
 
 **Edits must be mirrored to both twins.** Documented exceptions: the BOOK is Markdown-only,
-and `A.C.T .txt Document/` holds two intentionally `.txt`-only legacy records —
-`The-Infant-State-Scientific-Frustration-Log-LEGACY.txt` and
-`The-Unfiled-Registry-The-Black-Ledger-of-the-Five-LEGACY.txt`. `GOI_TXT/` copies are
+and the two LEGACY records exist in both editions - Markdown in `A.C.T .md Document/` and
+plain text in `A.C.T .txt Document/` - `The-Infant-State-Scientific-Frustration-Log-LEGACY`
+and `The-Unfiled-Registry-The-Black-Ledger-of-the-Five-LEGACY`. `GOI_TXT/` copies are
 deliberately ASCII-styled reading copies.
 
 ### Development rules

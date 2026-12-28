@@ -34,7 +34,7 @@ not constrained by procedure.
 Its most effective use is misdirection. In one restricted false target review, a cell
 circulated information indicating an imminent attack on a low-threat object in order to draw
 response resources away from a separate transport route. The set therefore has to be
-read as an argument as well as as hardware.
+read as an argument as well as hardware.
 
 Controlled label: **A-GA ADVERTISED-TARGET DECEPTION LIMIT**.
 

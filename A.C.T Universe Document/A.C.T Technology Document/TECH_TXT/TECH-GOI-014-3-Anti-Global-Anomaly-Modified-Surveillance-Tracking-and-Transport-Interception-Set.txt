@@ -1,4 +1,5 @@
 A.C.T FACILITY ARCHIVE FILE — ANTI-GLOBAL ANOMALY MODIFIED SURVEILLANCE, TRACKING, AND TRANSPORT INTERCEPTION SET
+
 TECHNOLOGY RECORD - ANTI-GLOBAL ANOMALY MODIFIED SURVEILLANCE, TRACKING, AND TRANSPORT INTERCEPTION SET
 
 +----------------------------+---------------------------------------------------------------------------------------+
@@ -36,6 +37,7 @@ TECHNOLOGY RECORD - ANTI-GLOBAL ANOMALY MODIFIED SURVEILLANCE, TRACKING, AND TRA
 +----------------------------+---------------------------------------------------------------------------------------+
 
 Archive Note
+
 The Watch Set is the observation and interdiction hardware Target Cells use to locate
 anomaly-linked sites, personnel, transfers, and exposed evidence, and that Action Cells use to stop
 a transfer in motion. The dossier's engineering capability assessment explicitly lists modified surveillance and
@@ -49,14 +51,13 @@ not constrained by procedure.
 Its most effective use is misdirection. In one restricted false target review, a cell
 circulated information indicating an imminent attack on a low-threat object in order to draw
 response resources away from a separate transport route. The set therefore has to be
-read as an argument as well as as hardware.
+read as an argument as well as hardware.
 
 Controlled label: A-GA ADVERTISED-TARGET DECEPTION LIMIT.
 
 Core handling rule:
 
 AN ADVERTISED TARGET IS A CLAIM, NOT A LOCATION. VERIFY BEFORE CONCENTRATING ANYTHING.
-
 
 FUNCTION SUMMARY
 
@@ -73,7 +74,6 @@ which means most of it is guarded as ordinary infrastructure, and the set is
 designed to exploit exactly that mismatch between what a target is and what it
 is protected as.
 
-
 ORIGIN AND CUSTODY
 
 Material is recovered from target cells and interdicted routes, with observation positions frequently abandoned
@@ -86,7 +86,6 @@ in parallel rather than resolved, because resolving them early usually means bel
 Recovered tracking hardware is examined for continuing transmission before it is brought inside any
 Facility perimeter. A tracker that is still transmitting has not been recovered; it has
 been relocated.
-
 
 PHYSICAL OR SYSTEM DESCRIPTION
 
@@ -107,7 +106,6 @@ The target package is the component with the longest shelf life. Optics fail and
 trackers are found, but a schedule written down in one season is still read
 in the next, which is why route alteration rather than increased escort is the
 standing response to exposure.
-
 
 TECHNICAL SPECIFICATION
 
@@ -143,7 +141,6 @@ Confirmed deceptions cannot be counted reliably, and that is the difficulty. A d
 worked produced no incident, and a deception that failed looks like a mistake, so
 the only countable category is the one that matters least.
 
-
 INTERFACE AND OPERATING ENVELOPE
 
 Assessment Controls
@@ -171,7 +168,6 @@ Assessment Limits And Weaknesses
 
 Set counts, package counts, and deception counts are NOT MEASURED.
 
-
 OPERATING PROCEDURE
 
 Numbered Operating Sequence
@@ -193,7 +189,6 @@ succeeds if response resources actually move off the advertised object, so the s
 is that redirection adds effort rather than transferring it, even when that is expensive
 and even when the advertised object is a low-threat one.
 
-
 SERVICING AND CALIBRATION
 
 +----------------------------+---------------------------------------------------------------------------------------+
@@ -214,7 +209,6 @@ The annual reassessment exists because the targeting logic is not threat-based. 
 threat level leaves exactly the targets the network prefers, and the mismatch is only
 visible when the distribution is reviewed as a whole.
 
-
 FAULT ISOLATION
 
 +----------------------------+-------------------------------------------+-------------------------------------------+
@@ -231,7 +225,6 @@ FAULT ISOLATION
 | Decoy movement             | cell misled                               | verify before redirect                    |
 +----------------------------+-------------------------------------------+-------------------------------------------+
 
-
 KNOWN LIMITS
 
 The set cannot be detected in use. Observation positions are abandoned before recovery and
@@ -241,7 +234,6 @@ afterwards rather than the watching beforehand.
 It also cannot be fully discounted. Recovered material may carry deliberately misleading references intended
 to draw A.C.T resources away from the actual target, so treating a recovered package
 as false is as much an assumption as treating it as true.
-
 
 FAILURE HISTORY
 
@@ -265,14 +257,12 @@ How often cells obtain anomaly intelligence from theft rather than observation, 
 or accidental leak is unresolved. The distinction determines whether the correct response is route
 discipline or archive discipline, and the two responses do not substitute for each other.
 
-
 DIVISION USE
 
 Intelligence Division assesses deception and reconstructs target packages. Security Division
 alters routes and schedules and runs perimeter entry control. Containment maintains
 protection of advertised objects. Recovery reports exposed transport legs. Civil Covert
 handles any exposure that reaches a civilian record. Archive holds the package record.
-
 
 CROSS-REFERENCES
 
@@ -288,7 +278,6 @@ Neither the Master Catalog nor the Visual Reference Guide carries this set. The 
 numbers assets A.C.T issues; this hardware is recovered and never reissued. The Visual Reference Guide
 describes identifiable equipment, and the point of adapted commercial optics is that they remain unremarkable.
 
-
 OPEN QUESTIONS
 
 - How often do cells obtain intelligence from theft rather than observation?
@@ -298,12 +287,11 @@ OPEN QUESTIONS
 - Does recovering material intended to be recovered help the network?
 - Which low-threat targets are load-bearing for larger arrangements nobody has mapped?
 
-
 FILE METADATA
 
 - Created: 2017-02-14
 - Author Desk: Intelligence Division / Security Division / Central Archive
 - Review Status: Active restricted hostile GOI technology record; observation positions and route identities
-censored
+  censored
 - Next Review: After any confirmed deception, any route compromise, or any recovered tracker found
-transmitting
+  transmitting

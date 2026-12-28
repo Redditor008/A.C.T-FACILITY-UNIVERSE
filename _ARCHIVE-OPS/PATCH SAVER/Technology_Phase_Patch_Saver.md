@@ -12769,3 +12769,53 @@ reset, verify HEAD against the remote before touching files.
 Review 00 reads four findings, four fixed. The original ledger stands at seventy fixed,
 three false. ci_check enforces 52 keys, all zero; gate_audit tests 53, fires 53, zero
 blind. Nothing open anywhere on either ledger.
+
+## Prompt End Update — 2026-12-28, Review 8, The Reset Review Discharged: Another Reviewer's Unpushed Fix Commit Reproduced Finding By Finding, The Doubled Word And Four Stale README Figures Repaired And Measured, And The Category 9 Question Settled By The Records: Seventy-Nine Findings, Seventy-Six Fixed, Three False, Nothing Open
+
+The owner uploaded a new review - a reset pass by another reviewer, pinned to d836ad1,
+whose local fix commit never reached the remote. The review is filed verbatim in the
+RESEARCH FOLDER beside the other review sources, every claim was verified against this
+tree before anything was touched, and each fix was reproduced here and measured.
+
+### The five reproduced fixes
+
+R8-01: the doubled function word in TECH-GOI-014-3 is gone from both editions, the txt
+twin regenerated through the house converter. R8-02: the root README now says the two
+LEGACY records exist in both editions, which cc4d771 made true. R8-03 and R8-04: the md
+and txt doctrine folder READMEs state thirty-two records, eight listed, twenty-four more -
+figures the script reproduces against disk. R8-05: the Modern Log README says all 55
+source log records have Markdown editions, and the shelf arithmetic (4+4+11+4+5+4+2+11+4+3+3)
+checks exactly.
+
+### The open question settled by the records
+
+R8-06: Modern shelves omit Category 9 because no Modern record claims it - the doctrine
+defines twelve categories including Transformation and Utilization, and the three Category
+9 records belong to Legacy anomalies. The eleven-shelf Modern layout is correct by
+absence, and the Modern Log README now says so instead of implying a shelf that cannot
+exist. No owner ruling was needed; the records answer it.
+
+### The review's stale observations, dispositioned
+
+R2-09, R4-09 and OD-2 were listed open, but the owner rulings were executed in d698aa7,
+which the review's own baseline contains; the findings instrument reads them FIXED under
+the recorded rulings. The commit-date observation is metadata only, as the review said.
+The flagged target link is a code sample inside a diff; no action, as the review ruled.
+
+### The verification run
+
+measure_review_findings.py reads seventy-nine findings: seventy-six fixed, three false,
+zero open, zero partial, zero stale. ci_check.py reads fifty-two defect keys, all zero.
+gate_audit.py tests fifty-three gates, fifty-three fired, zero blind. measure_review_00.py
+reads four findings, four fixed. git diff --check is clean. This pass's push is the one
+the reset reviewer's sandbox could not make.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-28_Review_8_Reset_Review_Assessment.md` carries the
+disposition in full, with the verification of every claim before repair.
+
+### Open
+
+Nothing on any ledger. The next pass needs new work, a new review, or an owner-commissioned
+piece of canon.
