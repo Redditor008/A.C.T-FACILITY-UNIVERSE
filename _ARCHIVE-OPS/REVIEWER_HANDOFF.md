@@ -2,20 +2,29 @@
 
 This file exists so that any reviewer — the owner's other AI reviewer, a future agent, or
 the owner — can read what was done, in order, without reconstructing it from git history.
-The owner's standing instruction, given with the upload of `ACT_Review_13c426c.md`: **every
-fix, every update and every push gets an entry here.** One entry per action, newest last,
-with the commit it landed in. The Patch Saver remains the long-form pass ledger; this file
-is the short, factual, reviewer-facing action log.
+The owner's standing instructions:
+
+- Given 2026-12-28 with [`ACT_Review_13c426c.md`](RESEARCH%20FOLDER/ACT_Review_13c426c.md):
+  **every fix, every update and every push gets an entry here.** One entry per action,
+  newest last, with its commit. A pass is not complete until its entries are written and
+  pushed — the Always Push rule applies to this log as to every other.
+- Given 2026-12-29: **every file mentioned in this log is an embed link** in the
+  `[mention](path)` style, pointing at the file as it sits in the repository, so a reviewer
+  can click the mention and read the file. Folder mentions link to the folder.
 
 ## How to read this file
 
 - Each entry: date, what was done, where, and the commit. Nothing here is interpretation —
-  the finding instruments in `_ARCHIVE-OPS/tools/` are the evidence, and every claim in an
-  entry can be re-measured by running them.
-- The two finding ledgers: `measure_review_findings.py` (the owner-uploaded reviews) and
-  `measure_review_00.py` (the archive's own audit). Run either with `python3` from the repo
-  root.
-- The uploaded review documents live verbatim in `_ARCHIVE-OPS/RESEARCH FOLDER/`.
+  the finding instruments [`measure_review_findings.py`](tools/measure_review_findings.py)
+  and [`measure_review_00.py`](tools/measure_review_00.py) are the evidence,
+  and every claim in an entry can be re-measured by running them from the repository root.
+- The long-form pass ledger is [`Technology_Phase_Patch_Saver.md`](PATCH%20SAVER/Technology_Phase_Patch_Saver.md);
+  dated assessments live in [`RESEARCH FOLDER/`](RESEARCH%20FOLDER).
+- The uploaded review documents are kept verbatim:
+  [`ACT_Review_13c426c.md`](RESEARCH%20FOLDER/ACT_Review_13c426c.md),
+  [`ACT_Reset_Review_d836ad1.md`](RESEARCH%20FOLDER/ACT_Reset_Review_d836ad1.md),
+  [`ACT_Site_Floor_Review_1895c3b.md`](RESEARCH%20FOLDER/ACT_Site_Floor_Review_1895c3b.md),
+  [`ACT_Fresh_Review_42a8054.md`](RESEARCH%20FOLDER/ACT_Fresh_Review_42a8054.md).
 
 ## State at the time this log was created
 
@@ -26,70 +35,91 @@ is the short, factual, reviewer-facing action log.
 
 ---
 
-## 2026-12-29 — Review 9 pass (the tip review, ACT_Review_13c426c.md)
+## 2026-12-29 — Review 9 pass (the tip review, [ACT_Review_13c426c.md](RESEARCH%20FOLDER/ACT_Review_13c426c.md))
 
-**Fix — R9-01 (F1), 547 dead absolute links.** `A.C.T Technology Document/TECH_MD/README.md`
-(484 links) and `A.C.T GOI Document/GOI_MD/README.md` (63) linked `blob/main/` — a ref
-whose layout no longer exists anywhere. All 547 converted to relative links computed from
-each README's folder; all resolve. Commit: this pass's commit.
+**Fix — R9-01 (F1), 547 dead absolute links.** [`A.C.T Technology Document/TECH_MD/README.md`](../A.C.T%20Universe%20Document/A.C.T%20Technology%20Document/TECH_MD/README.md)
+(484 links) and [`A.C.T GOI Document/GOI_MD/README.md`](../A.C.T%20Universe%20Document/A.C.T%20GOI%20Document/GOI_MD/README.md)
+(63) linked `blob/main/` — a ref whose layout no longer exists anywhere. All 547 converted
+to relative links computed from each README's folder; all resolve. Commit: this entry's
+commit.
 
-**Update — new CI keys.** `corpus_numbers.py` gains `README_ABSOLUTE_LINKS_DEAD` (absolute
-blob links in READMEs must name paths that exist; branch-aware parse) and
-`CORPUS_MD_DEAD_LINKS` (every non-ops Markdown edition resolves its relative links; its
-blob links must exist). `ci_check.py` now enforces 54 keys; `gate_audit.py` gained two
-mutation tests (now 55 tests, all fired, 0 blind). Both gates proven able to fire.
+**Update — new CI keys.** [`corpus_numbers.py`](tools/corpus_numbers.py) gains
+`README_ABSOLUTE_LINKS_DEAD` (absolute blob links in READMEs must name paths that exist;
+branch-aware parse) and `CORPUS_MD_DEAD_LINKS` (every non-ops Markdown edition resolves its
+relative links; its blob links must exist). [`ci_check.py`](tools/ci_check.py)
+now enforces 54 keys; [`gate_audit.py`](tools/gate_audit.py) gained two
+mutation tests (now 55 tests, all fired, 0 blind). Both gates proven able to fire. Same
+commit.
 
-**Fix — R9-02 (F2), two dead links.** `ACT_Anomaly_Log_Categories_In_World_Explanation.md`
+**Fix — R9-02 (F2), two dead links.** [`ACT_Anomaly_Log_Categories_In_World_Explanation.md`](../A.C.T%20Universe%20Document/A.C.T%20.md%20Document/ACT_Anomaly_Log_Categories_In_World_Explanation.md)
 linked its two Legacy dossier examples to `Anomaly Legacy 01 txt/Log/` with `.md`
 extensions — dead since Review 00 re-filed the collection. Both now relative, pointing at
 `Anomaly Legacy 01 md/Log/`, both resolve. Same commit.
 
-**Fix — R9-04 (F4), landing-page wording.** `A.C.T Anomaly Document/README.md` described
-`Anomaly Legacy 01 md/` as "a small number of legacy-era files"; now "Markdown editions of
-the legacy-era records and their Log". Same commit.
+**Fix — R9-04 (F4), landing-page wording.** [`A.C.T Anomaly Document/README.md`](../A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/README.md)
+described `Anomaly Legacy 01 md/` as "a small number of legacy-era files"; now "Markdown
+editions of the legacy-era records and their Log". Same commit.
 
-**Fix — R9-05 (F5), root README counts.** Tree line `(29 doctrine records)` → 32; family
-table "29 doctrine records" → 32; txt row "Plain-text twins of all 29, plus 2 legacy-only
-records" → "Plain-text twins of all 32, every record paired". Both doctrine trees hold 32
-paired records. Same commit.
+**Fix — R9-05 (F5), root README counts.** The root [`README.md`](../README.md) tree line
+`(29 doctrine records)` → 32; family table "29 doctrine records" → 32; txt row "Plain-text
+twins of all 29, plus 2 legacy-only records" → "Plain-text twins of all 32, every record
+paired". Both doctrine trees hold 32 paired records. Same commit.
 
-**Fix — R9-06 (F6), canonical label.** `A.C.T Anomaly Document/README.md` called the TXT
-shelf "canonical" in two places. Derived from the corpus (root README's mirror rule; the
-converter generates txt from md; the txt tree's own README calls itself the plain-text
-half) and replaced with the twin-pair wording: equal editions, edits mirrored to both. If
-the owner rules one edition the reference text, this wording changes. Same commit.
+**Fix — R9-06 (F6), canonical label.** [`A.C.T Anomaly Document/README.md`](../A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/README.md)
+called the TXT shelf "canonical" in two places. Derived from the corpus (the root
+[`README.md`](../README.md) mirror rule; the converter direction in
+[`md_to_txt.py`](tools/md_to_txt.py); the txt tree's own "plain-text half"
+phrasing) and replaced with the twin-pair wording: equal editions, edits mirrored to both.
+If the owner rules one edition the reference text, this wording changes. Same commit.
 
 **Fix — R9-07 (F7), Haunting-Terror (the reviewer's unpushed `ddb9630` reproduced).**
-`Haunting-Terror-AFD-PL-384.md` + txt twin: `SITE TYPE: Relay Site …` → `SITE TYPE:
-Sub-Site / Seasonal phenomenon monitoring field` (the registry class of ACT-SUB-01-US-W);
-the perimeter audit + txt twin: `CONTAINMENT SITE: Site-Sub-01-US-W — Glass Orchard Relay`
-→ `ACT-SUB-01-US-W — Glass Orchard Relay` (the `Site-Sub-[REDACTED]` form is reserved for
-redacted names; this installation is not redacted). Twins regenerated through the house
-converter. Same commit.
+[`Haunting-Terror-AFD-PL-384.md`](../A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/Haunting-Terror-AFD-PL-384.md)
+and its [txt twin](../A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20txt/Haunting-Terror-AFD-PL-384.txt):
+`SITE TYPE: Relay Site …` → `SITE TYPE: Sub-Site / Seasonal phenomenon monitoring field`
+(the registry class of ACT-SUB-01-US-W). The [perimeter audit](../A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/Log/05-Exploration-and-Survey/Haunting-Terror-Perimeter-Audit-AFD-PL-384.md)
+and its [txt twin](../A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20txt/Log/05-Exploration-and-Survey/Haunting-Terror-Perimeter-Audit-AFD-PL-384.txt):
+`CONTAINMENT SITE: Site-Sub-01-US-W — Glass Orchard Relay` → `ACT-SUB-01-US-W — Glass
+Orchard Relay` (the `Site-Sub-[REDACTED]` form is reserved for redacted names; this
+installation is not redacted). Twins regenerated through the house converter
+[`md_to_txt.py`](tools/md_to_txt.py). Same commit.
 
-**Update — finding ledger.** `measure_review_findings.py` gains Review 9 (R9-01 through
-R9-09 space reserved; R9-01…R9-08 active). Ledger after this pass: **87 findings: 82
-FIXED, 3 FALSE, 2 OPEN (R9-03, R9-08), 0 PARTIAL, 0 STALE.**
+**Update — finding ledger.** [`measure_review_findings.py`](tools/measure_review_findings.py)
+gains Review 9 (R9-01 through R9-08). Ledger after this pass: **87 findings: 82 FIXED, 3
+FALSE, 2 OPEN (R9-03, R9-08), 0 PARTIAL, 0 STALE.** Same commit.
 
 **Update — this handoff log created** per the owner's instruction; the standing rule is
-recorded in `_ARCHIVE-OPS/README.md` beside the other owner shorthand. Same commit.
+recorded in [`_ARCHIVE-OPS/README.md`](README.md) beside the other owner
+shorthand. Same commit.
 
-**Push —** the pass is committed and pushed to `arena/01a0ab57-a-c-t-facility-universe`;
-the hash is the parent of this file's own commit plus this commit. Verify with
-`git rev-parse HEAD origin/arena/01a0ab57-a-c-t-facility-universe` — they must agree.
+**Push —** committed as `5a82269` and pushed to `arena/01a0ab57-a-c-t-facility-universe`.
+Verify with `git rev-parse HEAD origin/arena/01a0ab57-a-c-t-facility-universe` — they
+agree.
+
+## 2026-12-29 — Handoff embed-link rule (second entry, same day)
+
+**Rule recorded.** The owner instructed: always push (third reaffirmation, after
+2026-12-24 and 2026-12-28), and every file mentioned in this log becomes an embed link in
+the `[mention](path)` style, pointing at the file in the tree. This file was rewritten so
+every file mention above is clickable, the rule is recorded in
+[`_ARCHIVE-OPS/README.md`](README.md), and future entries follow the same
+style. No universe content changed in this entry. Commit: the commit carrying this entry —
+check it with
+`git log --oneline -- _ARCHIVE-OPS/REVIEWER_HANDOFF.md`. Pushed immediately per the Always
+Push rule.
 
 ## Open items carried to the owner (awaiting rulings; nothing changed for them)
 
-- **R9-03 / F3 — `UFD-NB-990`.** The MEW-Stars action-incident dossier names
-  `TARGET ANOMALY: UFD-NB-990 (5-meter, 3-Headed Crocodilian)`; no record exists. The
+- **R9-03 / F3 — `UFD-NB-990`.** The [MEW-Stars action-incident dossier](../A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/Log/04-Incident-and-Breach/Magical-Doll-MEW-Stars-Action-Incident-Dossier-AFD-SU-283.md)
+  names `TARGET ANOMALY: UFD-NB-990 (5-meter, 3-Headed Crocodilian)`; no record exists. The
   corpus holds a reading: Review 3 already held the UFD grammar correct — unfiled means no
   record yet. Owner chooses: write the record (new canon), retarget the log, or state in
   the log that the target is unfiled.
-- **R9-08 / F8 — three vocabulary/canon questions.** Aris Thorne (trapped since 1992 in
-  the White Grave dossier and Soul Pendant record vs returned to active duty 2001 in his
-  biography); site-type vocabulary outside the five registry classes (Primary Facility ×9,
-  Mobile manifestation ×3, In-Place ×2); Legacy free-text containment (22 of 51 CONTAINMENT
-  SITE lines, including In-Place / Siena Estate Annex (Italy), not a registered
-  installation).
+- **R9-08 / F8 — three vocabulary/canon questions.** Aris Thorne (trapped since 1992 in the
+  [White Grave dossier](../A.C.T%20Universe%20Document/A.C.T%20.md%20Document/Site%20Dossier/ACT-SITE-02-RU-N-White-Grave-Station.md)
+  and the [Soul Pendant record](../A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/Soul-Pendant-AFD-OB-412.md)
+  vs returned to active duty 2001 in his [biography](../A.C.T%20Universe%20Document/Personnel%20Records/Personnel-Biography-Senior-Researcher-Aris-Thorne.md));
+  site-type vocabulary outside the five registry classes (Primary Facility ×9, Mobile
+  manifestation ×3, In-Place ×2); Legacy free-text containment (22 of 51 CONTAINMENT SITE
+  lines, including In-Place / Siena Estate Annex (Italy), not a registered installation).
 - **Default branch.** `main` still holds the pre-rename layout. Whether to bring it up to
   date is the owner's decision.

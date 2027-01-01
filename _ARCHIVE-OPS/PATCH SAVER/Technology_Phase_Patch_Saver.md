@@ -12888,3 +12888,14 @@ reviewer.
 ### Open
 
 R9-03 and R9-08 await owner rulings. Nothing else on any ledger.
+
+## Prompt End Update — 2026-12-29, The Handoff Made Clickable: Every File Mention In The Reviewer Handoff Log Is Now An Embed Link, Thirty-Five Of Them, All Resolving File-Relative So They Open On GitHub, And Always Push Is Reaffirmed A Third Time
+
+The owner instructed: always push (third reaffirmation), and every file mentioned in the
+handoff log becomes an embed link in the `[mention](path)` style, pointing at the file so
+the other reviewer can click through. The handoff log was rewritten with thirty-five embed
+links - on every instrument, review document, edited record and dossier it mentions - and
+the paths are written relative to the handoff file itself, because GitHub resolves Markdown
+links relative to the file, not the repository root; the first draft's root-relative links
+were caught by the link sweep and converted before commit. The style rule is recorded in
+the operations README beside the standing instructions. No universe content changed.
