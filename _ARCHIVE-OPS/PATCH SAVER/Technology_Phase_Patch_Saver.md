@@ -12911,3 +12911,13 @@ log's commit mentions are now immutable GitHub commit links, each entry linking 
 predecessor. ARENA_BRANCH_LINKS is the fifty-fifth CI key, zero enforced, with the gate
 audit proving it fires on the ref even when the target exists - 56 tests, 56 fired, zero
 blind.
+
+## Prompt End Update — 2026-12-29, Merge-Proof Links Proven And Gated: Fast-Forward Into Main Verified, No Link Depends On A Branch, BRANCH_REF_LINKS Stands As The Fifty-Sixth Key Allowing Only Immutable Commit Hashes
+
+The owner asked whether the embed links survive a merge with any branch. Proven: the
+working branch's links are file-relative or immutable commit links only; origin/main is an
+ancestor, so merging into main is a fast-forward onto exactly the tree the sweeps read zero
+on. Gated: BRANCH_REF_LINKS counts absolute blob or tree links whose ref is not a full
+commit hash across every Markdown file, reads zero, and the gate audit proves it fires -
+fifty-seven tests, fifty-seven fired, zero blind. Operational note recorded: prefer merge
+commits or rebases over squash merges so commit hashes stay in the merged history.

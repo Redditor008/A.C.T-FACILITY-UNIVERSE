@@ -165,3 +165,32 @@ target exists — the defect is the ref, not the path.
 this entry follows [`7580039`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/758003929dca861dcebf7a5f995fc93e8fc35fbd)
 and its own hash will be linked from the next entry. Verify the push with
 `git rev-parse HEAD origin/arena/01a0ab57-a-c-t-facility-universe` — they must agree.
+
+## 2026-12-29 — Merge-proof links (fourth entry, same day)
+
+**Rule recorded.** The owner asked whether the embed links keep working after the working
+branch merges with any branch. The answer, now enforced: yes — by design and by gate.
+
+**Proof.** The links in this log are of two kinds only, and neither depends on a branch:
+file-relative links resolve wherever the file lands in whatever tree is being viewed, and
+commit links point at immutable commit hashes. Verified against the remote:
+`origin/main` is an ancestor of this branch, so a merge into `main` is a fast-forward —
+`main`'s tree becomes exactly this tree, on which the corpus-wide sweep already reads zero
+dead links. For any other target branch the invariant holds by construction, and the new
+key makes it a gate rather than a promise: [`BRANCH_REF_LINKS`](tools/corpus_numbers.py) —
+the fifty-sixth CI key — counts absolute `blob/` or `tree/` links whose ref is not a full
+40-hex commit hash, across every Markdown file, corpus and operations alike; it reads zero,
+and [`gate_audit.py`](tools/gate_audit.py)'s fifty-seventh test proves it fires when a
+`blob/main` link is injected even though the target exists (main moves; a commit hash does
+not).
+
+**One caveat the owner should know.** A merge made with a merge commit keeps every commit
+hash in the merged branch's history. A squash merge does not — the squashed branch's
+commits leave its first-parent history — though GitHub still resolves their commit pages
+through the pull request. Prefer a merge commit (or rebase) so the commit links in this
+log stay in the merged history.
+
+**Push —** this entry follows
+[`e6bd2f0`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/e6bd2f046f405357ffad768769dbfe45d6d98b4d);
+its own hash will be linked from the next entry. Verify with `git rev-parse HEAD
+origin/arena/01a0ab57-a-c-t-facility-universe` — they must agree.

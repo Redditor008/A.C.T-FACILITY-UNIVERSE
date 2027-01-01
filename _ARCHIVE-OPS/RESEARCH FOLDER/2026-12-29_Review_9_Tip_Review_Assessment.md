@@ -85,3 +85,16 @@ record-index links that had been silently dead since [`RESEARCH FOLDER/`] became
 relative links corpus-wide. The handoff log's commit mentions are now immutable commit
 links, and `ARENA_BRANCH_LINKS` stands as the fifty-fifth CI key with a mutation test
 proving it fires on the ref, not the path.
+
+## Postscript 3 — merge-proof links
+
+The owner asked whether the embed links keep working after a merge with any branch. The
+answer was proven, then gated. origin/main is an ancestor of the working branch, so a merge
+into main is a fast-forward whose tree is exactly the tree the link sweeps already read
+zero on; file-relative links are position-based and commit links are ref-independent, so no
+link in the corpus depends on any branch name. `BRANCH_REF_LINKS` — the fifty-sixth CI key
+— enforces the invariant corpus-wide: an absolute link may point only at a full commit
+hash, and the gate audit's fifty-seventh test proves the key fires on a branch-ref link
+even when its target exists. One operational note recorded: a squash merge drops commit
+hashes from the merged branch's first-parent history, so merges should be merge commits or
+rebases to keep the handoff's commit links in the merged history.

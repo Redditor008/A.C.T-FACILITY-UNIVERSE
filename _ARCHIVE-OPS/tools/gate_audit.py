@@ -265,6 +265,15 @@ TEXT_TESTS = [
      "append",
      "\n[Ghost](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/"
      "blob/arena/01a0ab57-a-c-t-facility-universe/README.md)\n"),
+    # Owner rule 2026-12-29, merge-proof links: an absolute link must point at
+    # an immutable commit hash, never a branch ref. Injecting a blob/main link
+    # into the handoff log must fire this key even though the target exists -
+    # main moves, a commit hash does not.
+    ("BRANCH_REF_LINKS",
+     "_ARCHIVE-OPS/REVIEWER_HANDOFF.md",
+     "append",
+     "\n[Ghost](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/"
+     "blob/main/README.md)\n"),
 ]
 # A relocation rather than an edit. The Log folders are divided into
 # per-category shelves, and the defect is a dossier standing in the wrong place,

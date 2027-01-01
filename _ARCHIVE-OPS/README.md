@@ -46,7 +46,12 @@ as it sits in the tree, the path written relative to the handoff file so the lin
 reviewer can click the mention and read the file. The owner added the link rule the same day: a link is
 always a git link - a relative repository path, or an immutable GitHub commit link - and never a link that
 embeds the arena session branch ref, which dies with the session; the corpus carried 234 arena-ref links and
-all are now relative, with `ARENA_BRANCH_LINKS` standing as a CI key that reads zero. A pass is not complete
+all are now relative, with `ARENA_BRANCH_LINKS` standing as a CI key that reads zero. A link is also
+merge-proof: an absolute link may only point at an immutable commit hash, never a branch ref, so it keeps
+working after the working branch merges with any branch - `BRANCH_REF_LINKS` enforces this across every
+Markdown file, corpus and operations alike, and commit links in the handoff log are written as full
+`/commit/<hash>` URLs. Merging with a merge commit keeps those hashes in the merged branch's history; a
+squash merge does not, though GitHub still resolves them through the pull request. A pass is not complete
 until its handoff entries are written and pushed.
 
 Two rules go with it.

@@ -352,6 +352,21 @@ def main() -> int:
         if ".git" in p.parts:
             continue
         r["ARENA_BRANCH_LINKS"] += len(_arena_ref.findall(read(p)))
+    # Merge-proof links, owner rule 2026-12-29: an absolute link must point at
+    # an immutable commit hash, never a branch ref, so it keeps working after
+    # the working branch merges with any branch - a branch ref can be deleted
+    # or repointed, a commit hash cannot. Commit links (/commit/<40 hex>) are
+    # the allowed absolute form; blob and tree links whose ref is not a full
+    # commit hash are counted here, across every Markdown file in the
+    # repository, corpus and operations alike.
+    r["BRANCH_REF_LINKS"] = 0
+    _branch_ref = re.compile(
+        r"https://github\.com/[^/\s)\]]+/[^/\s)\]]+/(?:blob|tree)/"
+        r"(?![0-9a-f]{40}(?:/|[)\s]))[^/\s)\]]+")
+    for p in ROOT.rglob("*.md"):
+        if ".git" in p.parts:
+            continue
+        r["BRANCH_REF_LINKS"] += len(_branch_ref.findall(read(p)))
     for p in DOC.rglob("*.md"):
         for m in _lk.finditer(read(p)):
             tgt = m.group(2)
