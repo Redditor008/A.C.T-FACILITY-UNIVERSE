@@ -123,3 +123,10 @@ Push rule.
   lines, including In-Place / Siena Estate Annex (Italy), not a registered installation).
 - **Default branch.** `main` still holds the pre-rename layout. Whether to bring it up to
   date is the owner's decision.
+
+**Amendment, same entry.** The rule wording in [`_ARCHIVE-OPS/README.md`](README.md) was
+adjusted so its inline example names a real file — the repository's own README link gate
+[`ci_check.py`](tools/ci_check.py) matches link syntax even inside inline code, and the
+example originally named a placeholder target, which tripped `README_BROKEN_LINKS` at
+`dfce997`. Caught, corrected, gates verified green before this commit. Lesson recorded: run
+the gates before the commit, not after.

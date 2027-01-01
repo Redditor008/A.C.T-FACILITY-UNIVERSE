@@ -41,7 +41,7 @@ detector's message.
 2026-12-28 with the upload of `ACT_Review_13c426c.md`: each fix, update and push gets an entry in
 [`REVIEWER_HANDOFF.md`](REVIEWER_HANDOFF.md) - short, factual, one entry per action, with the commit - so
 another reviewer can read what was done without reconstructing it from git history. The owner added the style
-rule 2026-12-29: every file a handoff entry mentions is an embed link, `[mention](path)`, pointing at the file
+rule 2026-12-29: every file a handoff entry mentions is an embed link, `[mention](REVIEWER_HANDOFF.md)`, pointing at the file
 as it sits in the tree, the path written relative to the handoff file so the links resolve on GitHub, so the
 reviewer can click the mention and read the file. A pass is not complete
 until its handoff entries are written and pushed.
