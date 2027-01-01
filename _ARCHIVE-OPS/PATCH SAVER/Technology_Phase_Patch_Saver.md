@@ -12825,3 +12825,20 @@ piece of canon.
 The reset struck during this pass's commit and rewound HEAD itself; the first commit
 cascaded, the push was rejected, and the recovery was the new soft variant - fetch, reset
 --soft onto the tip, recommit. Nothing was lost; the committed pass stands as feb7944.
+
+## Prompt End Update — 2026-12-28, Always Push, Reaffirmed A Third Time And Proved: The Fifth Sandbox Reset Struck While The Rule Was Being Restated, The Remote Restored The Full Pass State In One Command, And The Rule Is Now Written As What It Is - The Thing That Made Every Reset Survivable
+
+The owner reaffirmed the standing instruction: always push. As the reaffirmation arrived, the
+sandbox reset struck a fifth time - HEAD rewound to the session base, the remote-tracking ref
+wiped. The recovery was one fetch and one hard reset onto the remote tip: HEAD = origin =
+b972d05, tree clean, every pass state intact, because the rule had been followed. The
+working-practice section of the operations README now records the reaffirmation and the
+proof: the remote is the source of truth, the clone is disposable, a pass that ends unpushed
+has not ended.
+
+### State at close of entry
+
+HEAD and origin agree at b972d05 plus this entry. Both ledgers stand discharged: seventy-nine
+findings, seventy-six fixed, three false, nothing open; Review 00 reads four findings, four
+fixed. Nothing awaits a push. The next pass needs new work, a new review, or an
+owner-commissioned piece of canon.

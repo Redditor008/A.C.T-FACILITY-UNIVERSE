@@ -18,7 +18,10 @@ cannot produce is not a figure the archive may state.
 
 The owner's standing instruction: **push, do not wait.** A pass ends with its work committed and pushed, not
 held in the worktree for a later session and not left for someone else to ask about. Work that has not been
-pushed is work that can be lost, and the loss is invisible until somebody reads the remote.
+pushed is work that can be lost, and the loss is invisible until somebody reads the remote. Reaffirmed
+2026-12-24 ("Always Push") and again 2026-12-28 — and proved, not just stated: the sandbox reset struck five
+times in two days, and every strike was survivable only because the remote held the complete pass state. The
+remote is the source of truth; the clone is disposable; a pass that ends unpushed has not ended.
 
 ## Owner shorthand
 
