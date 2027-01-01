@@ -57,3 +57,18 @@ regenerated through the converter.
 gates, fifty-five fired, zero blind. `measure_review_00.py` reads four findings, four
 fixed. `git diff --check` is clean. One pass, one commit, pushed immediately per the
 Always Push rule.
+
+## Postscript, same day — the handoff made clickable
+
+The owner added the style rule: every file mention in
+[`REVIEWER_HANDOFF.md`](../REVIEWER_HANDOFF.md) is an embed link, `[mention](path)`, so the
+other reviewer can click through. The handoff was rewritten with thirty-five embed links on
+every instrument, review document, edited record and dossier it mentions. One conversion
+lesson is recorded: GitHub resolves Markdown links relative to the file, not the repository
+root, so the links are written file-relative (for example `tools/ci_check.py` from inside
+`_ARCHIVE-OPS/`, `../README.md` for the root README); the first draft's root-relative links
+were caught by the link sweep and converted before they could ship. The Always Push rule
+was reaffirmed a third time and the standing rule text in
+[`_ARCHIVE-OPS/README.md`](../README.md) carries both the reaffirmation and the style rule.
+Commits: `03e48e7` (handoff rewrite and Patch Saver entry) and this postscript's commit.
+Both pushed immediately.

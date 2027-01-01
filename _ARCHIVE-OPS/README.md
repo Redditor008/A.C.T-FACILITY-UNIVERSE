@@ -19,8 +19,8 @@ cannot produce is not a figure the archive may state.
 The owner's standing instruction: **push, do not wait.** A pass ends with its work committed and pushed, not
 held in the worktree for a later session and not left for someone else to ask about. Work that has not been
 pushed is work that can be lost, and the loss is invisible until somebody reads the remote. Reaffirmed
-2026-12-24 ("Always Push") and again 2026-12-28 — and proved, not just stated: the sandbox reset struck five
-times in two days, and every strike was survivable only because the remote held the complete pass state. The
+2026-12-24 ("Always Push"), 2026-12-28, and 2026-12-29 — and proved, not just stated: the sandbox reset struck
+five times in two days, and every strike was survivable only because the remote held the complete pass state. The
 remote is the source of truth; the clone is disposable; a pass that ends unpushed has not ended.
 
 ## Owner shorthand
@@ -40,7 +40,10 @@ detector's message.
 **Every fix, update and push is logged for the other reviewer.** The owner's standing instruction, given
 2026-12-28 with the upload of `ACT_Review_13c426c.md`: each fix, update and push gets an entry in
 [`REVIEWER_HANDOFF.md`](REVIEWER_HANDOFF.md) - short, factual, one entry per action, with the commit - so
-another reviewer can read what was done without reconstructing it from git history. A pass is not complete
+another reviewer can read what was done without reconstructing it from git history. The owner added the style
+rule 2026-12-29: every file a handoff entry mentions is an embed link, `[mention](path)`, pointing at the file
+as it sits in the tree, the path written relative to the handoff file so the links resolve on GitHub, so the
+reviewer can click the mention and read the file. A pass is not complete
 until its handoff entries are written and pushed.
 
 Two rules go with it.
