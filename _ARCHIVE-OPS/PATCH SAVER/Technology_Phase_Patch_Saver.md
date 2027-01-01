@@ -12899,3 +12899,15 @@ the paths are written relative to the handoff file itself, because GitHub resolv
 links relative to the file, not the repository root; the first draft's root-relative links
 were caught by the link sweep and converted before commit. The style rule is recorded in
 the operations README beside the standing instructions. No universe content changed.
+
+## Prompt End Update — 2026-12-29, Git Links Only, Never Arena Links: Two Hundred Thirty-Four Session-Branch Links Converted To Relative House Links, The Record Index's Rename-Broken Targets Repaired, Commit Mentions Become Immutable Commit Links, And ARENA_BRANCH_LINKS Stands As The Fifty-Fifth Key
+
+The owner's link rule: a link is a git link - relative repository path or immutable commit
+link - never a link embedding the arena session branch ref. The sweep found 234 such links
+across four corpus files (the two Class Reference editions, the master index, the record
+index) and converted all to relative house links; the conversion mapped through the layout
+rename, which repaired record-index links dead since the RESEARCH FOLDER moved. The handoff
+log's commit mentions are now immutable GitHub commit links, each entry linking its
+predecessor. ARENA_BRANCH_LINKS is the fifty-fifth CI key, zero enforced, with the gate
+audit proving it fires on the ref even when the target exists - 56 tests, 56 fired, zero
+blind.

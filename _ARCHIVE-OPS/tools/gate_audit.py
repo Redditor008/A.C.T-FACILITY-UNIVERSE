@@ -257,6 +257,14 @@ TEXT_TESTS = [
      "A.C.T Universe Document/A.C.T .md Document/"
      "ACT_Anomaly_Log_Categories_In_World_Explanation.md",
      "append", "\n[Ghost](nope-not-here.md)\n"),
+    # Owner rule 2026-12-29: no link may embed the arena session branch ref.
+    # Injecting one must fire the arena-link gate even though the target
+    # exists, because the defect is the ref, not the path.
+    ("ARENA_BRANCH_LINKS",
+     "A.C.T Universe Document/A.C.T Anomaly Document/ANOMALY_RECORD_INDEX.md",
+     "append",
+     "\n[Ghost](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/"
+     "blob/arena/01a0ab57-a-c-t-facility-universe/README.md)\n"),
 ]
 # A relocation rather than an edit. The Log folders are divided into
 # per-category shelves, and the defect is a dossier standing in the wrong place,

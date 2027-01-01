@@ -28,7 +28,7 @@ The owner's standing instructions:
 
 ## State at the time this log was created
 
-- Remote tip before this pass: `13c426c`. Ledgers: 79 findings (76 FIXED / 3 FALSE / 0
+- Remote tip before this pass: [`13c426c`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/13c426c082e2c6dcc07e06d80376ccb1d98313d7). Ledgers: 79 findings (76 FIXED / 3 FALSE / 0
   OPEN), Review 00 4/4 FIXED, ci_check 52 keys all zero, gate_audit 53/53 fired 0 blind.
 - The other reviewer's local-only commits (`b436b74`, `ddb9630`) were never pushed; their
   fixes were reproduced here and are measured.
@@ -91,7 +91,7 @@ FALSE, 2 OPEN (R9-03, R9-08), 0 PARTIAL, 0 STALE.** Same commit.
 recorded in [`_ARCHIVE-OPS/README.md`](README.md) beside the other owner
 shorthand. Same commit.
 
-**Push —** committed as `5a82269` and pushed to `arena/01a0ab57-a-c-t-facility-universe`.
+**Push —** committed as [`5a82269`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/5a82269488e777eba5deec126b969a9d5472850f) and pushed to `arena/01a0ab57-a-c-t-facility-universe`.
 Verify with `git rev-parse HEAD origin/arena/01a0ab57-a-c-t-facility-universe` — they
 agree.
 
@@ -128,5 +128,40 @@ Push rule.
 adjusted so its inline example names a real file — the repository's own README link gate
 [`ci_check.py`](tools/ci_check.py) matches link syntax even inside inline code, and the
 example originally named a placeholder target, which tripped `README_BROKEN_LINKS` at
-`dfce997`. Caught, corrected, gates verified green before this commit. Lesson recorded: run
+[`dfce997`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/dfce9974916ac7a37a2b1bffa4d9f01ebd446b4a). Caught, corrected, gates verified green before this commit. Lesson recorded: run
 the gates before the commit, not after.
+
+## 2026-12-29 — Git links only, never arena links (third entry, same day)
+
+**Rule recorded.** The owner instructed: when a link is written, it is a git link — a
+relative repository path, or an immutable commit link on GitHub like
+[`13c426c`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/13c426c082e2c6dcc07e06d80376ccb1d98313d7)
+— never a link that embeds the `arena/` session branch ref, which dies with the session.
+Commit mentions in this log are now clickable commit links; the rule is recorded in
+[`_ARCHIVE-OPS/README.md`](README.md).
+
+**Fix — 234 arena-ref links converted to relative.** Four corpus files still carried
+absolute GitHub links pinned to `blob/arena/…` from before the layout rename:
+[`ACT_Complete_Designation_and_Class_Reference.md`](A.C.T%20Universe%20Document/A.C.T%20.md%20Document/ACT_Complete_Designation_and_Class_Reference.md)
+(2), its [archive edition](A.C.T%20Universe%20Document/A.C.T%20.md%20Document/ACT_Complete_Designation_and_Class_Reference_Archive.md)
+(2), the [master index](A.C.T%20Universe%20Document/A.C.T%20.md%20Document/ACT_Technological_Master_Index_50.md)
+(100), and the [record index](A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/ANOMALY_RECORD_INDEX.md)
+(130). All 234 are now relative links in the house style, and all resolve — the sweep reads
+zero arena-ref links and zero dead links corpus-wide. The [master index](A.C.T%20Universe%20Document/A.C.T%20.md%20Document/ACT_Technological_Master_Index_50.md)
+conversion also surfaced and repaired links the rename had silently broken: the
+[record index](A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/ANOMALY_RECORD_INDEX.md)
+had pointed at `RESEARCH FOLDER/` at the repository root, which moved to
+[`_ARCHIVE-OPS/RESEARCH FOLDER/`](_ARCHIVE-OPS/RESEARCH%20FOLDER/); the conversion mapped
+every target through the rename, so all 130 resolve at their current homes.
+
+**Update — new CI key.** [`corpus_numbers.py`](tools/corpus_numbers.py) gains
+`ARENA_BRANCH_LINKS` — zero absolute links may embed the arena ref anywhere in the
+repository, corpus and operations alike. [`ci_check.py`](tools/ci_check.py) now enforces
+55 keys; [`gate_audit.py`](tools/gate_audit.py) gained a mutation test (56 tests, all
+fired, 0 blind) proving the key fires when an arena link is injected even though its
+target exists — the defect is the ref, not the path.
+
+**Push —** a pass's own commit cannot link itself, so each entry links its predecessor:
+this entry follows [`7580039`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/758003929dca861dcebf7a5f995fc93e8fc35fbd)
+and its own hash will be linked from the next entry. Verify the push with
+`git rev-parse HEAD origin/arena/01a0ab57-a-c-t-facility-universe` — they must agree.

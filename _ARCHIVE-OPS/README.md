@@ -43,7 +43,10 @@ detector's message.
 another reviewer can read what was done without reconstructing it from git history. The owner added the style
 rule 2026-12-29: every file a handoff entry mentions is an embed link, `[mention](REVIEWER_HANDOFF.md)`, pointing at the file
 as it sits in the tree, the path written relative to the handoff file so the links resolve on GitHub, so the
-reviewer can click the mention and read the file. A pass is not complete
+reviewer can click the mention and read the file. The owner added the link rule the same day: a link is
+always a git link - a relative repository path, or an immutable GitHub commit link - and never a link that
+embeds the arena session branch ref, which dies with the session; the corpus carried 234 arena-ref links and
+all are now relative, with `ARENA_BRANCH_LINKS` standing as a CI key that reads zero. A pass is not complete
 until its handoff entries are written and pushed.
 
 Two rules go with it.

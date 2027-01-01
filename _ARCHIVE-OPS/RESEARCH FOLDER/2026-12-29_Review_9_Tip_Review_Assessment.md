@@ -72,3 +72,16 @@ was reaffirmed a third time and the standing rule text in
 [`_ARCHIVE-OPS/README.md`](../README.md) carries both the reaffirmation and the style rule.
 Commits: `03e48e7` (handoff rewrite and Patch Saver entry) and this postscript's commit.
 Both pushed immediately.
+
+## Postscript 2 — git links only, never arena links
+
+The owner added the link rule: a link is always a git link - a relative repository path, or
+an immutable GitHub commit link - never a link embedding the arena session branch ref. The
+corpus still carried 234 such links: two in each Class Reference edition, one hundred in
+the master index, one hundred thirty in the record index. All are now relative links in the
+house style, and the conversion mapped targets through the layout rename, which repaired
+record-index links that had been silently dead since [`RESEARCH FOLDER/`] became
+[`_ARCHIVE-OPS/RESEARCH FOLDER/`]. The sweep reads zero arena-ref links and zero dead
+relative links corpus-wide. The handoff log's commit mentions are now immutable commit
+links, and `ARENA_BRANCH_LINKS` stands as the fifty-fifth CI key with a mutation test
+proving it fires on the ref, not the path.

@@ -341,6 +341,17 @@ def main() -> int:
     # edition outside the operations tree must resolve its own relative links,
     # and its absolute blob links must name paths that exist in the tree.
     r["CORPUS_MD_DEAD_LINKS"] = 0
+    # Owner rule 2026-12-29: a link must be a git link - a relative repository
+    # path or an immutable commit link - never a link that embeds the arena
+    # session branch ref, which dies with the session. The count covers every
+    # Markdown file in the repository, corpus and operations alike.
+    r["ARENA_BRANCH_LINKS"] = 0
+    _arena_ref = re.compile(
+        r"https://github\.com/[^/\s)\]]+/[^/\s)\]]+/(?:blob|tree)/arena/[^\s)\]]+")
+    for p in ROOT.rglob("*.md"):
+        if ".git" in p.parts:
+            continue
+        r["ARENA_BRANCH_LINKS"] += len(_arena_ref.findall(read(p)))
     for p in DOC.rglob("*.md"):
         for m in _lk.finditer(read(p)):
             tgt = m.group(2)

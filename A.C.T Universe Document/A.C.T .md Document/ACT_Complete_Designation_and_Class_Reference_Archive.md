@@ -175,7 +175,7 @@ In `ANM` form:
 - the **####** is the numerical registry code, written with four digits because fracture records
   share the registry with the older numbered series and require room for separate enumeration.
 
-**Series-composite exception.** [AFD-715 (Series Composite) — The 715 Displacement Event, Research & Analysis Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/Log/06-Research-and-Analysis/Thorne-Displacement-Event-Analysis-Dossier-AFD-715.md)
+**Series-composite exception.** [AFD-715 (Series Composite) — The 715 Displacement Event, Research & Analysis Dossier](../A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/Log/06-Research-and-Analysis/Thorne-Displacement-Event-Analysis-Dossier-AFD-715.md)
 uses a series-level designation. Its header records `FIELD TYPE: N/A`.
 Do not treat `715` as a field-type code or generalize this exception.
 
@@ -512,7 +512,7 @@ as the reserved type in the Standard Format and RCT templates and as a
 secondary annotation on files whose behavior
 shifts (for example, object-type filings annotated with a `?.H` behavioral note).
 
-**Recorded conflict.** [AFD-?.H-404 — The Refracted One, Anomaly File](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/The-Refracted-One-AFD-%5BQuestion%5D.H-404.md) remains a live primary `?.H` filing.
+**Recorded conflict.** [AFD-?.H-404 — The Refracted One, Anomaly File](../A.C.T%20Anomaly%20Document/Anomaly%20Modern%20md/The-Refracted-One-AFD-%5BQuestion%5D.H-404.md) remains a live primary `?.H` filing.
 Its filename uses `[Question]` only as a safe spelling; the record retains `AFD-?.H-404`.
 This conflicts with the no-live-designation statement above.
 Preserve the in-record designation; this reference does not resolve the conflict.
