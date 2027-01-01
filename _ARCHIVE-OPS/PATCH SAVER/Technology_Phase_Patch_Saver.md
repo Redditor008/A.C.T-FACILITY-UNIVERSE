@@ -12842,3 +12842,49 @@ HEAD and origin agree at b972d05 plus this entry. Both ledgers stand discharged:
 findings, seventy-six fixed, three false, nothing open; Review 00 reads four findings, four
 fixed. Nothing awaits a push. The next pass needs new work, a new review, or an
 owner-commissioned piece of canon.
+
+## Prompt End Update — 2026-12-29, Review 9, The Tip Review Discharged: Five Hundred Forty-Seven Dead Absolute Links Converted To Relative, The Corpus Link Classes Standing-Gated As Keys Fifty-Three And Fifty-Four, The Reviewer's Unpushed Haunting-Terror Fixes Reproduced, The Canonical Label Replaced By The Twin Rule, And The Reviewer Handoff Log Created: Eighty-Seven Findings, Eighty-Two Fixed, Three False, Two Open
+
+The owner uploaded a third review, pinned to the tip, with a new standing instruction: every
+fix, update and push is logged in a reviewer-facing handoff file. The review is filed
+verbatim; `_ARCHIVE-OPS/REVIEWER_HANDOFF.md` now carries the action log; the rule is
+recorded in the operations README.
+
+### The mechanical fixes, measured R9-01 through R9-07
+
+R9-01: the technology and GOI shelf READMEs' 547 blob/main links are now relative and all
+resolve. R9-02: the log-categories doctrine's two stale links point at the re-filed md
+editions. R9-04: the anomaly landing page describes the Legacy md shelf as it now is.
+R9-05: the root README says thirty-two doctrine records in tree and table, every record
+paired. R9-06: the canonical label is replaced by the twin-pair rule derived from the
+corpus, owner-overridable. R9-07: the reviewer's unpushed Haunting-Terror fixes reproduced -
+SITE TYPE Sub-Site per the registry's single-class rule, CONTAINMENT SITE ACT-SUB-01-US-W -
+twins regenerated through the converter.
+
+### The two new standing gates
+
+README_ABSOLUTE_LINKS_DEAD and CORPUS_MD_DEAD_LINKS - the defect classes both reviewer
+passes found by hand are now enforced on every run. ci_check reads fifty-four keys, all
+zero; gate_audit tests fifty-five, fires fifty-five, zero blind.
+
+### The owner questions carried
+
+R9-03: the UFD-NB-990 target, with Review 3's grammar reading recorded as corpus evidence.
+R9-08: Thorne's status, the out-of-registry site-type vocabulary, and Legacy free-text
+containment, all with counts verified against the tree. Both stay open for owner rulings.
+
+### The verification run
+
+measure_review_findings.py reads eighty-seven findings: eighty-two fixed, three false, two
+open, zero partial, zero stale. measure_review_00.py reads four findings, four fixed. git
+diff --check is clean. One pass, one commit, pushed immediately per the Always Push rule.
+
+### Where it is written up
+
+`_ARCHIVE-OPS/RESEARCH FOLDER/2026-12-29_Review_9_Tip_Review_Assessment.md` carries the
+assessment; `_ARCHIVE-OPS/REVIEWER_HANDOFF.md` carries the action log for the other
+reviewer.
+
+### Open
+
+R9-03 and R9-08 await owner rulings. Nothing else on any ledger.

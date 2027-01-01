@@ -203,7 +203,7 @@ removing all memory of the event does not always remove the dream imprint.
 
 CONTAINMENT SITE: ACT-SUB-01-US-W — Glass Orchard Relay / regional mobile
 support under Primary Facility archive oversight
-SITE TYPE: Relay Site / Seasonal phenomenon monitoring field
+SITE TYPE: Sub-Site / Seasonal phenomenon monitoring field
 JURISDICTIONAL
 AUTHORITY: Field Containment Division / Memory Effects Review
 CONTAINING DIVISION: Field Containment Division / Spatial-Phenomenon Desk

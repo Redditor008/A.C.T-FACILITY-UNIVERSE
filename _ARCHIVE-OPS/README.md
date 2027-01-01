@@ -37,6 +37,12 @@ Never a short bare question. The explanation is filed as a memo in the RESEARCH 
 with their consequences, and the ruling, once given, is recorded in the Patch Saver and carried in the
 detector's message.
 
+**Every fix, update and push is logged for the other reviewer.** The owner's standing instruction, given
+2026-12-28 with the upload of `ACT_Review_13c426c.md`: each fix, update and push gets an entry in
+[`REVIEWER_HANDOFF.md`](REVIEWER_HANDOFF.md) - short, factual, one entry per action, with the commit - so
+another reviewer can read what was done without reconstructing it from git history. A pass is not complete
+until its handoff entries are written and pushed.
+
 Two rules go with it.
 
 **Sync before you start.** The clone drifts from its own branch. The branch may carry no upstream at all, in

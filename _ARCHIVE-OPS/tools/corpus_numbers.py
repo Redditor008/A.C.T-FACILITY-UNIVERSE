@@ -311,7 +311,16 @@ def main() -> int:
                 if p.is_file() and not any(x in p.parts for x in _rd_skip)]
     r["README_BROKEN_LINKS"] = 0
     r["README_DEAD_ENDS"] = 0
+    r["README_ABSOLUTE_LINKS_DEAD"] = 0
     _lk = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+    # Review 9 (F1): the two shelf READMEs carried 547 absolute GitHub links
+    # pinned to blob/main, a ref whose layout no longer exists. An absolute
+    # blob link is checkable - the branch ref may hold a slash, so the repo
+    # path is whatever follows the ref - and a link whose path is not in the
+    # tree is dead wherever it points.
+    _blob = re.compile(
+        r"https://github\.com/Redditor008/A\.C\.T-FACILITY-UNIVERSE/"
+        r"blob/((?:arena/)?[A-Za-z0-9._-]+|main)/([^\s)]+)")
     for p in _readmes:
         text = read(p)
         if not _lk.search(text):
@@ -320,10 +329,30 @@ def main() -> int:
         for m in _lk.finditer(text):
             tgt = m.group(2)
             if tgt.startswith("http"):
+                gm = _blob.match(tgt)
+                if gm and not (ROOT / urllib.parse.unquote(gm.group(2))).exists():
+                    r["README_ABSOLUTE_LINKS_DEAD"] += 1
                 continue
             if not (p.parent / urllib.parse.unquote(tgt.split("#")[0])).resolve().exists():
                 r["README_BROKEN_LINKS"] += 1
                 break
+
+    # Review 9 (F2): the corpus-wide relative-link check. Every Markdown
+    # edition outside the operations tree must resolve its own relative links,
+    # and its absolute blob links must name paths that exist in the tree.
+    r["CORPUS_MD_DEAD_LINKS"] = 0
+    for p in DOC.rglob("*.md"):
+        for m in _lk.finditer(read(p)):
+            tgt = m.group(2)
+            if tgt.startswith("http"):
+                gm = _blob.match(tgt)
+                if gm and not (ROOT / urllib.parse.unquote(gm.group(2))).exists():
+                    r["CORPUS_MD_DEAD_LINKS"] += 1
+                continue
+            if not tgt or tgt.startswith("mailto:"):
+                continue
+            if not (p.parent / urllib.parse.unquote(tgt.split("#")[0])).resolve().exists():
+                r["CORPUS_MD_DEAD_LINKS"] += 1
     # Owner finding: six Experiment & Testing dossiers claimed CATEGORY IV, which
     # the doctrine reserves for Incident & Breach. The correct number is III. The
     # gate parses the canonical list out of the doctrine rather than hardcoding it,

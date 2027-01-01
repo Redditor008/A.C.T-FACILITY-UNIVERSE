@@ -10,18 +10,20 @@ Vault; the rest of the archive is built on top of the pressure it describes. If 
 file in this folder, read that one.
 
 For something shorter and stranger, the Markdown editions are in
-[Anomaly Modern md/](Anomaly%20Modern%20md/). Canonical plain-text records
-remain in [Anomaly Modern txt/](Anomaly%20Modern%20txt/).
+[Anomaly Modern md/](Anomaly%20Modern%20md/), and the plain-text editions
+remain in [Anomaly Modern txt/](Anomaly%20Modern%20txt/). Each record is one
+twin pair: both editions stand equal, and an edit to either is mirrored to
+the other under the mirror rule the root README states.
 
 ## What is in here
 
 | Path | What it is |
 |---|---|
 | [ITHYOS Document/](ITHYOS%20Document/) | ENTITY-000 ITHYOS: first-vault records, modern file standard, log |
-| [Anomaly Modern txt/](Anomaly%20Modern%20txt/) | Canonical modern-era plain-text records and dossiers |
+| [Anomaly Modern txt/](Anomaly%20Modern%20txt/) | Modern-era plain-text editions of the records and dossiers |
 | [Anomaly Modern md/](Anomaly%20Modern%20md/) | Markdown editions and log navigation |
 | [Anomaly Legacy 01 txt/](Anomaly%20Legacy%2001%20txt/) | Legacy-era files, with an observation `Log/` |
-| [Anomaly Legacy 01 md/](Anomaly%20Legacy%2001%20md/) | A small number of legacy-era files in Markdown |
+| [Anomaly Legacy 01 md/](Anomaly%20Legacy%2001%20md/) | Markdown editions of the legacy-era records and their Log |
 | [Anomaly record index](ANOMALY_RECORD_INDEX.md) | Primary records; separate Markdown and TXT edition counts |
 
 ## Designation codes

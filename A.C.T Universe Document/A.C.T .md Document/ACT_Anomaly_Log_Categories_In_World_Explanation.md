@@ -176,7 +176,7 @@ They are especially important when the anomaly's original context matters.
 
 Example:
 
-[AFD-SU-020 — Maid Of Gear-VESPER, Recovery & Discovery Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20txt/Log/01-Recovery-and-Discovery/Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.md)
+[AFD-SU-020 — Maid Of Gear-VESPER, Recovery & Discovery Dossier](../A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20md/Log/01-Recovery-and-Discovery/Maid-Of-Gear-VESPER-Recovery-Discovery-Dossier-AFD-SU-020.md)
 
 This dossier records the alleyway recovery, low-metabolism condition,
 first-contact behavior, recovered future database, and transport to containment.
@@ -220,7 +220,7 @@ fully visible through sensors.
 
 Example:
 
-[AFD-SU-019 — Helping Hand, Interview & Testimony Dossier](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/arena/01a0ab57-a-c-t-facility-universe/A.C.T%20Universe%20Document/A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20txt/Log/02-Interview-and-Testimony/Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.md)
+[AFD-SU-019 — Helping Hand, Interview & Testimony Dossier](../A.C.T%20Anomaly%20Document/Anomaly%20Legacy%2001%20md/Log/02-Interview-and-Testimony/Helping-Hand-Interview-Testimony-Dossier-AFD-SU-019.md)
 
 This dossier preserves first-hour survivor accounts before the
 memory-softening effect reduces the rescuer into a “miracle” narrative.

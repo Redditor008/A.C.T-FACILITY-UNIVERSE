@@ -1,76 +1,70 @@
 A.C.T FACILITY — ANOMALY FILE
+
 Haunting-Terror-AFD-PL-384
 
-+===============================================================================+
-                    A.C.T FACILITY — ANOMALY FILE
-                     Anomaly Containment Transformation
-+===============================================================================+
+A.C.T FACILITY — ANOMALY FILE
 
-DESIGNATION:         AFD-PL-384
-TITLE I:             Haunting Terror
-TITLE II:            THE RED-EYED WOMAN IN THE UNROUND FOG
+Anomaly Containment Transformation
 
-FIELD TYPE:          PL — Place
-                     Recurring event-zone phenomenon / hostile apparition field
+DESIGNATION: AFD-PL-384
+TITLE I: Haunting Terror
+TITLE II: THE RED-EYED WOMAN IN THE UNROUND FOG
 
-CLEARANCE REQUIRED:  Level 3
+FIELD TYPE: PL — Place
+Recurring event-zone phenomenon / hostile apparition field
 
-+===============================================================================+
-                         CLASSIFICATION
-+===============================================================================+
+CLEARANCE REQUIRED: Level 3
 
-CONTAINMENT CLASS:   UNDISCLOSED
-BOX CLASS:          Monitoring Field
+CLASSIFICATION
+
+CONTAINMENT CLASS: UNDISCLOSED
+BOX CLASS: Monitoring Field
 
 FRACTURE INDEX —
-CONTAINMENT:         QUESTIONED
+CONTAINMENT: QUESTIONED
 
-THREAT LEVEL:        3
+THREAT LEVEL: 3
 
 FRACTURE INDEX —
-SUB-THREAT:          NONE
+SUB-THREAT: NONE
 
 TRANSFORMATION
-VIABILITY:           NEUTRAL
+VIABILITY: NEUTRAL
 
 CONTAINMENT STRUCTURE
-CATEGORY:            Monitoring Field / Non-Box
+CATEGORY: Monitoring Field / Non-Box
 
 CONTAINMENT LOCATION
-BEHAVIOR CATEGORY:   MUST MONITOR
+BEHAVIOR CATEGORY: MUST MONITOR
 
 CONTAINMENT CONDITION
-CATEGORY:            Phenomenon
+CATEGORY: Phenomenon
 
 EXPOSURE AUTHORIZATION: Designated Field Personnel only
 
-BREACH STATE:        Stable / Seasonal Watch Active
+BREACH STATE: Stable / Seasonal Watch Active
 
-+===============================================================================+
-                          DISCOVERY
-+===============================================================================+
+DISCOVERY
 
-DATE OF DETECTION:   1896-10-14
-VERIFICATION DATE:   1902-06-19
-LOCATION:            North America / Appalachian interior and adjacent rural
-                     settlement corridors
-DISCOVERY METHOD:    Repeated seasonal haunting testimony / impossible route
-                     return reports / nightmare clustering
+DATE OF DETECTION: 1896-10-14
+VERIFICATION DATE: 1902-06-19
+LOCATION: North America / Appalachian interior and adjacent rural
+settlement corridors
+DISCOVERY METHOD: Repeated seasonal haunting testimony / impossible route
+return reports / nightmare clustering
 
 INITIAL RESPONSE
-OPERATION:           Red Boundary Survey
-RESPONDING UNIT:     Pre-standard Regional Archive Cell / later absorbed into
-                     Field Containment Division
+OPERATION: Red Boundary Survey
+RESPONDING UNIT: Pre-standard Regional Archive Cell / later absorbed into
+Field Containment Division
 RESPONDING FIELD
-OPERATOR:            Archivist Eleanor March
-CIVILIAN EXPOSURE:   73 suspected / 18 confirmed historical cases
-AMNESTIC DEPLOYED:   No — pre-standardized era during initial records
-NARRATIVE STATUS:    Controlled as local ghost folklore, seasonal fog hazard,
-                     and unreliable travel testimony
+OPERATOR: Archivist Eleanor March
+CIVILIAN EXPOSURE: 73 suspected / 18 confirmed historical cases
+AMNESTIC DEPLOYED: No — pre-standardized era during initial records
+NARRATIVE STATUS: Controlled as local ghost folklore, seasonal fog hazard,
+and unreliable travel testimony
 
-+===============================================================================+
-                         DESCRIPTION
-+===============================================================================+
+DESCRIPTION
 
 AFD-PL-384 is a recurring anomalous haunting phenomenon that manifests in rural,
 wooded, roadside, and abandoned-structure-adjacent locations across a loose North
@@ -80,8 +74,8 @@ when similar environmental conditions are present.
 
 The phenomenon appears only during two annual date windows:
 
-   - 11 June to 21 June
-   - 9 October to 25 October
+- 11 June to 21 June
+- 9 October to 25 October
 
 During an active event, an irregular misty area forms without matching ordinary
 weather behavior. The event zone averages 20 m across, though it is never a
@@ -121,59 +115,55 @@ The anomaly is hostile. Its hostility is expressed through pursuit, fear
 amplification, escape denial, and nightmare persistence rather than direct
 predation.
 
-+===============================================================================+
-                     ANOMALOUS PROPERTIES
-+===============================================================================+
+ANOMALOUS PROPERTIES
 
-PRIMARY EFFECT:      Seasonal haunting-zone manifestation. AFD-PL-384 creates an
-                     irregular misty area approximately 20 m across during its
-                     two annual date windows.
+PRIMARY EFFECT: Seasonal haunting-zone manifestation. AFD-PL-384 creates an
+irregular misty area approximately 20 m across during its
+two annual date windows.
 
-SECONDARY EFFECT:    Boundary return displacement. Subjects attempting to exit
-                     the event zone are instantly returned to the middle of the
-                     area.
+SECONDARY EFFECT: Boundary return displacement. Subjects attempting to exit
+the event zone are instantly returned to the middle of the
+area.
 
-TERTIARY EFFECT:     Hostile apparition pursuit. A red-dressed apparition with
-                     dark-to-red hair and shining red eyes hunts the selected
-                     target for 3 or more hours.
+TERTIARY EFFECT: Hostile apparition pursuit. A red-dressed apparition with
+dark-to-red hair and shining red eyes hunts the selected
+target for 3 or more hours.
 
-QUATERNARY EFFECT:   Nightmare imprint. Survivors experience recurring nightmares
-                     involving the apparition until the next haunting cycle,
-                     successful treatment, or secondary exposure resolution.
+QUATERNARY EFFECT: Nightmare imprint. Survivors experience recurring nightmares
+involving the apparition until the next haunting cycle,
+successful treatment, or secondary exposure resolution.
 
-TRIGGER CONDITION:   Seasonal date windows / unknown environmental condition /
-                     subject presence within forming mist zone.
+TRIGGER CONDITION: Seasonal date windows / unknown environmental condition /
+subject presence within forming mist zone.
 
 RANGE / AREA OF
-INFLUENCE:           Average 20 m irregular area. Interior spatial path length
-                     may exceed exterior measurement during active event.
+INFLUENCE: Average 20 m irregular area. Interior spatial path length
+may exceed exterior measurement during active event.
 
-TEMPORAL BEHAVIOR:   Recurring seasonal manifestation / event duration minimum
-                     approximately 3 hours.
+TEMPORAL BEHAVIOR: Recurring seasonal manifestation / event duration minimum
+approximately 3 hours.
 
 REALITY INTERACTION: Local Spatial Recursion / Apparitional Pursuit Phenomenon /
-                     Nightmare Persistence / Boundary Displacement.
+Nightmare Persistence / Boundary Displacement.
 
 APPARITION FEATURES:
-   - red dress
-   - dark-to-red hair
-   - shining red eyes
-   - no confirmed visible face
-   - no confirmed limbs
-   - appears through fog and obstruction
-   - pursuit sound may occur without visible movement
-   - may appear behind the target immediately after boundary displacement
+- red dress
+- dark-to-red hair
+- shining red eyes
+- no confirmed visible face
+- no confirmed limbs
+- appears through fog and obstruction
+- pursuit sound may occur without visible movement
+- may appear behind the target immediately after boundary displacement
 
 COMMON SUBJECT REPORTS:
-   - "The fog was not round."
-   - "Every road took me back to the same tree."
-   - "I saw her eyes before I saw the dress."
-   - "She did not run. She was already where I was going."
-   - "When I woke up, I knew the dream was waiting for October."
+- "The fog was not round."
+- "Every road took me back to the same tree."
+- "I saw her eyes before I saw the dress."
+- "She did not run. She was already where I was going."
+- "When I woke up, I knew the dream was waiting for October."
 
-+===============================================================================+
-                     CONTAINMENT PROCEDURES
-+===============================================================================+
+CONTAINMENT PROCEDURES
 
 AFD-PL-384 cannot be contained through permanent enclosure because the event zone
 is seasonal, mobile, and not tied to one stable physical location. Containment
@@ -211,42 +201,40 @@ recall interviews, and optional 004-Series review only if recurring nightmares
 create severe secrecy or care concerns. Routine amnestic use is discouraged;
 removing all memory of the event does not always remove the dream imprint.
 
-CONTAINMENT SITE:        ACT-SUB-01-US-W — Glass Orchard Relay / regional mobile
-                         support under Primary Facility archive oversight
-SITE TYPE:               Relay Site / Seasonal phenomenon monitoring field
+CONTAINMENT SITE: ACT-SUB-01-US-W — Glass Orchard Relay / regional mobile
+support under Primary Facility archive oversight
+SITE TYPE: Sub-Site / Seasonal phenomenon monitoring field
 JURISDICTIONAL
-AUTHORITY:               Field Containment Division / Memory Effects Review
-CONTAINING DIVISION:     Field Containment Division / Spatial-Phenomenon Desk
-REQUIRED PERSONNEL:      2 field operators, 1 route analyst, 1 care responder,
-                         1 remote monitor during active windows
-MONITORING FREQUENCY:    Daily report scan during June and October windows /
-                         monthly dormant review
-MAINTENANCE CYCLE:       Seasonal sensor cache inspection before 1 June and
-                         1 October
+AUTHORITY: Field Containment Division / Memory Effects Review
+CONTAINING DIVISION: Field Containment Division / Spatial-Phenomenon Desk
+REQUIRED PERSONNEL: 2 field operators, 1 route analyst, 1 care responder,
+1 remote monitor during active windows
+MONITORING FREQUENCY: Daily report scan during June and October windows /
+monthly dormant review
+MAINTENANCE CYCLE: Seasonal sensor cache inspection before 1 June and
+1 October
 
-BREACH PROTOCOL:         If AFD-PL-384 manifests in a public area, immediately
-                         establish fog-hazard perimeter, prevent entry, and
-                         suppress direct visual recording. If civilians are
-                         already trapped, delay public response until event
-                         termination unless rescue can be attempted without
-                         creating additional selected targets.
+BREACH PROTOCOL: If AFD-PL-384 manifests in a public area, immediately
+establish fog-hazard perimeter, prevent entry, and
+suppress direct visual recording. If civilians are
+already trapped, delay public response until event
+termination unless rescue can be attempted without
+creating additional selected targets.
 
 BREACH CONDITIONS —
 THIS ANOMALY IS CONSIDERED
 IN BREACH IF IT:
-   [ ] Breaks formal containment
-   [x] Endangers public normalcy
-   [ ] Causes distortion in reality, Earth, time, or cosmic law
-   [ ] Spreads memetic, informational, or biological contamination
-   [x] Resists classification and escalates beyond predicted behavior
-   [x] Transforms its environment into an anomalous zone
-   [x] Other: Event manifests in populated public view, captures more than one
-              selected target, or nightmare imprint spreads beyond exposed
-              subjects
+[ ] Breaks formal containment
+[x] Endangers public normalcy
+[ ] Causes distortion in reality, Earth, time, or cosmic law
+[ ] Spreads memetic, informational, or biological contamination
+[x] Resists classification and escalates beyond predicted behavior
+[x] Transforms its environment into an anomalous zone
+[x] Other: Event manifests in populated public view, captures more than one
+selected target, or nightmare imprint spreads beyond exposed
+subjects
 
-+===============================================================================+
-                         RESEARCH SUMMARY
-+===============================================================================+
+RESEARCH SUMMARY
 
 AFD-PL-384 remains difficult to classify because the red-dressed apparition may
 not be a separate entity. It may be a projection of the event zone,
@@ -268,12 +256,11 @@ The June and October windows may correspond to two unknown historical deaths,
 ritual periods, weather cycles, or seasonal reality-thinning conditions. No
 confirmed origin has been identified.
 
-+===============================================================================+
-                      TRANSFORMATION NOTES
-+===============================================================================+
+TRANSFORMATION NOTES
 
 TRANSFORMATION ATTEMPT
-STATUS:              Not recommended
+
+STATUS: Not recommended
 
 TRANSFORMATION NOTES:
 AFD-PL-384 has no approved transformation path. Proposals to use the event zone
@@ -288,9 +275,7 @@ Do not attempt to capture the apparition. It has not been shown to exist
 outside
 the active event zone.
 
-+===============================================================================+
-                         ADDITIONAL NOTES
-+===============================================================================+
+ADDITIONAL NOTES
 
 NOTE 001:
 Do not call AFD-PL-384 a ghost story in operational briefings. Local folklore is
@@ -312,15 +297,13 @@ NOTE 004:
 If the red eyes become visible before the mist boundary forms, withdraw. This
 sequence has preceded multi-target events in two historical cases.
 
-+===============================================================================+
-                                 FILE METADATA
-+===============================================================================+
+FILE METADATA
 
-FILE CREATED:        19/06/1902
-FILE LAST UPDATED:   19/06/1902
-FILE AUTHOR:         Field Containment Division / Spatial-Phenomenon Desk
-REVIEWED BY:         Field Containment Division / Memory Effects Review
-FILE STATUS:         Active
+FILE CREATED: 19/06/1902
+FILE LAST UPDATED: 19/06/1902
+FILE AUTHOR: Field Containment Division / Spatial-Phenomenon Desk
+REVIEWED BY: Field Containment Division / Memory Effects Review
+FILE STATUS: Active
 
 DESIGNATION HISTORY: AFD-PL-384
 

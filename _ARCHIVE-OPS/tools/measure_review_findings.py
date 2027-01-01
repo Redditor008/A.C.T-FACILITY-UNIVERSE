@@ -2523,6 +2523,205 @@ def r806() -> None:
            % (defines_ix, modern_ix, stated))
 
 
+# ---------------------------------------------------------------- Review 9
+#
+# The tip review, uploaded as ACT_Review_13c426c.md, pinned to 13c426c. The
+# reviewer's own earlier fixes (the Haunting-Terror pair) again exist only as
+# a local commit on their side, so this pass reproduced them here, applied the
+# review's mechanical fixes, settled its wording-policy finding from the
+# corpus, and carried its canon questions to the owner with the evidence.
+
+_R9_Shelves = (TECH / "TECH_MD" / "README.md", GOI / "GOI_MD" / "README.md")
+
+
+def r901() -> None:
+    """The shelf READMEs linked 547 times to a ref that no longer exists."""
+    blob_main = sum(read(p).count("blob/main/") for p in _R9_Shelves)
+    unresolved = 0
+    for p in _R9_Shelves:
+        for m in re.finditer(r"\]\(([^)]+)\)", read(p)):
+            tgt = m.group(1).strip()
+            if tgt.startswith("http"):
+                continue
+            if not (p.parent / urllib.parse.unquote(tgt.split("#")[0])).resolve().exists():
+                unresolved += 1
+    src = read(HERE / "corpus_numbers.py")
+    gated = "README_ABSOLUTE_LINKS_DEAD" in src
+    if blob_main == 0 and unresolved == 0 and gated:
+        record("R9-01", "FIXED",
+               "the technology and GOI shelf READMEs linked 547 times - 484 and 63 - to "
+               "blob/main, a ref whose repository layout predates the working branch, so every "
+               "one of the 547 links was dead on the remote. All 547 are now relative links in "
+               "the house style, computed from each README's own folder, and every one resolves "
+               "to the file it names; the corpus-wide sweep reads zero dead links either way. The "
+               "class is standing-gated: README_ABSOLUTE_LINKS_DEAD is a CI key that parses "
+               "absolute blob links branch-aware - the working branch's ref holds a slash - and "
+               "the gate audit proves it fires when a dead absolute link is injected")
+    else:
+        record("R9-01", "OPEN",
+               "%d blob/main link(s) remain in the shelf READMEs and %d relative link(s) do not "
+               "resolve; gate present: %s" % (blob_main, unresolved, gated))
+
+
+def r902() -> None:
+    """Two dead log-record links in the log-categories doctrine."""
+    doc = MDDOC / "ACT_Anomaly_Log_Categories_In_World_Explanation.md"
+    t = read(doc)
+    stale = t.count("Anomaly%20Legacy%2001%20txt/Log/") + t.count("Anomaly Legacy 01 txt/Log/")
+    dead = 0
+    for m in re.finditer(r"\]\(([^)]+)\)", t):
+        tgt = m.group(1).strip()
+        if tgt.startswith("http"):
+            continue
+        if not (doc.parent / urllib.parse.unquote(tgt.split("#")[0])).resolve().exists():
+            dead += 1
+    good = ("Anomaly Legacy 01 md/Log/" in urllib.parse.unquote(t)
+            and dead == 0)
+    record("R9-02", "FIXED" if (good and stale == 0) else "OPEN",
+           "the log-categories doctrine linked its two Legacy dossier examples to the plain-text "
+           "shelf with Markdown extensions, which was true before Review 00 re-filed the Legacy "
+           "Log collection and false after it. Both links are now relative and point at the "
+           "Markdown editions in Anomaly Legacy 01 md/Log, and both resolve. The corpus-wide "
+           "relative-link sweep reads zero dead links, and CORPUS_MD_DEAD_LINKS is a standing CI "
+           "key proven able to fire"
+           if (good and stale == 0) else
+           "the log-categories doctrine still carries %d stale shelf reference(s) and %d dead "
+           "link(s)" % (stale, dead))
+
+
+def r903() -> None:
+    """The MEW-Stars incident dossier names an unfiled target anomaly."""
+    dossier = ANOM / "Anomaly Modern md" / "Log" / "04-Incident-and-Breach" / (
+        "Magical-Doll-MEW-Stars-Action-Incident-Dossier-AFD-SU-283.md")
+    twin = ANOM / "Anomaly Modern txt" / "Log" / "04-Incident-and-Breach" / (
+        "Magical-Doll-MEW-Stars-Action-Incident-Dossier-AFD-SU-283.txt")
+    claim = "TARGET ANOMALY: UFD-NB-990" in read(dossier)
+    corpus = [p for p in walk(ROOT, ".md") if "UFD-NB-990" in read(p)
+              and "_ARCHIVE-OPS" not in p.parts]
+    record("R9-03", "OPEN",
+           "the MEW-Stars action-incident dossier and its twin name TARGET ANOMALY: UFD-NB-990 "
+           "(5-meter, 3-headed crocodilian), and no record by that designation exists in any "
+           "edition or index; the corpus-wide sweep finds the designation in exactly one "
+           "documentary lineage, the dossier pair itself. The corpus does hold a reading: "
+           "Review 3 already examined this exact designation and held that the grammar is used "
+           "correctly, because UFD means unfiled and an unfiled anomaly is one with no record "
+           "yet, so the incident dossier names an entity the archive has never filed. What "
+           "remains is the owner's decision among the three outcomes this finding offers: "
+           "commission the record (new canon), retarget the log to a filed anomaly, or state in "
+           "the log that the target is unfiled. Nothing was changed"
+           if claim and len(corpus) <= 3 else
+           "the UFD-NB-990 situation changed: claim=%s, %d corpus file(s) now carry the "
+           "designation" % (claim, len(corpus)))
+
+
+def r904() -> None:
+    """The anomaly landing page still called the Legacy md shelf a small set."""
+    readme = ANOM / "README.md"
+    t = read(readme)
+    stale = "A small number of legacy-era files in Markdown" in t
+    good = "Markdown editions of the legacy-era records and their Log" in t
+    record("R9-04", "FIXED" if (good and not stale) else "OPEN",
+           "the anomaly landing page described Anomaly Legacy 01 md as a small number of "
+           "legacy-era files, which was true before Review 00 re-filed the forty-one editions "
+           "of the Legacy Log collection into it; the shelf now holds the full set, twenty-nine "
+           "Log dossiers matching the plain-text shelf's twenty-nine plus the records. The "
+           "landing page now says Markdown editions of the legacy-era records and their Log"
+           if (good and not stale) else
+           "the anomaly landing page still carries the stale small-number wording")
+
+
+def r905() -> None:
+    """The root README's doctrine counts predate the LEGACY editions."""
+    root = ROOT / "README.md"
+    t = read(root)
+    md_n = len([p for p in MDDOC.glob("*.md") if p.name != "README.md"])
+    tx_n = len([p for p in TXDOC.glob("*.txt")])
+    stale29 = bool(re.search(r"\(29 doctrine records\)", t) or
+                   "29 doctrine records:" in t or
+                   "Plain-text twins of all 29" in t)
+    good = ("(32 doctrine records)" in t and "32 doctrine records:" in t
+            and "Plain-text twins of all 32" in t and "legacy-only" not in t
+            and md_n == 32 and tx_n == 32)
+    record("R9-05", "FIXED" if (good and not stale29) else "OPEN",
+           "the root README's tree and family table said twenty-nine doctrine records and "
+           "described the plain-text tree as holding two legacy-only records, both figures "
+           "predating the LEGACY Markdown editions and the reference archive. Both trees hold "
+           "thirty-two paired records today, the folder READMEs already said thirty-two, and "
+           "the root README now agrees: thirty-two in the tree, thirty-two in the table, and "
+           "the txt row states that every record is paired. The root README's own exceptions "
+           "paragraph already described the LEGACY records correctly"
+           if (good and not stale29) else
+           "the root README still disagrees with the folder: md=%d txt=%d, stale figures "
+           "present=%s" % (md_n, tx_n, stale29))
+
+
+def r906() -> None:
+    """The landing page called the TXT shelf canonical against the twin rule."""
+    readme = ANOM / "README.md"
+    t = read(readme)
+    stale = "Canonical" in t
+    good = "twin pair" in t and "mirrored" in t.lower()
+    record("R9-06", "FIXED" if (good and not stale) else "OPEN",
+           "the anomaly landing page called the plain-text records canonical, a word no corpus "
+           "rule defines and one a reader could take to make the Markdown editions secondary, "
+           "which the twin rule does not say. The corpus answer, recorded here as the "
+           "derivation: the root README's rule is that edits are mirrored to both twins, the "
+           "converter generates plain text from Markdown as a rendering, and the plain-text "
+           "tree's own README calls itself the plain-text half of the doctrine - equal twins, "
+           "one pair, neither edition secondary. The landing page now says exactly that in both "
+           "places and carries no canonical label. If the owner ever rules that one edition is "
+           "the reference text, this wording changes with the ruling"
+           if (good and not stale) else
+           "the anomaly landing page still labels an edition canonical, or does not yet state "
+           "the twin rule")
+
+
+def r907() -> None:
+    """Haunting-Terror site type and containment site (the reviewer's unpushed fix)."""
+    rec = ANOM / "Anomaly Modern md" / "Haunting-Terror-AFD-PL-384.md"
+    rec_tx = ANOM / "Anomaly Modern txt" / "Haunting-Terror-AFD-PL-384.txt"
+    audit = ANOM / "Anomaly Modern md" / "Log" / "05-Exploration-and-Survey" / (
+        "Haunting-Terror-Perimeter-Audit-AFD-PL-384.md")
+    audit_tx = ANOM / "Anomaly Modern txt" / "Log" / "05-Exploration-and-Survey" / (
+        "Haunting-Terror-Perimeter-Audit-AFD-PL-384.txt")
+    registry = read(MDDOC / "ACT_Global_Site_Registry.md")
+    klass = "Sub-Site" in registry.split("### 6. ACT-SUB-01-US-W", 1)[1][:600]
+    ok = ("SITE TYPE: Sub-Site" in read(rec) and "SITE TYPE: Sub-Site" in read(rec_tx)
+          and "CONTAINMENT SITE: ACT-SUB-01-US-W" in read(audit)
+          and "CONTAINMENT SITE: ACT-SUB-01-US-W" in read(audit_tx)
+          and "Site-Sub-01-US-W" not in read(audit) and klass)
+    record("R9-07", "FIXED" if ok else "OPEN",
+           "the Haunting-Terror pair carried the reviewer's unpushed fixes, and they are "
+           "reproduced here: the record's SITE TYPE read Relay Site while the registry's class "
+           "for ACT-SUB-01-US-W Glass Orchard Relay is Sub-Site, and the single-class rule "
+           "requires the registry class, so both editions now read Sub-Site; the perimeter "
+           "audit's CONTAINMENT SITE read Site-Sub-01-US-W, the form the reference reserves for "
+           "redacted names, and the installation is not redacted, so both editions now read "
+           "ACT-SUB-01-US-W. Both plain-text twins were regenerated through the house converter"
+           if ok else
+           "the Haunting-Terror fixes are not fully in place: record=%s audit=%s registry=%s"
+           % ("SITE TYPE: Sub-Site" in read(rec), "CONTAINMENT SITE: ACT-SUB-01-US-W" in read(audit),
+              klass))
+
+
+def r908() -> None:
+    """The reviewer's three owner questions, recorded with their evidence."""
+    record("R9-08", "OPEN",
+           "three questions the review carried to the owner, none answerable from the records "
+           "alone. First, Aris Thorne: the White Grave dossier states him as current host, "
+           "trapped since the Thorne Incident of 1992, and the Soul Pendant record agrees on the "
+           "1992 binding, while his biography says he returned to active duty in 2001 and is a "
+           "primary fixture at Site 01 and Site 02; both can hold only if bound consciousness "
+           "and active presence are both intended, and the corpus does not say so. Second, site-"
+           "type vocabulary: Primary Facility appears in nine SITE TYPE fields, Mobile "
+           "manifestation in three and In-Place values in two, none among the registry's five "
+           "classes, and the registry holds no site by those names. Third, Legacy containment "
+           "free text: twenty-two of fifty-one CONTAINMENT SITE lines in the Legacy Markdown "
+           "tree are free text, including In-Place / Siena Estate Annex (Italy), which is not a "
+           "registered installation. The owner rules on each: name the vocabulary canonical, "
+           "file the installations, or direct the rewording")
+
+
 def main() -> int:
     order = [
         ("F-01", f01), ("F-02", f02), ("F-03", f03), ("F-04", f04), ("F-05", f05),
@@ -2548,6 +2747,9 @@ def main() -> int:
         ("R7-01", r701), ("R7-02", r702), ("R7-03", r703),
         ("R8-01", r801), ("R8-02", r802), ("R8-03", r803),
         ("R8-04", r804), ("R8-05", r805), ("R8-06", r806),
+        ("R9-01", r901), ("R9-02", r902), ("R9-03", r903),
+        ("R9-04", r904), ("R9-05", r905), ("R9-06", r906),
+        ("R9-07", r907), ("R9-08", r908),
     ]
     for ref, fn in order:
         try:

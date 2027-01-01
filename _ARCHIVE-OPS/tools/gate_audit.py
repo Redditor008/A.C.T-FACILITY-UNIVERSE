@@ -243,6 +243,20 @@ TEXT_TESTS = [
      "A.C.T Universe Document/A.C.T .md Document/"
      "ACT_Anomaly_Classification_Manual.md",
      "append", "\n### Archive Standing\n"),
+    # Review 9 (F1): an absolute GitHub blob link whose path is not in the
+    # tree is dead wherever it points. Injecting one into the technology
+    # shelf's landing page must fire the absolute-link gate.
+    ("README_ABSOLUTE_LINKS_DEAD",
+     "A.C.T Universe Document/A.C.T Technology Document/TECH_MD/README.md",
+     "append",
+     "\n[Ghost](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/blob/main/nope-not-here.md)\n"),
+    # Review 9 (F2): a relative link to a file that does not exist is dead.
+    # Injecting one into the log-categories doctrine must fire the corpus
+    # link gate.
+    ("CORPUS_MD_DEAD_LINKS",
+     "A.C.T Universe Document/A.C.T .md Document/"
+     "ACT_Anomaly_Log_Categories_In_World_Explanation.md",
+     "append", "\n[Ghost](nope-not-here.md)\n"),
 ]
 # A relocation rather than an edit. The Log folders are divided into
 # per-category shelves, and the defect is a dossier standing in the wrong place,

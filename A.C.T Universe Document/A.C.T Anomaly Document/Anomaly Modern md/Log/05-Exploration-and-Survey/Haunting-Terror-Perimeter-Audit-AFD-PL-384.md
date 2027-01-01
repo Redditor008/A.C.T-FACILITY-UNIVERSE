@@ -19,7 +19,7 @@ of the recursive displacement effect.
 
 CLEARANCE REQUIRED: Level 3 / Spatial Phenomenon Desk
 
-CONTAINMENT SITE: Site-Sub-01-US-W — Glass Orchard Relay
+CONTAINMENT SITE: ACT-SUB-01-US-W — Glass Orchard Relay
 ARCHIVE STATUS: Active / Seasonal Manifestation
 DOSSIER STATUS: Open / Boundary Geometry Logged
 
