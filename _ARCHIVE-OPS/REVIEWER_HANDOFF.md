@@ -206,3 +206,41 @@ and the true child
 was pushed fast-forward. Lesson recorded: a fetch and a merge-base check can both succeed
 while HEAD is wrong — only `git rev-parse HEAD origin/…` before every commit detects the
 rewind, and the sixth strike is the Always Push rule proven again.
+
+## 2026-12-29 — Home README expanded and redone (fifth entry, same day)
+
+**Fix/Update — the front page rebuilt.** The root [`README.md`](../README.md) was expanded
+from 228 to 326 lines and restructured: the Start Here table grew from seven doors to
+thirteen (story index, record index, classification manual, designation reference, site
+registry, GOI document); a new **The Archive in Numbers** section states the counted
+figures — 32 paired doctrine records, 10 site dossiers, 46 floors, 3 forms, 40 + 55 modern
+records, 27 + 29 legacy records, 242 technology records (137 `TECH-ACT`, 105 `TECH-GOI`),
+30 GOI dossiers plus three working files, 12 chapters + epilogue — every figure verified
+against the tree by count before writing; a new **Designation Grammar** section gathers the
+`AFD`/`UFD`/`ANM`, GOI, technology and site grammars in one place; a new **The Backstage**
+section introduces [`_ARCHIVE-OPS/`](_ARCHIVE-OPS/) with embed links to its README, the
+[Patch Saver](PATCH%20SAVER/Technology_Phase_Patch_Saver.md), the
+[Research Folder](RESEARCH%20FOLDER/), this handoff, the story rules and the
+[tools](tools/); the repository map was corrected — it had omitted
+[`REVIEWER_HANDOFF.md`](REVIEWER_HANDOFF.md), the story rules and the
+[tools](tools/) — and the contributor rules gained the link discipline (relative or
+immutable-commit links only, never a branch ref) and the run-the-gates-before-commit rule
+naming [`ci_check.py`](tools/ci_check.py) and [`gate_audit.py`](tools/gate_audit.py).
+
+**Protected strings.** The root README is load-bearing: five finding detectors read it
+(`R2-05`, `R4-10`, `R5-01`, `R8-02`, `R9-05` in
+[`measure_review_findings.py`](tools/measure_review_findings.py)), so the redo preserved
+every required phrase — the `?.H` canonical form, the scoped ABYSS-floor phrasing with
+"main Facility", the fracture grammar, the LEGACY records' "exist in both editions"
+paragraph, and the 32-doctrine count strings — and the measurement run confirms all five
+detectors still read FIXED, with the ledger unchanged at 87 findings: 82 FIXED, 3 FALSE,
+2 OPEN.
+
+**Verification before commit.** All 22 links resolve and none are absolute; the
+link sweep and [`ci_check.py`](tools/ci_check.py) read 56 keys at zero before the commit
+was made, per the lesson recorded earlier this pass.
+
+**Push —** this entry follows
+[`cde44c7`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/cde44c7c083ad92a2dbc686da4f24f7069327e11);
+its own hash will be linked from the next entry. Verify with `git rev-parse HEAD
+origin/arena/01a0ab57-a-c-t-facility-universe` — they must agree.

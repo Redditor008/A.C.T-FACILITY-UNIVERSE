@@ -12921,3 +12921,16 @@ on. Gated: BRANCH_REF_LINKS counts absolute blob or tree links whose ref is not 
 commit hash across every Markdown file, reads zero, and the gate audit proves it fires -
 fifty-seven tests, fifty-seven fired, zero blind. Operational note recorded: prefer merge
 commits or rebases over squash merges so commit hashes stay in the merged history.
+
+## Prompt End Update — 2026-12-29, The Home README Expanded And Redone: Thirteen Doors Instead Of Seven, A Counted Archive-In-Numbers Section, A One-Stop Designation Grammar, A Backstage Tour, And A Corrected Repository Map, All Strings The Detectors Read Preserved
+
+The owner ordered the home README expanded and redone. The front page grew from 228 to 326
+lines: the Start Here table grew to thirteen doors including the story index, the anomaly
+record index, the classification manual, the designation reference, the site registry and
+the GOI document; a new Archive in Numbers section states only figures counted from the
+tree; a new Designation Grammar section gathers all four designation systems; a new
+Backstage section tours the operations tree with embed links; the repository map was
+corrected to include the handoff log, the story rules and the tools folder; and the
+contributor rules gained the link discipline and the gates-before-commit rule. Every phrase
+the five README-reading detectors require was preserved, and the measurement run confirms
+all five still FIXED with the ledger unchanged. Gates ran green before the commit.
