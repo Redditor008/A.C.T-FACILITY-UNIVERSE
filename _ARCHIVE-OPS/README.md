@@ -20,7 +20,7 @@ The owner's standing instruction: **push, do not wait.** A pass ends with its wo
 held in the worktree for a later session and not left for someone else to ask about. Work that has not been
 pushed is work that can be lost, and the loss is invisible until somebody reads the remote. Reaffirmed
 2026-12-24 ("Always Push"), 2026-12-28, and 2026-12-29 — and proved, not just stated: the sandbox reset struck
-five times in two days, and every strike was survivable only because the remote held the complete pass state. The
+six times in two days, and every strike was survivable only because the remote held the complete pass state. The
 remote is the source of truth; the clone is disposable; a pass that ends unpushed has not ended.
 
 ## Owner shorthand
