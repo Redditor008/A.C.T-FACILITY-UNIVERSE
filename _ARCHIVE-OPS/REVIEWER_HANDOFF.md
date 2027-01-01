@@ -194,3 +194,15 @@ log stay in the merged history.
 [`e6bd2f0`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/e6bd2f046f405357ffad768769dbfe45d6d98b4d);
 its own hash will be linked from the next entry. Verify with `git rev-parse HEAD
 origin/arena/01a0ab57-a-c-t-facility-universe` — they must agree.
+
+**Amendment, same entry — reset #6 struck during this pass.** The sandbox rewound HEAD to
+the old base while the worktree kept its files; the first pass commit landed on the wrong
+parent (one commit showing all 1,940 layout-diff files) and the remote correctly rejected
+the push. Recovery took one fetch and one soft reset: the remote still held
+[`e6bd2f0`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/e6bd2f046f405357ffad768769dbfe45d6d98b4d)
+with the complete history, the staged diff against it was exactly this entry's seven files,
+and the true child
+[`bc6e56f`](https://github.com/Redditor008/A.C.T-FACILITY-UNIVERSE/commit/bc6e56f7535eb4a44ddfc8ca4527184bcbe41dbc)
+was pushed fast-forward. Lesson recorded: a fetch and a merge-base check can both succeed
+while HEAD is wrong — only `git rev-parse HEAD origin/…` before every commit detects the
+rewind, and the sixth strike is the Always Push rule proven again.
